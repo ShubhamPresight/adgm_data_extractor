@@ -1,0 +1,129 @@
+{
+  "generated_for": "Leonard Blavatnik",
+  "generated_at": "2026-07-06T18:42:51.021389+00:00",
+  "source_fanout": {
+    "query_person_name": "Leonard Blavatnik",
+    "query_company_name": "Access Industries",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "29",
+    "final_selection": "SELECT",
+    "name": "Sir Leonard Blavatnik",
+    "clean_name": "Leonard Blavatnik",
+    "firm": "Access Industries",
+    "clean_company": "Access Industries",
+    "role": "Founder & Chairman, Access Industries (investor)",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "A",
+    "selection_score": "46",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.forbes.com/profile/len-blavatnik/",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Access Industries — global privately held investment group (music, media, che...",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.forbes.com/profile/len-blavatnik/"
+    ],
+    "source_urls": [
+      "https://www.forbes.com/profile/len-blavatnik/"
+    ],
+    "notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Leonard Blavatnik",
+      "companyName": "Access Industries",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Leonard Blavatnik",
+          "companyName": "Access Industries",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Leonard Blavatnik",
+          "companyName": "Access Industries",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Leonard Blavatnik",
+    "organization": "Access Industries",
+    "role": "Founder & Chairman, Access Industries (investor)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://www.forbes.com/profile/len-blavatnik/"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.forbes.com/profile/len-blavatnik/"
+    ],
+    "notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "29",
+    "Final Selection": "SELECT",
+    "Name": "Sir Leonard Blavatnik",
+    "Clean Name": "Leonard Blavatnik",
+    "Firm": "Access Industries",
+    "Clean Company": "Access Industries",
+    "Role": "Founder & Chairman, Access Industries (investor)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.forbes.com/profile/len-blavatnik/",
+    "Goodwood Evidence #": "5",
+    "Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+    "Notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Access Industries — global privately held investment group (music, media, che...",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.forbes.com/profile/len-blavatnik/",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

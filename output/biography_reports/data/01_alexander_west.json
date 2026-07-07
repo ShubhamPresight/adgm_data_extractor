@@ -1,0 +1,429 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Alexander West"
+    },
+    "bio_information": {
+      "name": "Alexander West",
+      "primary_role": "Founder/CIO; co-owner",
+      "organization": "Blue Pool Capital; Garage 59",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Possible Goodwood-linked motorsport",
+      "quick_bio": "Workbook links Alexander West to Blue Pool Capital and Garage 59, but analyst evidence reports multiple same-name matches and unconfirmed subject identity.",
+      "purpose_of_meeting": "Confirm identity and explore motorsport, capital, and UAE engagement opportunities where affiliations are verified.",
+      "source_of_wealth": "To be confirmed; Blue Pool AUM is institutional, not personal wealth.",
+      "career_highlights": [
+        "Q3 2021: workbook cites Blue Pool Capital ~$1.39B 13F portfolio value.",
+        "2021-2025: workbook records Goodwood FoS appearances across four listed years.",
+        "Current review: Companies House/Wikidata return multiple same-name matches; no definitive subject match."
+      ],
+      "personal_life": [
+        "Nationality not confirmed in supplied evidence.",
+        "No family or residence details confirmed for the meeting subject."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Garage 59 and Goodwood links suggest motorsport conversation, pending identity.",
+        "Wealth & Family Offices: Blue Pool role and 2021 13F metric need verification.",
+        "Luxury Tourism & Hospitality: Goodwood attendance may support UAE luxury-event dialogue, subject match pending."
+      ],
+      "icebreakers": "Identity: Could you confirm the current role and company we should use for your profile?; Motorsport: How does Garage 59’s racing platform align with Gulf mobility or luxury-event opportunities?; Capital: Should any Blue Pool-related discussion be framed as institutional, not personal wealth?",
+      "red_flags": "Sanctions, adverse media, litigation and register status are not concluded; identity ambiguity requires fresh KYC.",
+      "footnote_1": "1 Workbook claims Blue Pool/Garage 59 role; analyst evidence did not confirm identity.",
+      "footnote_2": "2 $1.39B is a 2021 portfolio/AUM metric, not personal net worth.",
+      "footnote_3": "3 KYC, sanctions and register checks remain incomplete from supplied evidence."
+    },
+    "data_quality_flags": [
+      "Identity ambiguity: multiple public-record matches for Alexander West.",
+      "Blue Pool Capital and Garage 59 affiliations come from workbook data, not confirmed by analyst evidence.",
+      "No verified personal net worth, nationality, portrait, sanctions, adverse media, litigation, or register clearance supplied."
+    ]
+  },
+  "api_payload": {
+    "id": "01_alexander_west",
+    "entity": {
+      "name": "Alexander WEST",
+      "input_name": "Alexander West",
+      "type": "person",
+      "summary": "Multiple public-record matches exist for “Alexander West”; the supplied evidence does not identify which match is the meeting subject.",
+      "known_roles": [
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST"
+      ],
+      "affiliated_companies": [
+        {
+          "entity": "Companies House",
+          "relationship": "Source listing multiple officer-search matches for Alexander WEST"
+        },
+        {
+          "entity": "Wikidata Q110275507",
+          "relationship": "Public profile match: Alexander West, researcher"
+        },
+        {
+          "entity": "Wikidata Q100894778",
+          "relationship": "Public profile match: Alexander West, Swedish businessperson"
+        },
+        {
+          "entity": "Wikidata Q76001106",
+          "relationship": "Public profile match: Alexander West, 1844-1871"
+        }
+      ],
+      "geography": [
+        "Edinburgh, Midlothian, United Kingdom",
+        "Fraserburgh, Scotland",
+        "London, United Kingdom",
+        "Peterhead, Aberdeenshire, United Kingdom",
+        "Braintree, Essex, United Kingdom",
+        "Sweden"
+      ],
+      "companies_house_officer_matches": [
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1",
+          "address_snippet": "207/1, Newhaven Road, Edinburgh, Midlothian, United Kingdom, EH6 4QD",
+          "appointment_count": 1,
+          "date_of_birth": {},
+          "links": {
+            "self": "/officers/qBatTeejarNevE9WDSdnld3bBaY/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born April 1943",
+          "address_snippet": "Heritage House, 141 Shore Street, Fraserburgh, Scotland, AB43 9BP",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 4,
+            "year": 1943
+          },
+          "links": {
+            "self": "/officers/gG7PoeZU47Pylpm1J6Eelri52Z8/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 2 - Born November 1981",
+          "address_snippet": "International House, 12 Constance Street, London, United Kingdom, E16 2DQ",
+          "appointment_count": 2,
+          "date_of_birth": {
+            "month": 11,
+            "year": 1981
+          },
+          "links": {
+            "self": "/officers/gFr9eHhs5MpKt-361OxQIkR3eFk/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born June 1974",
+          "address_snippet": "32 West Road, Peterhead, Aberdeenshire, United Kingdom, AB42 2AL",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 6,
+            "year": 1974
+          },
+          "links": {
+            "self": "/officers/vAsjuHUGdliAzjuCc6uOkG8_ybE/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born November 1981",
+          "address_snippet": "6 St Lukes Court, Old St. Michaels Drive, Braintree, Essex, United Kingdom, CM7 2AJ",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 11,
+            "year": 1981
+          },
+          "links": {
+            "self": "/officers/w2OLiAFp5dCxYhygm8y5izsBjAI/appointments"
+          }
+        }
+      ],
+      "wikidata_match": {
+        "label": "Alexander West",
+        "description": "researcher (ORCID ID 0000-0003-2087-4285)",
+        "wikidata_id": "Q110275507",
+        "url": "https://www.wikidata.org/wiki/Q110275507",
+        "aliases": []
+      },
+      "overall_confidence": 0.48
+    },
+    "profile": {
+      "name": "Alexander West",
+      "type": "person",
+      "headline": "Multiple public-record matches exist for “Alexander West”; the supplied evidence does not identify which match is the meeting subject.",
+      "profile_background": "{\"summary\": \"The evidence contains several Companies House officer-search matches for Alexander WEST and three Wikidata matches. No single identity is confirmed as the subject.\", \"wikidata_matches\": [{\"name\": \"Alexander West\", \"description\": \"researcher (ORCID ID 0000-0003-2087-4285)\", \"wikidata_id\": \"Q110275507\", \"url\": \"https://www.wikidata.org/wiki/Q110275507\"}, {\"name\": \"Alexander West\", \"description\": \"Swedish businessperson\", \"wikidata_id\": \"Q100894778\", \"url\": \"https://www.wikidata.org/wiki/Q100894778\"}, {\"name\": \"Alexander West\", \"description\": \"(1844-1871)\", \"wikidata_id\": \"Q76001106\", \"url\": \"https://www.wikidata.org/wiki/Q76001106\"}]}",
+      "company_profile": null,
+      "known_roles": [
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST",
+        "Alexander WEST"
+      ],
+      "aum": null,
+      "investments": [],
+      "key_entities": [
+        "{\"entity\": \"Companies House\", \"relationship\": \"Source listing multiple officer-search matches for Alexander WEST\"}",
+        "{\"entity\": \"Wikidata Q110275507\", \"relationship\": \"Public profile match: Alexander West, researcher\"}",
+        "{\"entity\": \"Wikidata Q100894778\", \"relationship\": \"Public profile match: Alexander West, Swedish businessperson\"}",
+        "{\"entity\": \"Wikidata Q76001106\", \"relationship\": \"Public profile match: Alexander West, 1844-1871\"}"
+      ],
+      "geography": [
+        "Edinburgh, Midlothian, United Kingdom",
+        "Fraserburgh, Scotland",
+        "London, United Kingdom",
+        "Peterhead, Aberdeenshire, United Kingdom",
+        "Braintree, Essex, United Kingdom",
+        "Sweden"
+      ],
+      "kyc_checks": [
+        "status: Not completed from supplied evidence",
+        "notes: The supplied evidence is insufficient to confirm identity, beneficial ownership, sanctions status, PEP status, litigation, adverse media, or source of wealth."
+      ],
+      "meeting_angles": [
+        "Confirm which Alexander West is the meeting subject using date of birth, current company, geography, or professional profile.",
+        "If the subject is a Companies House officer, request the specific company name and appointment history before discussing business context.",
+        "If the subject is the Wikidata-listed Swedish businessperson or researcher, request confirming biographical or organizational details."
+      ],
+      "openers": [
+        "To make sure I have the right background, could you confirm which Alexander West profile is yours?",
+        "I found several public-record matches under the same name; which geography or company affiliation should I use as the reference point?",
+        "Could you share the current company or role most relevant to today’s discussion?"
+      ],
+      "risks_or_gaps": [
+        "Identity is ambiguous: multiple Companies House and Wikidata matches share the same name.",
+        "No confirmed company profile is provided for the subject.",
+        "No AUM, investment activity, net worth, source-of-wealth, or ownership information is available in the supplied evidence.",
+        "Companies House search results show appointment counts but not the company names or appointment statuses.",
+        "KYC checks cannot be concluded from the supplied evidence."
+      ],
+      "companies_house": [],
+      "companies_house_officers": [
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1",
+          "address_snippet": "207/1, Newhaven Road, Edinburgh, Midlothian, United Kingdom, EH6 4QD",
+          "appointment_count": 1,
+          "date_of_birth": {},
+          "links": {
+            "self": "/officers/qBatTeejarNevE9WDSdnld3bBaY/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born April 1943",
+          "address_snippet": "Heritage House, 141 Shore Street, Fraserburgh, Scotland, AB43 9BP",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 4,
+            "year": 1943
+          },
+          "links": {
+            "self": "/officers/gG7PoeZU47Pylpm1J6Eelri52Z8/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 2 - Born November 1981",
+          "address_snippet": "International House, 12 Constance Street, London, United Kingdom, E16 2DQ",
+          "appointment_count": 2,
+          "date_of_birth": {
+            "month": 11,
+            "year": 1981
+          },
+          "links": {
+            "self": "/officers/gFr9eHhs5MpKt-361OxQIkR3eFk/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born June 1974",
+          "address_snippet": "32 West Road, Peterhead, Aberdeenshire, United Kingdom, AB42 2AL",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 6,
+            "year": 1974
+          },
+          "links": {
+            "self": "/officers/vAsjuHUGdliAzjuCc6uOkG8_ybE/appointments"
+          }
+        },
+        {
+          "title": "Alexander WEST",
+          "description": "Total number of appointments 1 - Born November 1981",
+          "address_snippet": "6 St Lukes Court, Old St. Michaels Drive, Braintree, Essex, United Kingdom, CM7 2AJ",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 11,
+            "year": 1981
+          },
+          "links": {
+            "self": "/officers/w2OLiAFp5dCxYhygm8y5izsBjAI/appointments"
+          }
+        }
+      ],
+      "wikidata": [
+        {
+          "label": "Alexander West",
+          "description": "researcher (ORCID ID 0000-0003-2087-4285)",
+          "wikidata_id": "Q110275507",
+          "url": "https://www.wikidata.org/wiki/Q110275507",
+          "aliases": []
+        },
+        {
+          "label": "Alexander West",
+          "description": "Swedish businessperson",
+          "wikidata_id": "Q100894778",
+          "url": "https://www.wikidata.org/wiki/Q100894778",
+          "aliases": []
+        },
+        {
+          "label": "Alexander West",
+          "description": "(1844-1871)",
+          "wikidata_id": "Q76001106",
+          "url": "https://www.wikidata.org/wiki/Q76001106",
+          "aliases": []
+        }
+      ],
+      "kruncher": null,
+      "kruncher_projects": null
+    },
+    "confidence": {
+      "name": {
+        "score": 1.0,
+        "reason": "Provided by request."
+      },
+      "type": {
+        "score": 1.0,
+        "reason": "Provided by request."
+      },
+      "headline": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "profile_background": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "company_profile": {
+        "score": 0.0,
+        "reason": "Not found in available evidence."
+      },
+      "known_roles": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "aum": {
+        "score": 0.0,
+        "reason": "Not found in available evidence."
+      },
+      "investments": {
+        "score": 0.0,
+        "reason": "Not found in available evidence."
+      },
+      "key_entities": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "geography": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "kyc_checks": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "meeting_angles": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "openers": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "risks_or_gaps": {
+        "score": 0.62,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "companies_house": {
+        "score": 0.0,
+        "reason": "Not searched for person subjects."
+      },
+      "companies_house_officers": {
+        "score": 0.78,
+        "reason": "Direct Companies House officer search match."
+      },
+      "wikidata": {
+        "score": 0.7,
+        "reason": "Wikidata entity match."
+      },
+      "kruncher": {
+        "score": 0.0,
+        "reason": "No Kruncher research result available."
+      },
+      "kruncher_projects": {
+        "score": 0.0,
+        "reason": "No Kruncher project search result available."
+      }
+    },
+    "overall_confidence": 0.48,
+    "sources": [],
+    "warnings": [
+      "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    ]
+  },
+  "web_payload": {
+    "sources": [],
+    "fetched_evidence": []
+  },
+  "csv_source_table": {
+    "Overall Rank": "1",
+    "Final Selection": "SELECT",
+    "Name": "Alexander West",
+    "Clean Name": "Alexander West",
+    "Firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+    "Clean Company": "Blue Pool Capital (co-founder",
+    "Role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "A",
+    "Base Score": "29",
+    "Selection Score": "71",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Alexander_West | https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Notes": "Car: Ferrari 499P M. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "1,390,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "1,390,000,000",
+    "Financial As-of / Date": "2021",
+    "Financial Scale Display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "1390000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "1390000000",
+    "Verified Metric As-of Date": "2021",
+    "Verified Metric Source URLs": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

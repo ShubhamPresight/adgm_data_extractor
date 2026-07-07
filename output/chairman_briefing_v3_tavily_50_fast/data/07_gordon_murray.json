@@ -1,0 +1,276 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Gordon Murray"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Lightweight supercar engineering and advanced design",
+        "Founder-led growth phase with company investment signal",
+        "Goodwood-to-Yas motorsport and collector activation bridge"
+      ],
+      "chairman_hook": "“Your Group has made lightweight engineering a luxury proposition; Abu Dhabi can offer the winter-season stage, collector access and capital platform to scale that without diluting it.”",
+      "business_opportunity": "Position Abu Dhabi as GMG’s Gulf-facing owner-service, launch and track-experience platform, with ADGM family-office introductions only after verifying GCC owner base and the 2024 growth-investment source.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE link is evidenced in supplied searches. Strongest bridge: GMG’s stated global service/support ambition and Goodwood presence can translate into a Yas Marina owner-track format.",
+      "latest_or_historical_signal": "Near-certain Goodwood FoS 2026 presence and IGM T4 named-driver note create a live paddock opening; the cited 2024 $120M company growth investment is useful but needs source-level verification.",
+      "research_gaps_that_matter": [
+        "Confirm any GMG Abu Dhabi, UAE dealer, owner-service or event touchpoints before using a local-partnership angle.",
+        "Verify the Road&Track/PitchBook-level detail behind the cited $120M company growth investment before discussing capital.",
+        "Confirm GCC owner base and aftersales demand; it determines whether a Yas/Abu Dhabi platform is practical or only speculative.",
+        "Complete sanctions, adverse media, litigation and register checks; supplied data does not evidence clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Gordon Murray",
+      "primary_role": "Founder/Chairman & designer",
+      "organization": "Gordon Murray Group",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier A Goodwood target; discuss Abu Dhabi as regional platform",
+      "quick_bio": "Founder/Chairman of Gordon Murray Group, combining advanced engineering and hand-built lightweight supercars; supplied evidence flags 2024 company growth investment and Goodwood FoS appearances as meeting levers.",
+      "purpose_of_meeting": "Connect GMG’s growth phase with Abu Dhabi’s motorsport, collector and family-office ecosystem; confirm existing UAE relationships first.",
+      "source_of_wealth": "Business ownership in Gordon Murray Group; personal net worth not disclosed; $120M company investment is not personal wealth.",
+      "career_highlights": [
+        "Built GMG around Advanced Engineering and Automotive divisions - useful opening for ADGM: capital plus engineering platform, not only car sales.",
+        "GMG says its Surrey innovation campus is under construction; growth-phase infrastructure makes Abu Dhabi regional services or events a timely question.",
+        "Goodwood FoS 2021/2026 and IGM T4 named-driver note create a live paddock context for a Yas-style invitation."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in supplied searches; do not imply existing local partnership.",
+        "Strongest bridge: GMG’s stated global service/support ambition maps to Gulf collector expectations if owner base is confirmed.",
+        "Goodwood attendance provides a credible motorsport-to-Yas conversation without claiming prior UAE activity."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: lightweight hand-built supercar engineering and Goodwood presence -> invite a Yas Marina owner-track showcase tied to Abu Dhabi mobility storytelling.",
+        "Wealth & Family Offices: founder-owned growth company with $120M company investment signal -> route collector/investor introductions through ADGM family-office channels after verification.",
+        "Luxury Tourism & Hospitality: exclusive owner service/support model -> test Abu Dhabi as Gulf concierge-service and launch destination for high-value automotive guests."
+      ],
+      "icebreakers": "Yas angle: “Your cars are built around lightweight purity -> connect this to an ADGM next step; Paddock angle: would Yas be the right regional stage for owners to feel that?” -> offer curated track/collector format; Paddock angle: “Goodwood gives you the audience -> connect this to an ADGM next step; Collector angle: Abu Dhabi can add capital and winter-season driving.” -> link FoS momentum to Yas calendar",
+      "red_flags": "No sanctions/PEP result provided; no adverse media, litigation or register clearance evidenced in supplied data; verify before relationship or investment discussion.",
+      "footnote_1": "GMG site: two divisions, Surrey headquarters/campus, global service/support ambition.",
+      "footnote_2": "Workbook/Road&Track field cites 2024 $120M growth investment; not independently verified here.",
+      "footnote_3": "Supplied searches found no direct Abu Dhabi/UAE partnership evidence."
+    },
+    "data_quality_flags": [
+      "Evidence base is thin: only GMG website extract plus workbook/Road&Track investment reference supplied.",
+      "Kruncher returned no person match; absence is not negative evidence, but profile enrichment is limited.",
+      "No verified personal net-worth estimate; company investment must not be treated as personal wealth.",
+      "Nationality not used because supplied evidence does not explicitly verify it.",
+      "Direct Abu Dhabi/UAE link not evidenced; bridge should be framed as opportunity, not existing relationship."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Gordon Murray",
+    "generated_at": "2026-07-06T18:41:46.204165+00:00",
+    "source_fanout": {
+      "query_person_name": "Gordon Murray",
+      "query_company_name": "Gordon Murray Group",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "7",
+      "final_selection": "SELECT",
+      "name": "Gordon Murray",
+      "clean_name": "Gordon Murray",
+      "firm": "Gordon Murray Group (Gordon Murray Automotive / Gordon Murray Design)",
+      "clean_company": "Gordon Murray Group",
+      "role": "Founder/Chairman & designer (private entrant)",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2026",
+      "attendance_probability": "Tier 1 - confirmed / near-certain",
+      "identity_match": "A",
+      "selection_score": "56",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Owner/chairman of Gordon Murray Group; company received a $120M growth invest...",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill..."
+      ],
+      "source_urls": [
+        "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment"
+      ],
+      "notes": "Car: IGM T4. named driver at FoS",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Gordon Murray",
+        "companyName": "Gordon Murray Group",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Gordon Murray",
+            "companyName": "Gordon Murray Group",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Gordon Murray",
+            "companyName": "Gordon Murray Group",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Gordon Murray",
+      "organization": "Gordon Murray Group",
+      "role": "Founder/Chairman & designer (private entrant)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2026",
+      "financial_metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill..."
+      ],
+      "notes": "Car: IGM T4. named driver at FoS",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "7",
+      "Final Selection": "SELECT",
+      "Name": "Gordon Murray",
+      "Clean Name": "Gordon Murray",
+      "Firm": "Gordon Murray Group (Gordon Murray Automotive / Gordon Murray Design)",
+      "Clean Company": "Gordon Murray Group",
+      "Role": "Founder/Chairman & designer (private entrant)",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2026",
+      "Attendance probability": "Tier 1 - confirmed / near-certain",
+      "Identity match": "A",
+      "Base Score": "23",
+      "Selection Score": "56",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+      "Notes": "Car: IGM T4. named driver at FoS",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "120,000,000",
+      "AUM Currency": "USD",
+      "AUM USD Approx": "120,000,000",
+      "Financial Scale Display": "Owner/chairman of Gordon Murray Group; company received a $120M growth invest...",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "120000000",
+      "Verified AUM / AUA Currency": "USD",
+      "Verified AUM / AUA USD Approx": "120000000",
+      "Verified Metric Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Gordon Murray\" \"Gordon Murray Group\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Gordon Murray\" \"Gordon Murray Group\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Gordon Murray Group\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gordon Murray Group",
+        "url": "https://www.gordonmurraygroup.com/group",
+        "snippet": "# Gordon Murray Group. **DRIVING PERFECTION DELIVERS THE ULTIMATE DRIVING EXPERIENCE THROUGH LIGHTWEIGHT, INNOVATION AND DESIGN**. Gordon Murray Group represents the pinnacle of British advanced engineering and design. The Gordon Murray Group (GMG) comprises two industry-leading and symbiotic divisions: Gordon Murray Advanced Engineering (GMAe) and Gordon Murray Automotive (GMA). GMAe is at the forefront of design and innovation which enables engineering excellence to deliver the greatest supercars in the world. GMA delivers driving perfection through exclusive hand built precisely engineered, lightweight supercars. ## GORDON MURRAY GROUP - GLOBAL SITES. The Gordon Murray Group has its global headquarters in Surrey, United Kingdom where a new innovation campus is under construction at Highams Park that will house Gordon Murray Group. Around the world, the Group’s network of service and service support centres will ensure owners of Gordon Murray Automotive vehicles receive the highest levels of customer service. ### Service Centres. ### Service Support Centres.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Gordon Murray Group",
+        "url": "https://www.gordonmurraygroup.com/group",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Gordon Murray Group. **DRIVING PERFECTION DELIVERS THE ULTIMATE DRIVING EXPERIENCE THROUGH LIGHTWEIGHT, INNOVATION AND DESIGN**. Gordon Murray Group represents the pinnacle of British advanced engineering and design. The Gordon Murray Group (GMG) comprises two industry-leading and symbiotic divisions: Gordon Murray Advanced Engineering (GMAe) and Gordon Murray Automotive (GMA). GMAe is at the forefront of design and innovation which enables engineering excellence to deliver the greatest supercars in the world. GMA delivers driving perfection through exclusive hand built precisely engineered, lightweight supercars. ## GORDON MURRAY GROUP - GLOBAL SITES. The Gordon Murray Group has its global headquarters in Surrey, United Kingdom where a new innovation campus is under construction at Highams Park that will house Gordon Murray Group. Around the world, the Group’s network of service and service support centres will ensure owners of Gordon Murray Automotive vehicles receive the highest levels of customer service. ### Service Centres. ### Service Support Centres."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "7",
+    "Final Selection": "SELECT",
+    "Name": "Gordon Murray",
+    "Clean Name": "Gordon Murray",
+    "Firm": "Gordon Murray Group (Gordon Murray Automotive / Gordon Murray Design)",
+    "Clean Company": "Gordon Murray Group",
+    "Role": "Founder/Chairman & designer (private entrant)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2026",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "23",
+    "Selection Score": "56",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+    "Notes": "Car: IGM T4. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "120,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "120,000,000",
+    "Financial Scale Display": "Owner/chairman of Gordon Murray Group; company received a $120M growth invest...",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "120000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "120000000",
+    "Verified Metric Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

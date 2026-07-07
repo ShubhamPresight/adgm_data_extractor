@@ -1,0 +1,336 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Stuart Parkinson"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "New CEO setting family-office growth and governance priorities",
+        "Stonehage Fleming/Corient transaction creates Abu Dhabi bridge via Mubadala-backed capital",
+        "ADGM as a regulated GCC platform for global families"
+      ],
+      "chairman_hook": "Congratulate him on taking over Stonehage Fleming in January 2025, then pivot to the Corient transaction: “With Mubadala-linked capital now part of the story, Abu Dhabi should be a practical platform, not just a market.”",
+      "business_opportunity": "Position ADGM as the GCC governance, succession, structuring and co-investment access point for Stonehage Fleming/Corient families seeking regulated Abu Dhabi exposure.",
+      "uae_abu_dhabi_bridge": "Strongest evidenced bridge is Reuters/input describing Corient as Mubadala-backed in the Stonehage Fleming/Stanhope acquisition; no direct Parkinson UAE/ADGM activity is evidenced.",
+      "latest_or_historical_signal": "His January 2025 CEO appointment, followed by Stonehage Fleming agreeing to join Corient, creates an integration moment before client proposition and regional strategy are fixed.",
+      "research_gaps_that_matter": [
+        "Confirm whether the Corient transaction has closed and Parkinson’s role in integration; this changes whether to speak to Stonehage standalone or Corient group strategy.",
+        "Confirm any Stonehage Fleming UAE, Abu Dhabi or ADGM footprint; provided evidence does not show a direct regional operating presence.",
+        "Confirm Parkinson’s prior Middle East experience; forum profile says four continents but does not specify the region.",
+        "Run formal sanctions, adverse media, litigation and register checks; input no-match is not definitive clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Stuart Parkinson",
+      "primary_role": "Group CEO, appointed January 2025",
+      "organization": "Stonehage Fleming",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: £135bn group AUM (2025))",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "New CEO; Corient/Mubadala bridge; family-office gateway pitch",
+      "quick_bio": "New Group CEO of Stonehage Fleming, appointed January 2025 after 30+ years in international banking and wealth; now steering a multi-family-office platform through a Corient transaction linked to Mubadala-backed capital.",
+      "purpose_of_meeting": "Position ADGM as the GCC family-office gateway for Stonehage Fleming/Corient clients needing governance, succession, structuring and Abu Dhabi access.",
+      "source_of_wealth": "Executive career in international private banking, wealth management and family-office leadership; no personal wealth estimate provided.",
+      "career_highlights": [
+        "January 2025 CEO appointment: first-meeting congratulations land well; he is setting growth priorities, governance tone and client proposition now.",
+        "30+ years across banking and financial services, with work across four continents: frame ADGM as a global, not regional, wealth platform.",
+        "Stonehage Fleming agreed to join Miami-based Corient; Reuters describes Corient as Mubadala-backed: strongest Abu Dhabi bridge for client-platform discussion."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi bridge: Reuters source labels Corient as Mubadala-backed in the Stonehage Fleming/Stanhope acquisition.",
+        "No evidenced UAE office or prior Abu Dhabi activity for Parkinson in provided sources; confirm before implying regional track record.",
+        "Forum profile says work across four continents; geography unspecified, so nationality and Middle East experience remain unconfirmed."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Stonehage Fleming’s UHNW family client base -> use Abu Dhabi GP/Yas as a private salon for ADGM succession and investment-platform conversations.",
+        "Wealth & Family Offices: >£18bn managed and 900+ employees, with Corient combination cited above $214bn client assets -> pitch ADGM as GCC booking and governance hub.",
+        "Luxury Tourism & Hospitality: World Family Office Forum 2026 panellist signal -> replicate a closed Abu Dhabi family-office salon around culture, hospitality and governance."
+      ],
+      "icebreakers": "Yas angle: “Your clients value privacy and access -> connect this to an ADGM next step; Paddock angle: would a small Abu Dhabi GP weekend work as a governance-and-capital salon?” -> test curated ADGM invite list; Paddock angle: “Where do families want co-investment access but institutional guardrails?” -> position ADGM structures; Second-act angle: “You took the CEO role just as Corient entered the picture - what should not change for families?” -> hear integration priorities",
+      "red_flags": "Input notes sanctions/PEP no match; not definitive clearance. No adverse media, litigation or register issues evidenced in supplied data; verify before meeting.",
+      "footnote_1": "1 Stonehage Fleming announced Parkinson as Group CEO, appointed January 2025.",
+      "footnote_2": "2 Reuters/input: Corient deal; combined client assets are not Parkinson’s wealth.",
+      "footnote_3": "3 Sanctions “no match” is not definitive; adverse media and litigation not comprehensively screened."
+    },
+    "data_quality_flags": [
+      "Identity match is marked B and attendance probability Tier 4 speculative; confirm meeting likelihood and exact identity.",
+      "No direct Parkinson UAE/ADGM activity is evidenced; Abu Dhabi bridge rests on the Mubadala-backed Corient transaction.",
+      "Financial data conflicts: input cites £135bn group AUM, while verified standalone figure says >£18bn; treat as platform assets, not personal net worth.",
+      "Kruncher returned person not found and no valid portrait URL is available."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Stuart Parkinson",
+    "generated_at": "2026-07-06T18:43:42.221289+00:00",
+    "source_fanout": {
+      "query_person_name": "Stuart Parkinson",
+      "query_company_name": "Stonehage Fleming",
+      "query_person_type": "executive"
+    },
+    "csv_profile": {
+      "overall_rank": "48",
+      "final_selection": "SELECT",
+      "name": "Stuart Parkinson",
+      "clean_name": "Stuart Parkinson",
+      "firm": "Stonehage Fleming",
+      "clean_company": "Stonehage Fleming",
+      "role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+      "category": "Executive/Attendee",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£135bn group AUM (2025)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "£135bn group AUM (2025)",
+      "verified_metric_type": "Client assets / family-office platform",
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+        "https://en.wikipedia.org/wiki/Stonehage_Fleming"
+      ],
+      "source_urls": [
+        "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+        "https://www.linkedin.com/in/stuart-parkinson-a119155b",
+        "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+        "https://www.linkedin.com/company/stonehage-fleming",
+        "https://www.stonehagefleming.com"
+      ],
+      "notes": "Appointed Group CEO Jan 2025.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Verified / partially updated via web search",
+      "verification_notes": "Post-acquisition Corient combined client assets differ from Stonehage standalone assets; do not combine unless using Corient group."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Stuart Parkinson",
+        "companyName": "Stonehage Fleming",
+        "type": "executive"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Stuart Parkinson",
+            "companyName": "Stonehage Fleming",
+            "type": "executive"
+          },
+          "warning": "Kruncher returned HTTP 400: {\"metadata\":{\"code\":\"Error102\",\"title\":\"Missing input parameter\",\"description\":\"You should add an input parameter as specified in the documentation\"},\"data\":\"type must be one of: founder, investor, employee\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Stuart Parkinson",
+            "companyName": "Stonehage Fleming",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Stuart Parkinson",
+      "organization": "Stonehage Fleming",
+      "role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+      "category": "Executive/Attendee",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "£135bn group AUM (2025)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Client assets / family-office platform",
+      "source_urls": [
+        "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+        "https://www.linkedin.com/in/stuart-parkinson-a119155b",
+        "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+        "https://www.linkedin.com/company/stonehage-fleming",
+        "https://www.stonehagefleming.com"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+        "https://en.wikipedia.org/wiki/Stonehage_Fleming"
+      ],
+      "notes": "Appointed Group CEO Jan 2025.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "48",
+      "Final Selection": "SELECT",
+      "Name": "Stuart Parkinson",
+      "Clean Name": "Stuart Parkinson",
+      "Firm": "Stonehage Fleming",
+      "Clean Company": "Stonehage Fleming",
+      "Role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+      "Category": "Executive/Attendee",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£135bn group AUM (2025)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+      "Associated Org Match": "Stonehage Fleming",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "Acquired by Corient (CI Financial), 2026",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400 | https://www.linkedin.com/in/stuart-parkinson-a119155b | https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/ | https://www.linkedin.com/company/stonehage-fleming | https://www.stonehagefleming.com",
+      "Notes": "Appointed Group CEO Jan 2025.",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "135,000,000,000",
+      "AUM Currency": "GBP",
+      "AUM USD Approx": "171,450,000,000",
+      "Financial As-of / Date": "2025",
+      "Financial Scale Display": "£135bn group AUM (2025)",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+      "Verification Pass Status": "Verified / partially updated via web search",
+      "Verified Metric Type": "Client assets / family-office platform",
+      "Verified AUM / AUA Value": "18000000000",
+      "Verified AUM / AUA Currency": "GBP",
+      "Verified AUM / AUA USD Approx": "22860000000",
+      "Verified Assets / Portfolio / Revenue Detail": "Stonehage Fleming manages >£18bn and 900+ employees; Reuters 2025 says acquisition with Stanhope brings >$214bn client assets to Corient.",
+      "Verified Metric As-of Date": "2025-2026",
+      "Verified Metric Source URLs": "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/ | https://en.wikipedia.org/wiki/Stonehage_Fleming",
+      "Verification Notes": "Post-acquisition Corient combined client assets differ from Stonehage standalone assets; do not combine unless using Corient group."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Stuart Parkinson\" \"Stonehage Fleming\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Stonehage Fleming\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Stuart Parkinson\" \"Stonehage Fleming\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Stuart Parkinson\" \"Stonehage Fleming\" history founder ownership investment sponsorship"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stonehage Fleming announces new Group CEO Stuart Parkinson | Stonehage Fleming",
+        "url": "https://www.stonehagefleming.com/esg/stonehage-fleming-announces-new-group-ceo",
+        "snippet": "These cookies provide the user with functionality that includes allowing you to navigate between pages, see error messages and protect any information that you decide to send to us. Analytics cookies provide us with information on how you use our website so that we may provide more relevant information to you, as well as additional information that is directly related to the content you are browsing. ## Stonehage Fleming announces new Group CEO. It is with great pleasure that Stonehage Fleming announces the appointment of Stuart Parkinson as our new Group CEO. With over 30 years of international experience in banking and financial services, Stuart brings impressive credentials to his new responsibilities at Stonehage Fleming. “Stuart is a highly experienced global financial services leader and we are proud to welcome him as CEO of Stonehage Fleming,” said Giuseppe Ciucci, Executive Chairman of Stonehage Fleming. The global Stonehage Fleming team welcomes Stuart to the business.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Stuart Parkinson, Group CEO of Stonehage Fleming, Joins World Family Office Forum Europe 2026 | Connect Group",
+        "url": "https://www.connectgroup.global/news/stuart-parkinson%2C-group-ceo-of-stonehage-fleming%2C-joins-world-family-office-forum-europe-2026",
+        "snippet": "# Stuart Parkinson, Group CEO of Stonehage Fleming, Joins World Family Office Forum Europe 2026. Connect Group is pleased to announce that **Stuart Parkinson**, Group CEO of Stonehage Fleming, will be joining the **World Family Office Forum Europe 2026** as a panellist. With over 30 years of international leadership experience across banking, wealth, and financial services, Stuart brings a global perspective shaped by work across four continents. Since joining Stonehage Fleming in January 2025 as CEO and Board Member, he has been leading one of the world’s most established multi-family offices, known for its long-term approach to wealth management and governance. Stuart is widely recognised for his client-centric leadership style and his ability to build and lead high-performing teams, while maintaining a strong focus on strategic growth, risk management, and governance. **Event:** World Family Office Forum Europe 2026. In this panel discussion, Stuart will join fellow industry leaders to explore how family offices are positioning capital in an increasingly complex global environment.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Stonehage Fleming taps Lombard Odier for next CEO",
+        "url": "https://www.pionline.com/investing/stonehage-fleming-taps-lombard-odier-stuart-parkinson-next-ceo",
+        "snippet": "Stuart Parkinson was named as group CEO of UK family office firm Stonehage Fleming, joining from Lombard, according to a news release.",
+        "intent": "latest_relevant_news"
+      },
+      {
+        "title": "Stonehage Fleming joins Corient, a US wealth manager, in Miami.",
+        "url": "https://www.linkedin.com/posts/stuart-parkinson-a119155b_wealthmanagement-financialservices-impact-activity-7368967305914982402-2GKC",
+        "snippet": "I am excited to announce that Stonehage Fleming has agreed to join Corient, a US wealth manager headquartered in Miami that is dedicated to",
+        "intent": "latest_relevant_news"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Stonehage Fleming announces new Group CEO Stuart Parkinson | Stonehage Fleming",
+        "url": "https://www.stonehagefleming.com/esg/stonehage-fleming-announces-new-group-ceo",
+        "intent": "direct_abu_dhabi_link",
+        "text": "These cookies provide the user with functionality that includes allowing you to navigate between pages, see error messages and protect any information that you decide to send to us. Analytics cookies provide us with information on how you use our website so that we may provide more relevant information to you, as well as additional information that is directly related to the content you are browsing. ## Stonehage Fleming announces new Group CEO. It is with great pleasure that Stonehage Fleming announces the appointment of Stuart Parkinson as our new Group CEO. With over 30 years of international experience in banking and financial services, Stuart brings impressive credentials to his new responsibilities at Stonehage Fleming. “Stuart is a highly experienced global financial services leader and we are proud to welcome him as CEO of Stonehage Fleming,” said Giuseppe Ciucci, Executive Chairman of Stonehage Fleming. The global Stonehage Fleming team welcomes Stuart to the business."
+      },
+      {
+        "title": "Stuart Parkinson, Group CEO of Stonehage Fleming, Joins World Family Office Forum Europe 2026 | Connect Group",
+        "url": "https://www.connectgroup.global/news/stuart-parkinson%2C-group-ceo-of-stonehage-fleming%2C-joins-world-family-office-forum-europe-2026",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Stuart Parkinson, Group CEO of Stonehage Fleming, Joins World Family Office Forum Europe 2026. Connect Group is pleased to announce that **Stuart Parkinson**, Group CEO of Stonehage Fleming, will be joining the **World Family Office Forum Europe 2026** as a panellist. With over 30 years of international leadership experience across banking, wealth, and financial services, Stuart brings a global perspective shaped by work across four continents. Since joining Stonehage Fleming in January 2025 as CEO and Board Member, he has been leading one of the world’s most established multi-family offices, known for its long-term approach to wealth management and governance. Stuart is widely recognised for his client-centric leadership style and his ability to build and lead high-performing teams, while maintaining a strong focus on strategic growth, risk management, and governance. **Event:** World Family Office Forum Europe 2026. In this panel discussion, Stuart will join fellow industry leaders to explore how family offices are positioning capital in an increasingly complex global environment."
+      },
+      {
+        "title": "Stonehage Fleming taps Lombard Odier for next CEO",
+        "url": "https://www.pionline.com/investing/stonehage-fleming-taps-lombard-odier-stuart-parkinson-next-ceo",
+        "intent": "latest_relevant_news",
+        "text": "Stuart Parkinson was named as group CEO of UK family office firm Stonehage Fleming, joining from Lombard, according to a news release."
+      },
+      {
+        "title": "Stonehage Fleming joins Corient, a US wealth manager, in Miami.",
+        "url": "https://www.linkedin.com/posts/stuart-parkinson-a119155b_wealthmanagement-financialservices-impact-activity-7368967305914982402-2GKC",
+        "intent": "latest_relevant_news",
+        "text": "I am excited to announce that Stonehage Fleming has agreed to join Corient, a US wealth manager headquartered in Miami that is dedicated to"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "48",
+    "Final Selection": "SELECT",
+    "Name": "Stuart Parkinson",
+    "Clean Name": "Stuart Parkinson",
+    "Firm": "Stonehage Fleming",
+    "Clean Company": "Stonehage Fleming",
+    "Role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+    "Category": "Executive/Attendee",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£135bn group AUM (2025)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+    "Associated Org Match": "Stonehage Fleming",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Acquired by Corient (CI Financial), 2026",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400 | https://www.linkedin.com/in/stuart-parkinson-a119155b | https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/ | https://www.linkedin.com/company/stonehage-fleming | https://www.stonehagefleming.com",
+    "Notes": "Appointed Group CEO Jan 2025.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "135,000,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "171,450,000,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "£135bn group AUM (2025)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+    "Verification Pass Status": "Verified / partially updated via web search",
+    "Verified Metric Type": "Client assets / family-office platform",
+    "Verified AUM / AUA Value": "18000000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "22860000000",
+    "Verified Assets / Portfolio / Revenue Detail": "Stonehage Fleming manages >£18bn and 900+ employees; Reuters 2025 says acquisition with Stanhope brings >$214bn client assets to Corient.",
+    "Verified Metric As-of Date": "2025-2026",
+    "Verified Metric Source URLs": "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/ | https://en.wikipedia.org/wiki/Stonehage_Fleming",
+    "Verification Notes": "Post-acquisition Corient combined client assets differ from Stonehage standalone assets; do not combine unless using Corient group."
+  }
+}

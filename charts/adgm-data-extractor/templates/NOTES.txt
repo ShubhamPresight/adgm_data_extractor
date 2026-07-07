@@ -1,0 +1,12 @@
+ADGM Data Extractor has been installed.
+
+Service name:
+  {{ include "adgm-data-extractor.fullname" . }}
+
+Health check inside the cluster:
+  http://{{ include "adgm-data-extractor.fullname" . }}.{{ .Release.Namespace }}.svc.cluster.local/health
+
+Example GET call inside the cluster:
+  http://{{ include "adgm-data-extractor.fullname" . }}.{{ .Release.Namespace }}.svc.cluster.local/api/dossiers?name=Tookitaki&subject_type=organization
+
+If ingress is enabled, call the configured ingress host instead.

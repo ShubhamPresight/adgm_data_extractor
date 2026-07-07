@@ -1,0 +1,143 @@
+{
+  "generated_for": "George Weston",
+  "generated_at": "2026-07-06T18:43:19.578445+00:00",
+  "source_fanout": {
+    "query_person_name": "George Weston",
+    "query_company_name": "Wittington Investments Limited",
+    "query_person_type": "executive"
+  },
+  "csv_profile": {
+    "overall_rank": "39",
+    "final_selection": "SELECT",
+    "name": "George Weston",
+    "clean_name": "George Weston",
+    "firm": "Wittington Investments Limited",
+    "clean_company": "Wittington Investments Limited",
+    "role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+    "category": "Executive/Attendee",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "A",
+    "selection_score": "43",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£17.746 billion",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "£17.746 billion",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ"
+    ],
+    "source_urls": [
+      "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "https://uk.linkedin.com/company/souter-investments-limited",
+      "https://www.souterinvestments.com/"
+    ],
+    "notes": "Named Weston family principal.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "George Weston",
+      "companyName": "Wittington Investments Limited",
+      "type": "executive"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "George Weston",
+          "companyName": "Wittington Investments Limited",
+          "type": "executive"
+        },
+        "warning": "Kruncher returned HTTP 400: {\"metadata\":{\"code\":\"Error102\",\"title\":\"Missing input parameter\",\"description\":\"You should add an input parameter as specified in the documentation\"},\"data\":\"type must be one of: founder, investor, employee\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "George Weston",
+          "companyName": "Wittington Investments Limited",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "George Weston",
+    "organization": "Wittington Investments Limited",
+    "role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+    "category": "Executive/Attendee",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "£17.746 billion",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "https://uk.linkedin.com/company/souter-investments-limited",
+      "https://www.souterinvestments.com/"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ"
+    ],
+    "notes": "Named Weston family principal.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "39",
+    "Final Selection": "SELECT",
+    "Name": "George Weston",
+    "Clean Name": "George Weston",
+    "Firm": "Wittington Investments Limited",
+    "Clean Company": "Wittington Investments Limited",
+    "Role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+    "Category": "Executive/Attendee",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "21",
+    "Selection Score": "43",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£17.746 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Sir Brian Souter",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+    "Notes": "Named Weston family principal.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "17,746,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "22,537,420,000",
+    "Financial Scale Display": "£17.746 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "17746000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "22537420000",
+    "Verified Metric Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

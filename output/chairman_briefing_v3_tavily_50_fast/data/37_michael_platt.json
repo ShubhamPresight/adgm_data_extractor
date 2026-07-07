@@ -1,0 +1,349 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Michael Platt"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "Proprietary-capital platform, not conventional third-party hedge fund",
+        "ADGM fit should be framed around principal capital, talent and operating certainty",
+        "Regulatory/tax sensitivity matters: recent UK tax litigation and prior return of external capital"
+      ],
+      "chairman_hook": "“Your 2015 move to return external capital looks more like the future of private capital than old hedge-fund fundraising; what would make Abu Dhabi useful for that model?”",
+      "business_opportunity": "Position ADGM as a discreet principal-capital and family-office platform for BlueCrest-style proprietary trading, structuring, talent access and Gulf-Asia capital connectivity.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the supplied search results; strongest bridge is London-based proprietary capital considering an ADGM-style private-capital operating base.",
+      "latest_or_historical_signal": "Reuters/FT/FN-cited 2025-2026 data flags BlueCrest as mainly partner/proprietary capital, with 2026 UK tax litigation; lead with certainty and discretion, not public fundraising.",
+      "research_gaps_that_matter": [
+        "Confirm any actual Abu Dhabi, ADGM, UAE or regional office/touchpoint before using a local-commitment angle.",
+        "Confirm meeting attendance and whether Platt himself, BlueCrest executives or family-office representatives will attend.",
+        "Confirm current regulatory/register status and litigation posture because this affects how directly to raise ADGM operating certainty."
+      ]
+    },
+    "bio_information": {
+      "name": "Michael Platt",
+      "primary_role": "Principal / Founder",
+      "organization": "BlueCrest Capital Management",
+      "nationality": "British",
+      "net_worth_label": "US$20.9bn public estimate, 2025-2026",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png\" alt=\"Michael Platt headshot\" />",
+      "net_worth_phrase": "US$20.9bn public estimate",
+      "meeting_reason": "Private-capital principal; test whether Abu Dhabi can be useful",
+      "quick_bio": "BlueCrest founder who returned external capital in 2015 and now runs mainly partner/proprietary capital; high-conviction macro allocator with meaningful regulatory and tax sensitivities.",
+      "purpose_of_meeting": "Open a principal-to-principal conversation on ADGM as a base for private capital, talent and Gulf-Asia market access.",
+      "source_of_wealth": "Hedge fund founding economics and proprietary BlueCrest trading; verified estimate is personal net worth, not AUM.",
+      "career_highlights": [
+        "Built BlueCrest from 2000 into a leading hedge-fund platform; proves talent-platform building relevant to Abu Dhabi’s manager ecosystem.",
+        "Returned external capital in 2015 to a Private Investment Partnership; meeting angle is family-office-grade discretion rather than client fundraising.",
+        "Recent sources cite $3.9bn managed and ~$15bn trading power; scale is deployable proprietary capital, not third-party AUM."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE/ADGM link not evidenced in supplied search results; confirm before referencing regional commitments.",
+        "Current location evidenced as Greater London/United Kingdom; bridge is London-to-ADGM private-capital continuity.",
+        "LSE education is evidenced; use only as a markets/talent opener if direct UAE link remains thin."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: no motorsport asset evidenced; macro/private-capital lens -> invite views on financing mobility supply-chain champions around Yas.",
+        "Wealth & Family Offices: BlueCrest shifted to partner/proprietary capital -> position ADGM as a discreet base for principal capital, structuring and talent.",
+        "Luxury Tourism & Hospitality: ultra-high-net-worth London-based principal -> curate Abu Dhabi access around capital, culture and premium hospitality if attendance confirmed."
+      ],
+      "icebreakers": "ADGM angle: “Your 2015 shift away from external capital was ahead of the industry - what would make Abu Dhabi useful for that model?” -> test family-office fit; London angle: “Where does ADGM remove friction for principals who want London discipline with Gulf access?” -> surface structuring needs; Second-act angle: “After building then internalising BlueCrest, what talent environment matters now?” -> discuss quant/macro talent",
+      "red_flags": "Sanctions: supplied data says no match, not clearance; adverse context includes 2026 UK tax litigation and regulatory/tax issues; confirm current register status.",
+      "footnote_1": "Verified public estimate in supplied data; not AUM or company revenue.",
+      "footnote_2": "2015 external-capital return reframes him as proprietary/family-office capital.",
+      "footnote_3": "No-match sanctions result is not definitive clearance; register status needs confirmation."
+    },
+    "data_quality_flags": [
+      "Direct UAE/Abu Dhabi/ADGM link was not evidenced in the supplied search results.",
+      "OpenSanctions/no-match language in the input is not definitive sanctions clearance.",
+      "Identity match is marked B and LinkedIn gap is noted; confirm selected Michael Platt before use.",
+      "Regulatory/tax issues are flagged in supplied verification notes; treat cautiously and verify current status."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Michael Platt",
+    "generated_at": "2026-07-06T18:43:11.970375+00:00",
+    "source_fanout": {
+      "query_person_name": "Michael Platt",
+      "query_company_name": "BlueCrest Capital Management",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "37",
+      "final_selection": "SELECT",
+      "name": "Michael Platt",
+      "clean_name": "Michael Platt",
+      "firm": "BlueCrest Capital Management (founder; now family office managing own capital)",
+      "clean_company": "BlueCrest Capital Management",
+      "role": "Principal / Founder",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "44",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "public financial press",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+      "verified_metric_type": "Net worth and proprietary/family-office capital",
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/world/uk/bluecrest-loses-200-million-battle-against-uk-tax-authority-2026-07-01/",
+        "https://www.ft.com/content/dbd16db5-56c0-4bbd-9d1b-435375d1e3af",
+        "https://www.fnlondon.com/articles/bluecrest-capitals-uk-revenue-surges-149-2be6757c"
+      ],
+      "source_urls": [
+        "Sunday Times Rich List (seed)",
+        "public financial press",
+        "https://www.linkedin.com/company/bluecrest-capital-management/",
+        "https://www.bluecrestcapital.com/"
+      ],
+      "notes": "BlueCrest founder, now largely managing own capital; family-office principal.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Verified / updated via web search",
+      "verification_notes": "BlueCrest is no longer external-client hedge fund; classify as family office / proprietary capital. Regulatory and tax issues should be flagged."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Michael Platt",
+        "companyName": "BlueCrest Capital Management",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Michael Platt",
+            "companyName": "BlueCrest Capital Management",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Michael Platt",
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/michael-platt-a95864a3",
+        "tags": "[{\"key\":\"years_working\",\"label\":\"25 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/michael-platt-a95864a3\",\"linkedinPermalink\":\"michael-platt-a95864a3\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"4K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/michael-platt-a95864a3\",\"linkedinPermalink\":\"michael-platt-a95864a3\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "United Kingdom",
+        "city": "Greater London",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png",
+          "fullName": "Michael Platt",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"years_working\",\"label\":\"25 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/michael-platt-a95864a3\",\"linkedinPermalink\":\"michael-platt-a95864a3\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"4K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/michael-platt-a95864a3\",\"linkedinPermalink\":\"michael-platt-a95864a3\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/michael-platt-a95864a3\"}]",
+          "highlights": "[\"CEO of BlueCrest Capital Management, specializing in investment management.\",\"Built BlueCrest into a leading global hedge fund and investment firm.\",\"Recognized as a prominent figure in the global hedge fund industry.\"]",
+          "pastExperience": "[{\"role\":\"CEO\",\"name\":\"BlueCrest Capital Management . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/bluecrest_capital_management___undefined_logo_linkedinapi_png\",\"website_url\":\"https://bluecrestinc.com\",\"startDate\":\"12/2000\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"609582\",\"isCurrent\":false}]",
+          "education": "[{\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/thelondonschoolofeconomicsandpoliticalscience_lse__logo_linkedinapi_png\",\"universityName\":\"The London School of Economics and Political Science (LSE)\",\"degree\":\"null, null\",\"person_degree_level\":null,\"startDate\":null,\"completionDate\":null,\"date\":\"\",\"schoolDomain\":null}]",
+          "shortBio": "CEO of BlueCrest Capital Management, a prominent investment firm with extensive experience in global financial markets.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Greater London",
+          "addressWithoutCountry": "Greater London",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":1,\"row_number\":1},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"307 Months\",\"row_number\":307.088295687885},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"BlueCrest Capital Management . undefined, CEO\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Finance\",\"list_of_skills\":\"Investment management, hedge fund operations, capital allocation, financial strategy\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, corporate strategy, organizational leadership\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**BlueCrest Capital Management . undefined, CEO** • (Dec 2000 - Present) • 25 Years 7 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[\"**The London School of Economics and Political Science (LSE), null, null**\"]}",
+          "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 4408,
+          "yearOfBirth": "1968",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Michael",
+          "surname": "Platt",
+          "linkedinUrl": "https://www.linkedin.com/in/michael-platt-a95864a3",
+          "description": "CEO at BlueCrest Capital Management",
+          "source": "person_research_api",
+          "key": "person_research_api_michael_platt",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Michael Platt",
+      "organization": "BlueCrest Capital Management",
+      "role": "Principal / Founder",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/michael-platt-a95864a3",
+      "kruncher_full_name": "Michael Platt",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "executive",
+      "events": "",
+      "financial_metric": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Net worth and proprietary/family-office capital",
+      "source_urls": [
+        "Sunday Times Rich List (seed)",
+        "public financial press",
+        "https://www.linkedin.com/company/bluecrest-capital-management/",
+        "https://www.bluecrestcapital.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/world/uk/bluecrest-loses-200-million-battle-against-uk-tax-authority-2026-07-01/",
+        "https://www.ft.com/content/dbd16db5-56c0-4bbd-9d1b-435375d1e3af",
+        "https://www.fnlondon.com/articles/bluecrest-capitals-uk-revenue-surges-149-2be6757c"
+      ],
+      "notes": "BlueCrest founder, now largely managing own capital; family-office principal.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "37",
+      "Final Selection": "SELECT",
+      "Name": "Michael Platt",
+      "Clean Name": "Michael Platt",
+      "Firm": "BlueCrest Capital Management (founder; now family office managing own capital)",
+      "Clean Company": "BlueCrest Capital Management",
+      "Role": "Principal / Founder",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "44",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "public financial press",
+      "Associated Org Match": "BlueCrest (Michael Platt family office)",
+      "Org Type": "fund",
+      "Org Beneficial owner / principals": "Michael Platt",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "15",
+      "Source URLs": "Sunday Times Rich List (seed) | public financial press | https://www.linkedin.com/company/bluecrest-capital-management/ | https://www.bluecrestcapital.com/",
+      "Notes": "BlueCrest founder, now largely managing own capital; family-office principal.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "public financial press",
+      "Verification Pass Status": "Verified / updated via web search",
+      "Verified Metric Type": "Net worth and proprietary/family-office capital",
+      "Verified Net Worth Value": "20900000000",
+      "Verified Net Worth Currency": "USD",
+      "Verified Net Worth USD Approx": "20900000000",
+      "Verified AUM / AUA Value": "3900000000",
+      "Verified AUM / AUA Currency": "USD",
+      "Verified AUM / AUA USD Approx": "3900000000",
+      "Verified Assets / Portfolio / Revenue Detail": "BlueCrest manages mainly partner/proprietary capital; Reuters/FT report external capital was returned in 2015; Times/FN report ~$3.9bn managed and ~$15bn trading power / UK arm revenue £130.8m.",
+      "Verified Metric As-of Date": "2025-2026",
+      "Verified Metric Source URLs": "https://www.reuters.com/world/uk/bluecrest-loses-200-million-battle-against-uk-tax-authority-2026-07-01/ | https://www.ft.com/content/dbd16db5-56c0-4bbd-9d1b-435375d1e3af | https://www.fnlondon.com/articles/bluecrest-capitals-uk-revenue-surges-149-2be6757c",
+      "Verification Notes": "BlueCrest is no longer external-client hedge fund; classify as family office / proprietary capital. Regulatory and tax issues should be flagged."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Michael Platt\" \"BlueCrest Capital Management\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Michael Platt\" \"BlueCrest Capital Management\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"BlueCrest Capital Management\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Michael Platt (financier) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Platt_(financier)",
+        "snippet": "* Edit&action=edit \"Edit this page [e]\"). **Michael Edward Platt** (born 18 March 1968) is a British billionaire hedge fund manager. He is the co-founder and managing director of BlueCrest Capital Management, Europe's third-largest hedge-fund firm which he co-founded in 2000. He is Britain's wealthiest hedge fund manager according to *Forbes*, with an estimated wealth of US$18 billion as of December 2024. [edit&action=edit&section=1 \"Edit section: Early life\")]. [edit&action=edit&section=2 \"Edit section: Investment career\")]. [edit&action=edit&section=3 \"Edit section: Early career\")]. [edit&action=edit&section=4 \"Edit section: BlueCrest Capital\")]. In his letter to investors explaining the change, Platt explained that \"Recent developments in the industry, including, among other things, downward pressure on fee levels, the increasing cost of hiring the best portfolio management talent and the difficulty in tailoring investment products to meet the individual needs and constraints of a large number of diverse investors, have all significantly reduced industry profitability and flexibility.\" Consequently \"BlueCrest believes that a transition to a Private Investment Partnership model is now appropriate for the business.\". In March 2019, he was named one of the highest-earning hedge fund managers and traders by *Forbes*.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Michael Platt (financier) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Platt_(financier)",
+        "intent": "direct_abu_dhabi_link",
+        "text": "* Edit&action=edit \"Edit this page [e]\"). **Michael Edward Platt** (born 18 March 1968) is a British billionaire hedge fund manager. He is the co-founder and managing director of BlueCrest Capital Management, Europe's third-largest hedge-fund firm which he co-founded in 2000. He is Britain's wealthiest hedge fund manager according to *Forbes*, with an estimated wealth of US$18 billion as of December 2024. [edit&action=edit&section=1 \"Edit section: Early life\")]. [edit&action=edit&section=2 \"Edit section: Investment career\")]. [edit&action=edit&section=3 \"Edit section: Early career\")]. [edit&action=edit&section=4 \"Edit section: BlueCrest Capital\")]. In his letter to investors explaining the change, Platt explained that \"Recent developments in the industry, including, among other things, downward pressure on fee levels, the increasing cost of hiring the best portfolio management talent and the difficulty in tailoring investment products to meet the individual needs and constraints of a large number of diverse investors, have all significantly reduced industry profitability and flexibility.\" Consequently \"BlueCrest believes that a transition to a Private Investment Partnership model is now appropriate for the business.\". In March 2019, he was named one of the highest-earning hedge fund managers and traders by *Forbes*."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "37",
+    "Final Selection": "SELECT",
+    "Name": "Michael Platt",
+    "Clean Name": "Michael Platt",
+    "Firm": "BlueCrest Capital Management (founder; now family office managing own capital)",
+    "Clean Company": "BlueCrest Capital Management",
+    "Role": "Principal / Founder",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "public financial press",
+    "Associated Org Match": "BlueCrest (Michael Platt family office)",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "Michael Platt",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "15",
+    "Source URLs": "Sunday Times Rich List (seed) | public financial press | https://www.linkedin.com/company/bluecrest-capital-management/ | https://www.bluecrestcapital.com/",
+    "Notes": "BlueCrest founder, now largely managing own capital; family-office principal.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "BlueCrest now proprietary — largely Platt's own capital (family office)",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "public financial press",
+    "Verification Pass Status": "Verified / updated via web search",
+    "Verified Metric Type": "Net worth and proprietary/family-office capital",
+    "Verified Net Worth Value": "20900000000",
+    "Verified Net Worth Currency": "USD",
+    "Verified Net Worth USD Approx": "20900000000",
+    "Verified AUM / AUA Value": "3900000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "3900000000",
+    "Verified Assets / Portfolio / Revenue Detail": "BlueCrest manages mainly partner/proprietary capital; Reuters/FT report external capital was returned in 2015; Times/FN report ~$3.9bn managed and ~$15bn trading power / UK arm revenue £130.8m.",
+    "Verified Metric As-of Date": "2025-2026",
+    "Verified Metric Source URLs": "https://www.reuters.com/world/uk/bluecrest-loses-200-million-battle-against-uk-tax-authority-2026-07-01/ | https://www.ft.com/content/dbd16db5-56c0-4bbd-9d1b-435375d1e3af | https://www.fnlondon.com/articles/bluecrest-capitals-uk-revenue-surges-149-2be6757c",
+    "Verification Notes": "BlueCrest is no longer external-client hedge fund; classify as family office / proprietary capital. Regulatory and tax issues should be flagged."
+  }
+}

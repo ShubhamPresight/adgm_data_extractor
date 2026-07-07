@@ -1,0 +1,342 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Nico Rosberg"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "F1 champion credibility converted into venture access",
+        "Rosberg Ventures fund-of-funds for premier families and private investors",
+        "Mobility, electrification, sustainability and AI investment narrative"
+      ],
+      "chairman_hook": "You have turned paddock trust into a venture-access product; ADGM can test whether that trust travels into Gulf family-capital structures.",
+      "business_opportunity": "Explore an ADGM feeder, SPV or investor salon linking Gulf families to Rosberg Ventures’ VC access and mobility/AI dealflow.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the supplied searches; strongest bridge is F1 credibility and a potential Yas/motorsport-to-capital format.",
+      "latest_or_historical_signal": "Rosberg Ventures is described as a fund-of-funds platform with $200M+ AUM and 35+ direct startup investments, aimed at families/private investors.",
+      "research_gaps_that_matter": [
+        "Confirm any actual Abu Dhabi, Yas Marina, UAE sponsor or ADGM relationship before using an ownership or local-history angle.",
+        "Confirm current Rosberg Ventures AUM/fund close status because supplied sources mix target, claim and verified managed-capital language.",
+        "Confirm Goodwood Festival of Speed 2026 attendance because current evidence is near-certain but entry list is pending.",
+        "Run formal sanctions, adverse media, litigation and register checks; supplied data does not provide definitive diligence clearance.",
+        "Confirm Rosberg Ventures website/current legal entity details because the CSV flags website/entity information as a gap."
+      ]
+    },
+    "bio_information": {
+      "name": "Nico Rosberg",
+      "primary_role": "Founder & CEO / Principal Investor",
+      "organization": "Rosberg Ventures",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: ~$200M AUM (fund-of-funds; closed third fund raising)",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png\" alt=\"Nico Rosberg headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier-A Goodwood target: F1 champion with Rosberg Ventures fund-of-funds claiming",
+      "quick_bio": "Ex-F1 champion turned venture allocator: Rosberg Ventures offers premier families/private investors access to leading VC funds and 35+ direct startup investments, with emphasis on technology, electrification, sustainability and AI.",
+      "purpose_of_meeting": "Test whether Rosberg Ventures can route European VC access, mobility technologies and family-investor relationships through ADGM/Abu Dhabi platforms.",
+      "source_of_wealth": "Venture fund-of-funds/platform fees and personal angel/brand/media activity; AUM is managed capital, not personal wealth.",
+      "career_highlights": [
+        "2016 F1 World Champion: credibility opens paddock, sponsor and high-performance technology rooms ADGM normally reaches through institutions.",
+        "Rosberg Ventures launched 10/2022: fund-of-funds gives private families a curated route into leading VC managers, useful for ADGM wealth-platform conversations.",
+        "$200M+ AUM target/claim: enough scale for a pilot allocation discussion, but frame as managed capital - not personal net worth."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in provided searches; confirm before using Yas Marina or ADGM relationship language.",
+        "Strongest bridge: F1 credibility plus Goodwood 2026 near-certain attendance creates a motorsport-to-capital conversation.",
+        "Monte Carlo location evidenced; nationality not confirmed in supplied data, so avoid nationality-led rapport."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: F1 champion plus electrification/sustainability brand work -> convene mobility founders with ADGM capital access.",
+        "Wealth & Family Offices: fund-of-funds for premier families/private investors -> position ADGM as Gulf domicile/feeders for VC access.",
+        "Luxury Tourism & Hospitality: Goodwood FoS 2026 near-certain plus Sky F1 visibility -> replicate a paddock investor salon after confirming Abu Dhabi fit."
+      ],
+      "icebreakers": "Yas angle: “I did not see a confirmed Abu Dhabi touchpoint - where should we connect your F1-to-venture work here?” -> identify real entry point; Paddock angle: “Your fund-of-funds turns access into a product -> connect this to an ADGM next step; Second-act angle: could ADGM host a Gulf feeder?” -> test domicile appetite; Second-act angle: “You converted championship trust into VC trust.” -> invite a high-performance investor salon",
+      "red_flags": "No sanctions/PEP/adverse media/litigation/register findings provided; not clearance - confirm before commitments.",
+      "footnote_1": "1 LinkedIn/Kruncher profile evidences role, location, fund narrative and 35+ direct investments.",
+      "footnote_2": "2 CSV/Forbes/WSJ inputs evidence AUM; AUM is not personal net worth.",
+      "footnote_3": "3 Supplied UAE searches produced no direct Abu Dhabi/ADGM relationship evidence."
+    },
+    "data_quality_flags": [
+      "Nationality is not used because supplied data does not explicitly evidence it.",
+      "Net worth is not estimated; supplied AUM and platform metrics are managed capital, not personal wealth.",
+      "Direct Abu Dhabi/UAE/ADGM link is not evidenced; meeting angle should be framed as opportunity, not existing relationship.",
+      "Sanctions, adverse media, litigation and register checks are not present in the supplied data and require confirmation."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Nico Rosberg",
+    "generated_at": "2026-07-06T18:41:33.779928+00:00",
+    "source_fanout": {
+      "query_person_name": "Nico Rosberg",
+      "query_company_name": "Rosberg Ventures",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "5",
+      "final_selection": "SELECT",
+      "name": "Nico Rosberg",
+      "clean_name": "Nico Rosberg",
+      "firm": "Rosberg Ventures",
+      "clean_company": "Rosberg Ventures",
+      "role": "Founder & Principal Investor, Rosberg Ventures (ex-F1 World Champion)",
+      "category": "Founder/Owner/Principal",
+      "events": "2026, Goodwood FoS 2026",
+      "attendance_probability": "Tier 1 - confirmed / near-certain",
+      "identity_match": "B",
+      "selection_score": "57",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior capital)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund ; https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior ca...",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.wsj.com/articles/nico-rosberg-draws-on-racing-experience-as-a-venture-fund-investor-9e0d5b2f",
+        "https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund"
+      ],
+      "source_urls": [
+        "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund",
+        "https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+        "https://www.linkedin.com/in/nicorosberg"
+      ],
+      "notes": "2016 F1 World Champion; 'Full Send at FOS' teaser on official Goodwood FoS Instagram (social, grade C - corroborate); full entry list pending",
+      "research_gaps": "Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Verified / corroborated via web search",
+      "verification_notes": "AUM is venture fund-of-funds / managed capital estimate; not personal net worth."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Nico Rosberg",
+        "companyName": "Rosberg Ventures",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Nico Rosberg",
+            "companyName": "Rosberg Ventures",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "kruncherEntityPersonId": "5849a44a-cc6a-4548-9e4a-c99ad79c7d87",
+        "fullName": "Nico Rosberg",
+        "roleInCompany": "Founder & CEO",
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png",
+        "linkedinUrl": "https://www.linkedin.com/in/nicorosberg",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Rosberg X Racing . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_same_industry\",\"label\":\"3 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 1 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"16 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"300K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "Monaco",
+        "city": "Monte Carlo",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": "5849a44a-cc6a-4548-9e4a-c99ad79c7d87",
+          "employeeType": "founder",
+          "type": "founder",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png",
+          "fullName": "Nico Rosberg",
+          "roleInCompany": "Founder & CEO",
+          "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Rosberg X Racing . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_same_industry\",\"label\":\"3 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 1 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"16 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"300K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/nicorosberg\",\"linkedinPermalink\":\"nicorosberg\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/nicorosberg\"}]",
+          "highlights": "[\"Founder and CEO focusing on venture capital and strategic investments.\",\"5 years in startups.\",\"Achieved the 2016 Formula 1 World Championship title with Mercedes-AMG Petronas.\",\"Successfully transitioned from professional motorsport to a prominent venture capital and media career.\"]",
+          "pastExperience": "[{\"role\":\"Founder & CEO\",\"name\":\"Rosberg Ventures . Self-employed\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/rosberg_ventures___self-employed_logo_linkedinapi_png\",\"website_url\":\"https://rosberg.ventures\",\"startDate\":\"10/2022\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"93282696\",\"isCurrent\":true},{\"role\":\"F1 Pundit (UK, Germany, Italy)\",\"name\":\"Sky\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/bskyb_logo_linkedinapi_png\",\"website_url\":\"http://www.sky.com\",\"startDate\":\"06/2018\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"3318\",\"isCurrent\":false},{\"role\":\"F1 Pundit (UK, Germany, Italy)\",\"name\":\"Sky . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/sky___undefined_logo_linkedinapi_png\",\"website_url\":\"https://sky.com\",\"startDate\":\"01/2018\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"3318\",\"isCurrent\":false},{\"role\":\"Angel Investor\",\"name\":\"Nico Rosberg . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/nico_rosberg___undefined_logo_linkedinapi_png\",\"website_url\":null,\"startDate\":\"01/2017\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"15842137\",\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "Founder & CEO of Rosberg Ventures, angel investor, and 2016 F1 World Champion with expertise in venture capital and business development.",
+          "country": "Monaco",
+          "countryCode": "MC",
+          "city": "Monte Carlo",
+          "addressWithoutCountry": "Monte Carlo",
+          "emailAddress": "nico@rosberg.ventures",
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"5 Years\",\"row_number\":5,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"3 Years 9 Months\",\"row_number\":45,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"3 Years\",\"row_number\":3,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"5 Years\",\"row_number\":5},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":\"14 Years\",\"row_number\":14},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"10 Years\",\"row_number\":10},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":15,\"row_number\":15},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"13 Months\",\"row_number\":13.20520191649555},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"EnBW, Jungheinrich, Barilla . undefined, Brand Ambassador\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Investment & Finance\",\"list_of_skills\":\"Venture Capital, Private Equity, Start-ups, Strategic Planning\"},{\"label\":\"Business & Sales\",\"list_of_skills\":\"Sales, Customer Acquisition, Business Development, Sponsorship\"},{\"label\":\"Leadership & Performance\",\"list_of_skills\":\"Leadership, Human Performance, Sustainability, Sports Marketing\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":\"9 more\",\"list\":[\"**Sky, F1 Pundit (UK, Germany, Italy)** • (Jun 2018 - Present) • 8 Years 1 Month\",\"**Sky . undefined, F1 Pundit (UK, Germany, Italy)** • (Jan 2018 - Present) • 8 Years 6 Months\",\"**Nico Rosberg . undefined, Angel Investor** • (Jan 2017 - Present) • 9 Years 6 Months\",\"**TRE GmbH . undefined, Co-Owner and Board Member** • (Jan 2017 - Present) • 9 Years 6 Months\",\"**EnBW, Jungheinrich, Barilla, Brand Ambassador** • (Jun 2016 - Present) • 10 Years 1 Month\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 383892,
+          "yearOfBirth": "1985",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 10,
+          "name": "Nico",
+          "surname": "Rosberg",
+          "linkedinUrl": "https://www.linkedin.com/in/nicorosberg",
+          "description": "Founder Rosberg Ventures | 2016 F1 World Champion",
+          "source": "person_research_api",
+          "key": "person_research_api_nico_rosberg",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "{\"role\":\"Founder & CEO\",\"name\":\"Rosberg Ventures . Self-employed\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/rosberg_ventures___self-employed_logo_linkedinapi_png\",\"website_url\":\"https://rosberg.ventures\",\"startDate\":\"10/2022\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":\"93282696\"}"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Nico Rosberg",
+      "organization": "Rosberg Ventures",
+      "role": "Founder & CEO",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png",
+      "linkedin_url": "https://www.linkedin.com/in/nicorosberg",
+      "kruncher_full_name": "Nico Rosberg",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "founder",
+      "events": "2026, Goodwood FoS 2026",
+      "financial_metric": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior capital)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund",
+        "https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+        "https://www.linkedin.com/in/nicorosberg"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.wsj.com/articles/nico-rosberg-draws-on-racing-experience-as-a-venture-fund-investor-9e0d5b2f",
+        "https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund"
+      ],
+      "notes": "2016 F1 World Champion; 'Full Send at FOS' teaser on official Goodwood FoS Instagram (social, grade C - corroborate); full entry list pending",
+      "research_gaps": "Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "5",
+      "Final Selection": "SELECT",
+      "Name": "Nico Rosberg",
+      "Clean Name": "Nico Rosberg",
+      "Firm": "Rosberg Ventures",
+      "Clean Company": "Rosberg Ventures",
+      "Role": "Founder & Principal Investor, Rosberg Ventures (ex-F1 World Champion)",
+      "Category": "Founder/Owner/Principal",
+      "Events": "2026, Goodwood FoS 2026",
+      "Attendance probability": "Tier 1 - confirmed / near-certain",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "57",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior capital)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund ; https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+      "Goodwood Evidence #": "6",
+      "Source URLs": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund ; https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund | https://www.linkedin.com/in/nicorosberg",
+      "Notes": "2016 F1 World Champion; 'Full Send at FOS' teaser on official Goodwood FoS Instagram (social, grade C - corroborate); full entry list pending",
+      "Research Gaps": "Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "200,000,000",
+      "AUM Currency": "USD",
+      "AUM USD Approx": "200,000,000",
+      "Financial Scale Display": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior ca...",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-lates...",
+      "Verification Pass Status": "Verified / corroborated via web search",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "200000000",
+      "Verified AUM / AUA Currency": "USD",
+      "Verified AUM / AUA USD Approx": "200000000",
+      "Verified Assets / Portfolio / Revenue Detail": "Rosberg Ventures manages >$100m and aimed to exceed $200m by year-end; fund-of-funds linked to 500+ startups.",
+      "Verified Metric As-of Date": "2025",
+      "Verified Metric Source URLs": "https://www.wsj.com/articles/nico-rosberg-draws-on-racing-experience-as-a-venture-fund-investor-9e0d5b2f | https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+      "Verification Notes": "AUM is venture fund-of-funds / managed capital estimate; not personal net worth."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Nico Rosberg\" \"Rosberg Ventures\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Nico Rosberg\" \"Rosberg Ventures\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Rosberg Ventures\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nico Rosberg - Founder Rosberg Ventures | 2016 F1 World Champion",
+        "url": "https://mc.linkedin.com/in/nicorosberg",
+        "snippet": "Nico Rosberg\nFounder Rosberg Ventures | 2016 F1 World Champion\nMonte Carlo, Monaco\n500 connections, 384159 followers\n\n\nAbout\nNico Rosberg, the 2016 Formula 1 World Champion, has channelled his high-performance ethos from the racetrack to the cutting-edge realm of Innovation, Technology, and Investment. As the CEO and Founder of Rosberg Ventures, he oversees a Fund of Funds strategy that provides an exclusive gateway to investments in startups set to transform the world. With a portfolio encompassing over 35 direct startup investments, Rosberg has expanded his focus of angel investing to share his exclusive access with premier entrepreneurial families and private investors. Rosberg Ventures goes beyond the traditional role of an investment vehicle, acting as a catalyst for diversified, strategic engagement with the potential for significant societal impact. Anchored by a Fund of Funds with $200M+ in Assets Under Management, Rosberg Ventures as a platform provides unique access to the world's leading VC firms, while establishing a bridge between global venture capital and Europe's strongest corporate landscape. Driving innovation, strategic partnerships, and the adoption of breakthrough technologies. This Fund of Funds demonstrates Rosberg's commitment to scaling the influence of each investment, with a clear target on innovations that are primed to improve the lives of billions. Staying connected to his Formula One roots, Rosberg shares his expertise as a commentator for Sky F1 across UK, Germany, and Italy. He also continues his work as an ambassador for many outstanding brands, such as EnBW, Jungheinrich, and Barilla – focussing on a shift towards electrification, sustainability and impactful transformation through AI solutions, while focussing on strong family-bonding values and togetherness.\n\n\nExperience\nFounder & CEO\n[Rosberg Ventures](https://www.linkedin.com/company/rosberg-ventures)  \nOct 2022 - Present\nMonaco\n\n\n\nEducation\nN/A",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Nico Rosberg - Founder Rosberg Ventures | 2016 F1 World Champion",
+        "url": "https://mc.linkedin.com/in/nicorosberg",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Nico Rosberg\nFounder Rosberg Ventures | 2016 F1 World Champion\nMonte Carlo, Monaco\n500 connections, 384159 followers\n\n\nAbout\nNico Rosberg, the 2016 Formula 1 World Champion, has channelled his high-performance ethos from the racetrack to the cutting-edge realm of Innovation, Technology, and Investment. As the CEO and Founder of Rosberg Ventures, he oversees a Fund of Funds strategy that provides an exclusive gateway to investments in startups set to transform the world. With a portfolio encompassing over 35 direct startup investments, Rosberg has expanded his focus of angel investing to share his exclusive access with premier entrepreneurial families and private investors. Rosberg Ventures goes beyond the traditional role of an investment vehicle, acting as a catalyst for diversified, strategic engagement with the potential for significant societal impact. Anchored by a Fund of Funds with $200M+ in Assets Under Management, Rosberg Ventures as a platform provides unique access to the world's leading VC firms, while establishing a bridge between global venture capital and Europe's strongest corporate landscape. Driving innovation, strategic partnerships, and the adoption of breakthrough technologies. This Fund of Funds demonstrates Rosberg's commitment to scaling the influence of each investment, with a clear target on innovations that are primed to improve the lives of billions. Staying connected to his Formula One roots, Rosberg shares his expertise as a commentator for Sky F1 across UK, Germany, and Italy. He also continues his work as an ambassador for many outstanding brands, such as EnBW, Jungheinrich, and Barilla – focussing on a shift towards electrification, sustainability and impactful transformation through AI solutions, while focussing on strong family-bonding values and togetherness.\n\n\nExperience\nFounder & CEO\n[Rosberg Ventures](https://www.linkedin.com/company/rosberg-ventures)  \nOct 2022 - Present\nMonaco\n\n\n\nEducation\nN/A"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "5",
+    "Final Selection": "SELECT",
+    "Name": "Nico Rosberg",
+    "Clean Name": "Nico Rosberg",
+    "Firm": "Rosberg Ventures",
+    "Clean Company": "Rosberg Ventures",
+    "Role": "Founder & Principal Investor, Rosberg Ventures (ex-F1 World Champion)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "2026, Goodwood FoS 2026",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "57",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior capital)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund ; https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+    "Goodwood Evidence #": "6",
+    "Source URLs": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-latest-vc-fund ; https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund | https://www.linkedin.com/in/nicorosberg",
+    "Notes": "2016 F1 World Champion; 'Full Send at FOS' teaser on official Goodwood FoS Instagram (social, grade C - corroborate); full entry list pending",
+    "Research Gaps": "Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "200,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "200,000,000",
+    "Financial Scale Display": "~$200M AUM (fund-of-funds; closed third fund raising $100M on top of prior ca...",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.founded.com/former-f1-champion-nico-rosberg-raises-100m-for-lates...",
+    "Verification Pass Status": "Verified / corroborated via web search",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "200000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "200000000",
+    "Verified Assets / Portfolio / Revenue Detail": "Rosberg Ventures manages >$100m and aimed to exceed $200m by year-end; fund-of-funds linked to 500+ startups.",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://www.wsj.com/articles/nico-rosberg-draws-on-racing-experience-as-a-venture-fund-investor-9e0d5b2f | https://www.forbes.com/sites/justinbirnbaum/2024/11/15/how-f1-champion-nico-rosberg-scored-100-million-for-a-new-vc-fund",
+    "Verification Notes": "AUM is venture fund-of-funds / managed capital estimate; not personal net worth."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Nick Mason"
+    },
+    "angle_discovery": {
+      "profile_archetype": "luxury collector",
+      "most_relevant_themes": [
+        "Historic motorsport credibility and Goodwood collector access",
+        "Blue-chip car collection as cultural-capital bridge, not net-worth proof",
+        "Yas Marina / Abu Dhabi GP adjacency as event-platform opportunity"
+      ],
+      "chairman_hook": "Reference his Goodwood FoS presence and Ferrari 250 GTO entrant/driver note, then ask what would make Yas credible for serious historic collectors.",
+      "business_opportunity": "Position Abu Dhabi as a trusted historic-motorsport and collector-hospitality stage: Yas paddock, concours-style programming, secure logistics, insurance and ADGM-linked advisory services.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the supplied searches. Strongest bridge is Yas Marina’s GP platform as a comparable host for Goodwood-style collector hospitality.",
+      "latest_or_historical_signal": "Workbook cites Goodwood FoS evidence across 2021–2024 and a Ferrari 250 GTO entrant/driver note; this is the most useful meeting signal.",
+      "research_gaps_that_matter": [
+        "Confirm any prior Yas Marina, Abu Dhabi GP or UAE collector-event participation before using a personal regional-history angle.",
+        "Confirm Ten Tenths Ltd current decision authority; Kruncher returned no person profile.",
+        "Verify the Forbes-referenced Ferrari 250 GTO value at source level; it is an asset proxy, not personal net worth.",
+        "Run fresh sanctions, adverse media and litigation checks before any formal partnership discussion."
+      ]
+    },
+    "bio_information": {
+      "name": "Nick Mason",
+      "primary_role": "Musician, historic racing entrant and principal",
+      "organization": "Ten Tenths Ltd",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Bugatti_35_B_-_Nick_Mason_15.08.1981.jpg/250px-Bugatti_35_B_-_Nick_Mason_15.08.1981.jpg\" alt=\"Nick Mason headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Goodwood-validated collector; test Yas historic-racing concept",
+      "quick_bio": "Pink Floyd musician and Ten Tenths principal with a blue-chip historic car collection; workbook cites serial Goodwood FoS attendance 2021 - 2024 and Ferrari 250 GTO entrant/driver note.",
+      "purpose_of_meeting": "Use collector credibility to discuss Abu Dhabi as a trusted stage for historic racing, concours and music-led luxury tourism around Yas.",
+      "source_of_wealth": "Music career and blue-chip historic cars; Ferrari 250 GTO value cited as £40 - 52M asset proxy, not net worth.",
+      "career_highlights": [
+        "Goodwood FoS evidence across 2021 - 2024 -> likely comfortable in high-touch collector paddocks the Chairman can reference immediately.",
+        "Ferrari 250 GTO noted as entrant/driver asset -> opens preservation, insurance, logistics and showcase conversation, not a wealth claim.",
+        "Ten Tenths Ltd principal -> gives a practical vehicle for event or collection-management discussions if ownership and authority are confirmed."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced in supplied searches; do not imply prior Yas relationship.",
+        "Strongest bridge is event-fit: Yas Marina can mirror Goodwood-style collector hospitality around Abu Dhabi GP.",
+        "Confirm Ten Tenths current role and decision authority; external enrichment returned no person profile."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood-serial historic racer/collector -> test a Yas historic paddock and concours weekend anchored to Abu Dhabi GP.",
+        "Wealth & Family Offices: blue-chip car assets and Ten Tenths vehicle -> connect collector services, custody, insurance and succession advisers in ADGM.",
+        "Luxury Tourism & Hospitality: Pink Floyd cultural cachet plus rare cars -> package music heritage, private viewings and collector hospitality for high-spend visitors."
+      ],
+      "icebreakers": "Yas angle: “Your Goodwood run shows how history can be made alive -> connect this to an ADGM next step; Paddock angle: what would make Yas credible for serious collectors?” -> scope a pilot; Paddock angle: “The 250 GTO note caught my eye because trust and logistics matter as much as glamour.” -> open ADGM services; Second-act angle: “Few people bridge music heritage and motorsport authenticity.” -> frame Abu Dhabi cultural programming",
+      "red_flags": "No sanctions/PEP result provided; adverse media/litigation not evidenced in input. Endole is register context only; verify Ten Tenths status and authority.",
+      "footnote_1": "Workbook: Goodwood FoS attendance evidence 2021 - 2024; probable, identity match A.",
+      "footnote_2": "Forbes link cited for Ferrari 250 GTO value; not independent net-worth verification.",
+      "footnote_3": "Tavily/Endole found Ten Tenths/Nicholas Berkeley Mason linkage; no UAE result."
+    },
+    "data_quality_flags": [
+      "No verified personal net-worth estimate supplied; car value is only an asset proxy.",
+      "Kruncher returned 404/person not found, so role and authority need confirmation.",
+      "Web evidence supplied found no direct Abu Dhabi/UAE link.",
+      "Sanctions, adverse media and litigation checks are not evidenced in the input."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Nick Mason",
+    "generated_at": "2026-07-06T18:42:01.989608+00:00",
+    "source_fanout": {
+      "query_person_name": "Nick Mason",
+      "query_company_name": "Ten Tenths Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "11",
+      "final_selection": "SELECT",
+      "name": "Nick Mason",
+      "clean_name": "Nick Mason",
+      "firm": "Ten Tenths Ltd",
+      "clean_company": "Ten Tenths Ltd",
+      "role": "Musician (Pink Floyd) and HNWI car collector; principal of Ten Tenths",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "A",
+      "selection_score": "53",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collection",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collec...",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-..."
+      ],
+      "source_urls": [
+        "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for"
+      ],
+      "notes": "Car: Ferrari 250 GTO. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Nick Mason",
+        "companyName": "Ten Tenths Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Nick Mason",
+            "companyName": "Ten Tenths Ltd",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Nick Mason",
+            "companyName": "Ten Tenths Ltd",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Nick Mason",
+      "organization": "Ten Tenths Ltd",
+      "role": "Musician (Pink Floyd) and HNWI car collector; principal of Ten Tenths",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "financial_metric": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collection",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-..."
+      ],
+      "notes": "Car: Ferrari 250 GTO. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "11",
+      "Final Selection": "SELECT",
+      "Name": "Nick Mason",
+      "Clean Name": "Nick Mason",
+      "Firm": "Ten Tenths Ltd",
+      "Clean Company": "Ten Tenths Ltd",
+      "Role": "Musician (Pink Floyd) and HNWI car collector; principal of Ten Tenths",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "A",
+      "Base Score": "19",
+      "Selection Score": "53",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collection",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for",
+      "Notes": "Car: Ferrari 250 GTO. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "40",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "51",
+      "Financial Scale Display": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collec...",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "40",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "50.8",
+      "Verified Metric Source URLs": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Nick Mason\" \"Ten Tenths Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Nick Mason\" \"Ten Tenths Ltd\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Ten Tenths Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ten Tenths Limited - Company Profile - Endole Open",
+        "url": "https://open.endole.co.uk/insight/company/01503604-ten-tenths-limited",
+        "snippet": "Nicholas Berkeley Mason is a mutual person. Active. Hartham Park Estates Limited. Sharon Brittan is a mutual person.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Ten Tenths Limited - Company Profile - Endole Open",
+        "url": "https://open.endole.co.uk/insight/company/01503604-ten-tenths-limited",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Nicholas Berkeley Mason is a mutual person. Active. Hartham Park Estates Limited. Sharon Brittan is a mutual person."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "11",
+    "Final Selection": "SELECT",
+    "Name": "Nick Mason",
+    "Clean Name": "Nick Mason",
+    "Firm": "Ten Tenths Ltd",
+    "Clean Company": "Ten Tenths Ltd",
+    "Role": "Musician (Pink Floyd) and HNWI car collector; principal of Ten Tenths",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "53",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collection",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-a-car-collection-to-die-for",
+    "Notes": "Car: Ferrari 250 GTO. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "40",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "51",
+    "Financial Scale Display": "HNWI — 250 GTO alone reported at £40-52M; extensive blue-chip historic collec...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "40",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "50.8",
+    "Verified Metric Source URLs": "https://www.forbes.com/sites/peterlyon/2025/03/24/pink-floyds-nick-mason-has-...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

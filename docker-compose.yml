@@ -1,0 +1,22 @@
+services:
+  adgm-data-extractor:
+    image: adgm-data-extractor:latest
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./output:/app/output
+
+  adgm-data-extractor-mcp:
+    image: adgm-data-extractor:latest
+    build: .
+    command: ["python", "-m", "app.mcp_server"]
+    env_file:
+      - path: .env
+        required: false
+    profiles:
+      - mcp
+    stdin_open: true

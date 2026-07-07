@@ -1,0 +1,327 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "George Weston"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "Permanent family capital anchored in ABF",
+        "Foundation-owned holding-company governance",
+        "Retail, food, real estate and hospitality platforms"
+      ],
+      "chairman_hook": "“What is distinctive is the Weston model: ABF-scale operating discipline inside a family holding structure where the Garfield Weston Foundation is the principal beneficiary. Abu Dhabi also thinks in multi-generation capital with civic purpose.”",
+      "business_opportunity": "Position ADGM as a governance and structuring base for family holding-company activity, and Abu Dhabi as a Gulf testbed for retail, food, real estate and heritage hospitality concepts linked to Wittington/ABF assets.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE/ADGM link is evidenced in the provided sources. Strongest bridge is the family-capital model: Wittington says ABF is its principal asset and the Garfield Weston Foundation owns 79.2%.",
+      "latest_or_historical_signal": "Most useful signal: Wittington’s FAQ says its fundamental objective is supporting ABF and that the Garfield Weston Foundation is the principal beneficiary—make stewardship and patient capital the opening, not personal wealth.",
+      "research_gaps_that_matter": [
+        "Confirm any direct UAE, Abu Dhabi or ADGM touchpoints before using a regional history angle.",
+        "Verify the input £17.746bn wealth proxy at source level; it is not safe to present as George Weston’s personal net worth.",
+        "Clarify the CSV Souter Investments association, which appears unrelated to the requested George Weston profile.",
+        "Run proper adverse media, litigation and register checks; input sanctions/PEP no-match is not definitive clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "George Weston",
+      "primary_role": "CEO, Associated British Foods",
+      "organization": "Wittington Investments Limited / Associated",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Family-controlled ABF capital",
+      "quick_bio": "George Weston is listed as CEO of Associated British Foods and director of Wittington Investments Limited; Wittington says ABF is its principal asset and the Garfield Weston Foundation owns 79.2%.",
+      "purpose_of_meeting": "Position ADGM as a family-capital governance base and Abu Dhabi as a patient-capital testbed for retail, food, real estate and hospitality.",
+      "source_of_wealth": "Family holding-company interests led by Wittington’s ABF shareholding; personal net worth is not verified.",
+      "career_highlights": [
+        "Runs ABF, giving direct line to global food and value retail operations - relevant to Abu Dhabi consumer, supply-chain and inflation-resilience themes.",
+        "Wittington director where the core asset is ABF; useful conversation is permanent-capital governance, not transactional fundraising.",
+        "Weston family principal context plus Foundation ownership makes philanthropy and stewardship a natural bridge to Abu Dhabi’s long-horizon capital culture."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in provided sources; confirm before opening with a regional anecdote.",
+        "Stronger bridge: UK family holding company with ABF, retail, real estate and hospitality assets.",
+        "Wittington FAQ distinguishes UK and Canadian entities; avoid conflating Weston holdings in the meeting."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: ABF/Primark-style mass consumer reach, but no motorsport link evidenced -> test Yas-week retail and food activations, not ownership talk.",
+        "Wealth & Family Offices: Wittington/Weston permanent family capital and 79.2% Foundation ownership -> ADGM governance and philanthropy structures for Gulf-facing holding activity.",
+        "Luxury Tourism & Hospitality: Fortnum & Mason, Heal’s and Richmond Hill Hotel cited as Wittington assets -> replicate heritage retail and hospitality formats for Abu Dhabi luxury tourism."
+      ],
+      "icebreakers": "Yas angle: “Your consumer brands turn footfall into experience -> connect this to an ADGM next step; Paddock angle: where could Abu Dhabi pilot event-week retail?” -> invite Yas/F1 pop-up discussion; Family-capital angle: “Wittington’s Foundation ownership is unusual -> connect this to an ADGM next step; Collector angle: how do you balance returns and stewardship?” -> ADGM governance opening",
+      "red_flags": "Sanctions/PEP shows no match in input; no adverse media/litigation/register review evidenced here, and no-match is not clearance.",
+      "footnote_1": "Wittington FAQ: ABF is principal asset; Foundation owns 79.2%.",
+      "footnote_2": "Web evidence found no direct Abu Dhabi/UAE link for George Weston.",
+      "footnote_3": "Input wealth figure is an unverified proxy, not personal net worth."
+    },
+    "data_quality_flags": [
+      "Input £17.746bn is marked as a wealth proxy and not independently verified; not used as personal net worth.",
+      "Provided web evidence did not establish a direct UAE, Abu Dhabi or ADGM link.",
+      "Kruncher returned person not found; LinkedIn is missing in the provided source profile.",
+      "CSV Associated Org Match names Souter Investments/Sir Brian Souter, which appears unrelated to George Weston and should be checked before use.",
+      "Input sanctions/PEP no-match is not definitive clearance; adverse media, litigation and register context are not evidenced."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "George Weston",
+    "generated_at": "2026-07-06T18:43:19.578445+00:00",
+    "source_fanout": {
+      "query_person_name": "George Weston",
+      "query_company_name": "Wittington Investments Limited",
+      "query_person_type": "executive"
+    },
+    "csv_profile": {
+      "overall_rank": "39",
+      "final_selection": "SELECT",
+      "name": "George Weston",
+      "clean_name": "George Weston",
+      "firm": "Wittington Investments Limited",
+      "clean_company": "Wittington Investments Limited",
+      "role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+      "category": "Executive/Attendee",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "43",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£17.746 billion",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£17.746 billion",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ"
+      ],
+      "source_urls": [
+        "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+        "https://uk.linkedin.com/company/souter-investments-limited",
+        "https://www.souterinvestments.com/"
+      ],
+      "notes": "Named Weston family principal.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "George Weston",
+        "companyName": "Wittington Investments Limited",
+        "type": "executive"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "George Weston",
+            "companyName": "Wittington Investments Limited",
+            "type": "executive"
+          },
+          "warning": "Kruncher returned HTTP 400: {\"metadata\":{\"code\":\"Error102\",\"title\":\"Missing input parameter\",\"description\":\"You should add an input parameter as specified in the documentation\"},\"data\":\"type must be one of: founder, investor, employee\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "George Weston",
+            "companyName": "Wittington Investments Limited",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "George Weston",
+      "organization": "Wittington Investments Limited",
+      "role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+      "category": "Executive/Attendee",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "£17.746 billion",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+        "https://uk.linkedin.com/company/souter-investments-limited",
+        "https://www.souterinvestments.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ"
+      ],
+      "notes": "Named Weston family principal.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "39",
+      "Final Selection": "SELECT",
+      "Name": "George Weston",
+      "Clean Name": "George Weston",
+      "Firm": "Wittington Investments Limited",
+      "Clean Company": "Wittington Investments Limited",
+      "Role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+      "Category": "Executive/Attendee",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "21",
+      "Selection Score": "43",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£17.746 billion",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "Sir Brian Souter",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+      "Notes": "Named Weston family principal.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "17,746,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "22,537,420,000",
+      "Financial Scale Display": "£17.746 billion",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "17746000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "22537420000",
+      "Verified Metric Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"George Weston\" \"Wittington Investments Limited\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"George Weston\" \"Wittington Investments Limited\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Wittington Investments Limited\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"George Weston\" \"Wittington Investments Limited\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wittington Investments — Grokipedia",
+        "url": "https://grokipedia.com/page/Wittington_Investments",
+        "snippet": "Wittington Investments is the collective name for two privately held investment holding companies controlled by the Weston family, one operating in the United Kingdom as Wittington Investments Limited and the other in Canada as Wittington Investments, Limited.](#ref-1)](#ref-2) The UK-based Wittington Investments Limited, founded in 1941 and headquartered in London, is a diversified investment firm with a primary focus on long-term holdings across various sectors.](#ref-3)](#ref-4) Its largest asset is a controlling interest in Associated British Foods plc (ABF), a multinational food processing and retail conglomerate listed on the London Stock Exchange.](#ref-5)](#ref-4) Additional key investments include luxury retail brands such as the iconic Fortnum & Mason and Heal's, a portfolio of institutional-quality real estate comprising investment properties, developments, and strategic land, and hospitality assets like the Richmond Hill Hotel in Surrey.](#ref-6)](#ref-7)](#ref-8) The company is majority-owned (79.2%) by the Garfield Weston Foundation, a charitable trust, with the remainder held by Weston family members; it emphasizes corporate responsibility across environment, people, supply chain, neighbors, and customers.](#ref-9)](#ref-10)](#ref-11) Guy Weston has served as chairman since 2000.](#ref-12) The Canadian Wittington Investments, Limited, based in Toronto, functions as the principal holding company for the Weston family's North American operations, with a controlling interest in George Weston Limited (GWL), a major public company.](#ref-1)](#ref-13) Through GWL, it oversees significant stakes in Loblaw Companies Limited, Canada's largest food and pharmacy retailer, and Choice Properties Real Estate Investment Trust, a real estate entity focused on commercial properties.](#ref-1)](#ref-2) Controlled by the Weston family, including figures like Galen G.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Wittington Investments — Family Office Profile | PipelineRoad",
+        "url": "https://pipelineroad.com/directory/weston-family",
+        "snippet": "Wittington Investments Limited is the family holding company of the Weston family of Canada, controlling Loblaw Companies, George Weston Limited, and Selfridges Group, with an estimated family net worth of approximately $10 billion. Wittington Investments Limited is the private holding company of the Weston family, one of Canada’s most prominent business dynasties. The Weston family’s wealth, estimated at approximately $10 billion, is anchored by controlling interests in George Weston Limited, Loblaw Companies (Canada’s largest food retailer), and Selfridges Group (operator of luxury department stores in the United Kingdom, Ireland, and the Netherlands). Wittington’s most significant holding is its controlling interest in George Weston Limited, which in turn holds a majority stake in Loblaw Companies. Choice Properties REIT, a subsidiary of Loblaw, is one of Canada’s largest real estate investment trusts with approximately 700 properties. Wittington Investments controls George Weston Limited, which in turn is the majority shareholder of Loblaw Companies (Canada's largest food retailer, operating over 2,400 stores) and Choice Properties REIT (one of Canada's largest real estate investment trusts).",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Wittington Investments",
+        "url": "https://en.wikipedia.org/wiki/Wittington_Investments",
+        "snippet": "# Wittington Investments. **Wittington Investments** is the name of two privately owned holding companies, one based in Britain, the other in Canada. Through these holding companies, the Weston family controls some of the largest businesses in the food industry and retailing on both sides of the Atlantic, including Associated British Foods and Loblaws. **Wittington Investments Limited** is a British company that was incorporated in 1941 and is based in London, England. The company is 79.2% owned by the Garfield Weston Foundation, one of the United Kingdom's largest grant-making trusts, which was established in 1958 by Canadian businessman W. As of 5 April 2008, the trustees of the Garfield Weston Foundation valued their 79.2% stake in Wittington Investments at £3.62 billion. Wittington Investments owns 54.5% of Associated British Foods, one of the largest food companies in the world and the parent company of Primark, the biggest discount clothing chain in the UK and Ireland. * Website of Wittington Investments Limited (British company).",
+        "intent": "capital_adgm_bridge"
+      },
+      {
+        "title": "FAQs",
+        "url": "https://wittington-investments.co.uk/faq",
+        "snippet": "**Wittington has a spread of investments but the principal asset, both in terms of value and the income it produces, is its shareholding in ABF. The Garfield Weston Foundation owns 79.2% of Wittington Investments Ltd. and is the principal beneficiary of our investment activity.**. Wittington’s fundamental objective is to support its investment in ABF.**. **This is the website for the UK company Wittington Investments Limited. Wittington’s primary business interests include the UK publicly quoted company Associated British Foods, as well as the private businesses and other investments shown on this website.**. **There is a separate and distinct Canadian company, Wittington Investments, Limited (“Wittington Canada”), which was also established by Garfield Weston and so has a common ancestry. Please note carefully the comma in the full name of the Canadian company which differentiates the UK and Canadian firms.**. **Wittington Canada’s primary business interests is a controlling interest in the Canadian public company George Weston Limited (“GWL”).",
+        "intent": "capital_adgm_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Wittington Investments — Grokipedia",
+        "url": "https://grokipedia.com/page/Wittington_Investments",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Wittington Investments is the collective name for two privately held investment holding companies controlled by the Weston family, one operating in the United Kingdom as Wittington Investments Limited and the other in Canada as Wittington Investments, Limited.](#ref-1)](#ref-2) The UK-based Wittington Investments Limited, founded in 1941 and headquartered in London, is a diversified investment firm with a primary focus on long-term holdings across various sectors.](#ref-3)](#ref-4) Its largest asset is a controlling interest in Associated British Foods plc (ABF), a multinational food processing and retail conglomerate listed on the London Stock Exchange.](#ref-5)](#ref-4) Additional key investments include luxury retail brands such as the iconic Fortnum & Mason and Heal's, a portfolio of institutional-quality real estate comprising investment properties, developments, and strategic land, and hospitality assets like the Richmond Hill Hotel in Surrey.](#ref-6)](#ref-7)](#ref-8) The company is majority-owned (79.2%) by the Garfield Weston Foundation, a charitable trust, with the remainder held by Weston family members; it emphasizes corporate responsibility across environment, people, supply chain, neighbors, and customers.](#ref-9)](#ref-10)](#ref-11) Guy Weston has served as chairman since 2000.](#ref-12) The Canadian Wittington Investments, Limited, based in Toronto, functions as the principal holding company for the Weston family's North American operations, with a controlling interest in George Weston Limited (GWL), a major public company.](#ref-1)](#ref-13) Through GWL, it oversees significant stakes in Loblaw Companies Limited, Canada's largest food and pharmacy retailer, and Choice Properties Real Estate Investment Trust, a real estate entity focused on commercial properties.](#ref-1)](#ref-2) Controlled by the Weston family, including figures like Galen G."
+      },
+      {
+        "title": "Wittington Investments — Family Office Profile | PipelineRoad",
+        "url": "https://pipelineroad.com/directory/weston-family",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Wittington Investments Limited is the family holding company of the Weston family of Canada, controlling Loblaw Companies, George Weston Limited, and Selfridges Group, with an estimated family net worth of approximately $10 billion. Wittington Investments Limited is the private holding company of the Weston family, one of Canada’s most prominent business dynasties. The Weston family’s wealth, estimated at approximately $10 billion, is anchored by controlling interests in George Weston Limited, Loblaw Companies (Canada’s largest food retailer), and Selfridges Group (operator of luxury department stores in the United Kingdom, Ireland, and the Netherlands). Wittington’s most significant holding is its controlling interest in George Weston Limited, which in turn holds a majority stake in Loblaw Companies. Choice Properties REIT, a subsidiary of Loblaw, is one of Canada’s largest real estate investment trusts with approximately 700 properties. Wittington Investments controls George Weston Limited, which in turn is the majority shareholder of Loblaw Companies (Canada's largest food retailer, operating over 2,400 stores) and Choice Properties REIT (one of Canada's largest real estate investment trusts)."
+      },
+      {
+        "title": "Wittington Investments",
+        "url": "https://en.wikipedia.org/wiki/Wittington_Investments",
+        "intent": "capital_adgm_bridge",
+        "text": "# Wittington Investments. **Wittington Investments** is the name of two privately owned holding companies, one based in Britain, the other in Canada. Through these holding companies, the Weston family controls some of the largest businesses in the food industry and retailing on both sides of the Atlantic, including Associated British Foods and Loblaws. **Wittington Investments Limited** is a British company that was incorporated in 1941 and is based in London, England. The company is 79.2% owned by the Garfield Weston Foundation, one of the United Kingdom's largest grant-making trusts, which was established in 1958 by Canadian businessman W. As of 5 April 2008, the trustees of the Garfield Weston Foundation valued their 79.2% stake in Wittington Investments at £3.62 billion. Wittington Investments owns 54.5% of Associated British Foods, one of the largest food companies in the world and the parent company of Primark, the biggest discount clothing chain in the UK and Ireland. * Website of Wittington Investments Limited (British company)."
+      },
+      {
+        "title": "FAQs",
+        "url": "https://wittington-investments.co.uk/faq",
+        "intent": "capital_adgm_bridge",
+        "text": "**Wittington has a spread of investments but the principal asset, both in terms of value and the income it produces, is its shareholding in ABF. The Garfield Weston Foundation owns 79.2% of Wittington Investments Ltd. and is the principal beneficiary of our investment activity.**. Wittington’s fundamental objective is to support its investment in ABF.**. **This is the website for the UK company Wittington Investments Limited. Wittington’s primary business interests include the UK publicly quoted company Associated British Foods, as well as the private businesses and other investments shown on this website.**. **There is a separate and distinct Canadian company, Wittington Investments, Limited (“Wittington Canada”), which was also established by Garfield Weston and so has a common ancestry. Please note carefully the comma in the full name of the Canadian company which differentiates the UK and Canadian firms.**. **Wittington Canada’s primary business interests is a controlling interest in the Canadian public company George Weston Limited (“GWL”)."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "39",
+    "Final Selection": "SELECT",
+    "Name": "George Weston",
+    "Clean Name": "George Weston",
+    "Firm": "Wittington Investments Limited",
+    "Clean Company": "Wittington Investments Limited",
+    "Role": "CEO, Associated British Foods; director, Wittington Investments Limited",
+    "Category": "Executive/Attendee",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "21",
+    "Selection Score": "43",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£17.746 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Sir Brian Souter",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+    "Notes": "Named Weston family principal.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "17,746,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "22,537,420,000",
+    "Financial Scale Display": "£17.746 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "17746000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "22537420000",
+    "Verified Metric Source URLs": "https://www.marketscreener.com/insider/GEORGE-WESTON-A04OXQ",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

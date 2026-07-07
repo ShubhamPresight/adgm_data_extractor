@@ -1,0 +1,265 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Deborah Mayer"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "Women-in-motorsport platform building",
+        "Long-term sports IP and talent pipeline",
+        "Goodwood/Ferrari collector and paddock access"
+      ],
+      "chairman_hook": "Open with her own long-term framing: Iron Dames is not a short-term results project, but a women-at-all-levels sports platform.",
+      "business_opportunity": "Position Abu Dhabi as a neutral base for a women-in-motorsport and mobility leadership platform: Yas-linked programming, ADGM-backed sponsorship vehicles, and regional corporate partners.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link evidenced in the provided sources; strongest bridge is motorsport platform relevance to Abu Dhabi’s Yas/F1 ecosystem.",
+      "latest_or_historical_signal": "World of Showjumping quotes Mayer saying Iron Dames is a long-term project for women active at all levels and functions in sport.",
+      "research_gaps_that_matter": [
+        "Confirm any Iron Dames or Deborah Mayer participation at Yas Marina, Abu Dhabi GP, Dubai, Qatar, Saudi, or Singapore before using a regional precedent angle.",
+        "Verify current FIA Women in Motorsport role status before referencing it in-room.",
+        "Verify wealth source; workbook’s 'reported billionaire' is single-source and not independently confirmed.",
+        "LinkedIn and official website evidence are missing, limiting current contact, title, and mandate confirmation."
+      ]
+    },
+    "bio_information": {
+      "name": "Deborah Mayer",
+      "primary_role": "Founder, Iron Dames",
+      "organization": "Iron Dames / Iron Lynx",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "High-conviction women-in-motorsport founder",
+      "quick_bio": "Founder of Iron Dames and listed as President, FIA Women in Motorsport; her platform frames women’s participation across sport roles, not only race results.",
+      "purpose_of_meeting": "Test whether Iron Dames’ women-in-sport platform could anchor Abu Dhabi programming, sponsorship, and ADGM-backed partnership structures.",
+      "source_of_wealth": "Not verified from provided evidence; workbook cites a single-source wealth proxy requiring confirmation.",
+      "career_highlights": [
+        "Built Iron Dames as a women-at-all-levels sports platform, giving the Chairman a values-led entry point beyond racing sponsorship.",
+        "Quoted saying the project is long-term, signaling patience for institution-building rather than one-off event activations.",
+        "Workbook links her to Goodwood FoS 2022/2023 and Ferrari 333SP context, useful for a collector-paddock conversation."
+      ],
+      "personal_life": [
+        "Direct UAE or Abu Dhabi link is not evidenced in the provided sources.",
+        "Strongest bridge: Iron Dames’ motorsport platform maps naturally to Abu Dhabi’s Yas/F1 and mobility-branding ecosystem.",
+        "Confirm regional appearances or partners before implying prior UAE engagement."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Iron Dames women-in-racing platform -> Abu Dhabi can host a signature women-in-mobility leadership and track program.",
+        "Wealth & Family Offices: founder/principal profile with collector-paddock access -> ADGM can structure sponsorship, patron, or impact-capital vehicles.",
+        "Luxury Tourism & Hospitality: Goodwood/Ferrari 333SP context -> replicate collector-meets-racing hospitality around Yas and Abu Dhabi premium tourism."
+      ],
+      "icebreakers": "Yas angle: “Your long-term approach to Iron Dames feels very Abu Dhabi.” -> test appetite for a Yas-based platform; Paddock angle: “How do you convert paddock visibility into careers?” -> discuss talent pipeline; Second-act angle: “What would make the next chapter institutional?” -> introduce ADGM structures",
+      "red_flags": "No sanctions/adverse-media/litigation/register findings provided; blank sanctions field and Kruncher no-match are not clearance.",
+      "footnote_1": "1 Role and event details are from the provided workbook/enriched profile.",
+      "footnote_2": "2 Long-term Iron Dames quote is from provided World of Showjumping evidence.",
+      "footnote_3": "3 Wealth reference is single-source workbook input, not verified personal net worth."
+    },
+    "data_quality_flags": [
+      "Kruncher returned person not found; do not treat as negative or positive diligence.",
+      "No direct Abu Dhabi/UAE link found in provided web evidence.",
+      "Nationality is not evidenced and is therefore left null.",
+      "Portrait image unavailable in uploaded profile and Kruncher.",
+      "Workbook wealth label is single-source and not independently verified; not used as net worth.",
+      "LinkedIn and official website evidence are missing."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Deborah Mayer",
+    "generated_at": "2026-07-06T18:42:18.239714+00:00",
+    "source_fanout": {
+      "query_person_name": "Deborah Mayer",
+      "query_company_name": "Iron Dames",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "16",
+      "final_selection": "SELECT",
+      "name": "Deborah Mayer",
+      "clean_name": "Deborah Mayer",
+      "firm": "Iron Dames / Iron Lynx",
+      "clean_company": "Iron Dames",
+      "role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2022, Goodwood FoS 2023",
+      "attendance_probability": "Tier 3 - plausible / propensity",
+      "identity_match": "B",
+      "selection_score": "49",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "reported billionaire (single-source)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "reported billionaire (single-source)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202..."
+      ],
+      "source_urls": [
+        "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php"
+      ],
+      "notes": "Car: Ferrari 333SP. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Deborah Mayer",
+        "companyName": "Iron Dames",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Deborah Mayer",
+            "companyName": "Iron Dames",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Deborah Mayer",
+            "companyName": "Iron Dames",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Deborah Mayer",
+      "organization": "Iron Dames",
+      "role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2022, Goodwood FoS 2023",
+      "financial_metric": "reported billionaire (single-source)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php"
+      ],
+      "verified_metric_source_urls": [
+        "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202..."
+      ],
+      "notes": "Car: Ferrari 333SP. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "16",
+      "Final Selection": "SELECT",
+      "Name": "Deborah Mayer",
+      "Clean Name": "Deborah Mayer",
+      "Firm": "Iron Dames / Iron Lynx",
+      "Clean Company": "Iron Dames",
+      "Role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2022, Goodwood FoS 2023",
+      "Attendance probability": "Tier 3 - plausible / propensity",
+      "Identity match": "B",
+      "Base Score": "25",
+      "Selection Score": "49",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "reported billionaire (single-source)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+      "Goodwood Evidence #": "6",
+      "Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+      "Notes": "Car: Ferrari 333SP. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "reported billionaire (single-source)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Metric Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Deborah Mayer\" \"Iron Dames\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Deborah Mayer\" \"Iron Dames\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Iron Dames\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Iron Dames’ Deborah Mayer: “This is a long-term project; I am not focused on short-term results” | World of Showjumping",
+        "url": "https://www.worldofshowjumping.com/WoSJ-Exclusive-interviews/Iron-Dames-Deborah-Mayer-This-is-a-long-term-project-I-am-not-focused-on-short-term-results.html",
+        "snippet": "“Iron Dames is all about women; those active at all levels in the sport, and those in different capacities and functions,\" Deborah Mayer tells World of Showjumping. Photo © Iron Dames · Text © World of Showjumping",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Iron Dames’ Deborah Mayer: “This is a long-term project; I am not focused on short-term results” | World of Showjumping",
+        "url": "https://www.worldofshowjumping.com/WoSJ-Exclusive-interviews/Iron-Dames-Deborah-Mayer-This-is-a-long-term-project-I-am-not-focused-on-short-term-results.html",
+        "intent": "direct_abu_dhabi_link",
+        "text": "“Iron Dames is all about women; those active at all levels in the sport, and those in different capacities and functions,\" Deborah Mayer tells World of Showjumping. Photo © Iron Dames · Text © World of Showjumping"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "16",
+    "Final Selection": "SELECT",
+    "Name": "Deborah Mayer",
+    "Clean Name": "Deborah Mayer",
+    "Firm": "Iron Dames / Iron Lynx",
+    "Clean Company": "Iron Dames",
+    "Role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2022, Goodwood FoS 2023",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "49",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "reported billionaire (single-source)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+    "Goodwood Evidence #": "6",
+    "Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+    "Notes": "Car: Ferrari 333SP. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "reported billionaire (single-source)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Lorina McLaughlin"
+    },
+    "angle_discovery": {
+      "profile_archetype": "luxury collector",
+      "most_relevant_themes": [
+        "historic Formula 1 collecting",
+        "Goodwood collector network",
+        "Yas/Abu Dhabi heritage-motorsport programming"
+      ],
+      "chairman_hook": "THE FORCE is linked to repeat Goodwood FoS attendance and an Arrows A10-3 Megatron entrant/driver note; ask what would make Abu Dhabi credible for historic F1 collectors.",
+      "business_opportunity": "Use Yas as the experiential stage and ADGM as the private-wealth convening platform for collector families, provenance-led assets and luxury motorsport hospitality.",
+      "uae_abu_dhabi_bridge": "No Lorina-specific UAE/Abu Dhabi/ADGM link is evidenced; strongest bridge is Goodwood-style heritage F1 programming that could be translated to Yas.",
+      "latest_or_historical_signal": "Most useful signal is historical: workbook lists Goodwood FoS 2021, 2022, 2023 and 2025, suggesting repeat presence in elite motorsport-collector circles.",
+      "research_gaps_that_matter": [
+        "Confirm direct Abu Dhabi, Yas Marina or ADGM touchpoints before using a regional familiarity angle.",
+        "Verify THE FORCE assets and whether Lorina is owner, entrant, driver or co-collector in each cited car.",
+        "Confirm current public profile, LinkedIn/website absence and any adverse media or litigation checks before a formal invitation."
+      ]
+    },
+    "bio_information": {
+      "name": "Lorina McLaughlin",
+      "primary_role": "Owner/collector, historic Formula 1 cars",
+      "organization": "THE FORCE",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Goodwood collector; test Yas heritage-F1 showcase",
+      "quick_bio": "Owner/collector behind THE FORCE with husband David; workbook cites historic Formula 1 cars, Goodwood Festival of Speed attendance across 2021 - 2025, and an Arrows A10-3 Megatron entrant/driver note.",
+      "purpose_of_meeting": "Test appetite for Abu Dhabi historic-F1 showcase, collector hospitality and Goodwood-to-Yas programming around prestige mobility.",
+      "source_of_wealth": "Not evidenced; collection suggests significant liquidity, but input gives only a wealth proxy, not origin of funds.",
+      "career_highlights": [
+        "Serial Goodwood FoS signal: workbook lists 2021, 2022, 2023 and 2025 attendance, suggesting repeat access to elite collectors and automotive tastemakers.",
+        "Collection hook: source notes cite a Schumacher Benetton B192 among multi-million-value historic F1 cars - useful for authenticity-led Yas storytelling.",
+        "Hands-on credibility: notes identify Arrows A10-3 Megatron as car/entrant+driver, making her more than a passive collector if confirmed."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced; searches returned unrelated ADGM/Kirkland and weak Instagram snippets.",
+        "Strong bridge is event-model: Goodwood serial attendance can translate into Yas Marina heritage-F1 collector programming.",
+        "Husband David is part of THE FORCE collection per workbook; confirm roles before addressing as a family platform."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: historic F1 stable and Goodwood presence -> prototype a Yas heritage-F1 showcase during race week.",
+        "Wealth & Family Offices: HNWI collector signal, not verified net worth -> invite discreet collector-capital dialogue via ADGM private-wealth ecosystem.",
+        "Luxury Tourism & Hospitality: rare Schumacher-era asset hook -> create ultra-premium hospitality around provenance, track laps and collector dinners."
+      ],
+      "icebreakers": "Yas angle: “Goodwood makes heritage feel alive -> connect this to an ADGM next step; Paddock angle: could Yas do that for F1 collectors?” -> invite pilot concept; Paddock angle: “Which car starts the best conversation - the Benetton B192 or Arrows A10-3?” -> learn passion point; Second-act angle: “THE FORCE feels like a platform, not storage.” -> test appetite for Abu Dhabi showcase",
+      "red_flags": "No sanctions result provided; adverse media, litigation and register checks are not evidenced. Kruncher 404 means identity/profile verification remains incomplete.",
+      "footnote_1": "Workbook cites Goodwood FoS attendance in 2021, 2022, 2023 and 2025.",
+      "footnote_2": "Workbook/source notes cite Schumacher Benetton B192 and Arrows A10-3 Megatron.",
+      "footnote_3": "Searches found no verified Lorina-specific Abu Dhabi/UAE/ADGM link."
+    },
+    "data_quality_flags": [
+      "Identity match is graded B in the source table; verify before using highly personal claims.",
+      "Kruncher returned 404/person not found; no enriched external profile or portrait is available.",
+      "Financial metric is a wealth proxy from car ownership, not a verified personal net-worth estimate.",
+      "No direct UAE, Abu Dhabi, Yas Marina or ADGM relationship is evidenced in the provided sources.",
+      "No sanctions, adverse media, litigation or register-check result is provided; absence is not clearance."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Lorina McLaughlin",
+    "generated_at": "2026-07-06T18:43:05.884545+00:00",
+    "source_fanout": {
+      "query_person_name": "Lorina McLaughlin",
+      "query_company_name": "THE FORCE",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "35",
+      "final_selection": "SELECT",
+      "name": "Lorina McLaughlin",
+      "clean_name": "Lorina McLaughlin",
+      "firm": "THE FORCE (historic F1 collection, with husband David McLaughlin)",
+      "clean_company": "THE FORCE",
+      "role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "44",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "hagerty.co.uk; classicgp-assen.com",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher...",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "hagerty.co.uk",
+        "classicgp-assen.com"
+      ],
+      "source_urls": [
+        "hagerty.co.uk",
+        "classicgp-assen.com"
+      ],
+      "notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Lorina McLaughlin",
+        "companyName": "THE FORCE",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Lorina McLaughlin",
+            "companyName": "THE FORCE",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Lorina McLaughlin",
+            "companyName": "THE FORCE",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Lorina McLaughlin",
+      "organization": "THE FORCE",
+      "role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "hagerty.co.uk",
+        "classicgp-assen.com"
+      ],
+      "verified_metric_source_urls": [
+        "hagerty.co.uk",
+        "classicgp-assen.com"
+      ],
+      "notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "35",
+      "Final Selection": "SELECT",
+      "Name": "Lorina McLaughlin",
+      "Clean Name": "Lorina McLaughlin",
+      "Firm": "THE FORCE (historic F1 collection, with husband David McLaughlin)",
+      "Clean Company": "THE FORCE",
+      "Role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "12",
+      "Selection Score": "44",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "hagerty.co.uk; classicgp-assen.com",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "hagerty.co.uk; classicgp-assen.com",
+      "Notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher...",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "hagerty.co.uk; classicgp-assen.com",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Metric Source URLs": "hagerty.co.uk; classicgp-assen.com",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Lorina McLaughlin\" \"THE FORCE\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Lorina McLaughlin\" \"THE FORCE\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"THE FORCE\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Lorina McLaughlin\" \"THE FORCE\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kirkland Lays Groundwork for Middle East Expansion in Abu Dhabi | Law.com",
+        "url": "https://www.law.com/international-edition/2026/04/21/kirkland-lays-groundwork-for-middle-east-expansion-in-abu-dhabi",
+        "snippet": "Sign in to access your account and subscription. General Counsel  Innovation  Law Firm Hiring  Law Firm Management  Law Firm Office Launches and Closures  All Topics. Reporting, and expert analysis of legal technology with a focus onwhat legal departments, law firms, and tech companies need to know. All Surveys & Rankings  Am Law 100  Am Law 200  A-List. The Am Law 100 Rankings. The Am Law 100 is the definitive ranking of the 100 largest law firms in the United States. Kirkland & Ellis's registration with the Abu Dhabi Global Market comes as private equity firms bet on the financial hub, even as geopolitical tensions escalate across the region. Kirkland & Ellis has registered with Abu Dhabi Global Market (ADGM), a move that places the world's most profitable law firm inside one of the Gulf's fastest-growing centers of private capital, where sovereign wealth funds, private equity houses, and major regional investors converge. The U.S.-based firm becomes the ninth international law firm to close an office in mainland China so far this year.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "GLOBAL EVENTS Education - Peer Engagement - Impact - Philanthropy (Past events)",
+        "url": "https://app.100women.org/100WF_GlobalEvents.pdf",
+        "snippet": "Danielle Charney, Director, Private Credit, Product Strategy & Investor Relations, Northleaf Capital Partners Dana Kayali, Principal, High Yield & Leveraged Finance, OMERS Dafina Dunmore, Moderator, Senior Director, Non-Banks, Fitch Ratings Feb 23, 2026 London: Opportunity, Risk, and Resilience: Positioning for the Year Ahead Meagen Burnett, Group Chief Financial Officer, Schroders Davina Goodhall-Smith, COO, Royal London Asset Management Charlotte O'Leary, CEO, Pensions for Purpose Asa Norrie, ex European CEO, Principal Asset Management Anna Colombatti, Moderator, Investment COO, BNP Asset Management Emma Crabtree, Moderator, Chief Revenue Officer, Acuity Analytics Feb 19, 2026 Hamilton: Careers that Compound: Industry Insights and New Year Networking Anastasia Dede, Managing Director, Hudson Structured Capital Management Ltd. Megan Green, Partner, Asset and Wealth Management and Leader, Human Capital and Inclusion and Diversity, PWC Makeba Outerbridge, Investment Broker, LOM Financial Caroline McGill, Moderator,Chair, Bermuda Investor Community Feb 17, 2026 Paris: Lessons from the Legal Field for Success in Finance Lucy Bower, Partner - M&A / Private Equity, Kirkland & Ellis LLP Sonia Cissï¿½, Partner - Tech, Cybersecurity, Privacy, E-commerce and Fintech, Linklaters Cecilia Poullain, Moderator, International executive coach for women lawyers Feb 11, 2026 Philadelphia: Webinar | Lessons in Leadership: From Executive Suite to Board Seat Debra Sandler, President and CEO, LaGrenade Group, LLC Christa Giordano, Moderator, Trust Administrator, J.P. Morgan Private Bank Emily Turner, Moderator, Investment Advisor, Goldman Sachs July 2026 100 Women in Finance Global Events Page 18 of 337 Jan 29, 2026 Lugano: Private Markets Go Mainstream: Opportunities and Responsibilities for Wealth Managers Andrea Mognon, Head of Asset management, Banca Zarattini & Co Federica Cazzaniga, Senior Portfolio Manager, Partners Group Nicola Mauri, CIO, Valeur Group Giorgia Pozzoli, Moderator, Senior Investor Relations and Business Development, DECALIA Jan 28, 2026 Webinar: 100WF Volunteer Town Hall (8AM NY) Kellan Brown, CDO/COO, 100 Women in Finance Rehana Farrell, CEO, 100 Women in Finance Jan 28, 2026 Webinar: 100WF Volunteer Town Hall (8PM NY) Kellan Brown, CDO/COO, 100 Women in Finance",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "The grid is set! Screenshot and make your British Grand Prix pick!",
+        "url": "https://www.instagram.com/p/DaYLuX5SmIF",
+        "snippet": "... Lorina McLaughlin. aoracingusa's profile picture ... McLaren FORMULA 1 TEAM Norris & McLaren The 2025 Champions Abu Dhabi Grand Prix Yas",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "stitchmiltonkeynes - Instagram",
+        "url": "https://www.instagram.com/reel/DaU8AhjMaOY",
+        "snippet": "This summer, experience the 2026 Formula 1 British Grand Prix at Silverstone as a personal guest of Lorina McLaughlin – the First Lady of",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Kirkland Lays Groundwork for Middle East Expansion in Abu Dhabi | Law.com",
+        "url": "https://www.law.com/international-edition/2026/04/21/kirkland-lays-groundwork-for-middle-east-expansion-in-abu-dhabi",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Sign in to access your account and subscription. General Counsel  Innovation  Law Firm Hiring  Law Firm Management  Law Firm Office Launches and Closures  All Topics. Reporting, and expert analysis of legal technology with a focus onwhat legal departments, law firms, and tech companies need to know. All Surveys & Rankings  Am Law 100  Am Law 200  A-List. The Am Law 100 Rankings. The Am Law 100 is the definitive ranking of the 100 largest law firms in the United States. Kirkland & Ellis's registration with the Abu Dhabi Global Market comes as private equity firms bet on the financial hub, even as geopolitical tensions escalate across the region. Kirkland & Ellis has registered with Abu Dhabi Global Market (ADGM), a move that places the world's most profitable law firm inside one of the Gulf's fastest-growing centers of private capital, where sovereign wealth funds, private equity houses, and major regional investors converge. The U.S.-based firm becomes the ninth international law firm to close an office in mainland China so far this year."
+      },
+      {
+        "title": "GLOBAL EVENTS Education - Peer Engagement - Impact - Philanthropy (Past events)",
+        "url": "https://app.100women.org/100WF_GlobalEvents.pdf",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Danielle Charney, Director, Private Credit, Product Strategy & Investor Relations, Northleaf Capital Partners Dana Kayali, Principal, High Yield & Leveraged Finance, OMERS Dafina Dunmore, Moderator, Senior Director, Non-Banks, Fitch Ratings Feb 23, 2026 London: Opportunity, Risk, and Resilience: Positioning for the Year Ahead Meagen Burnett, Group Chief Financial Officer, Schroders Davina Goodhall-Smith, COO, Royal London Asset Management Charlotte O'Leary, CEO, Pensions for Purpose Asa Norrie, ex European CEO, Principal Asset Management Anna Colombatti, Moderator, Investment COO, BNP Asset Management Emma Crabtree, Moderator, Chief Revenue Officer, Acuity Analytics Feb 19, 2026 Hamilton: Careers that Compound: Industry Insights and New Year Networking Anastasia Dede, Managing Director, Hudson Structured Capital Management Ltd. Megan Green, Partner, Asset and Wealth Management and Leader, Human Capital and Inclusion and Diversity, PWC Makeba Outerbridge, Investment Broker, LOM Financial Caroline McGill, Moderator,Chair, Bermuda Investor Community Feb 17, 2026 Paris: Lessons from the Legal Field for Success in Finance Lucy Bower, Partner - M&A / Private Equity, Kirkland & Ellis LLP Sonia Cissï¿½, Partner - Tech, Cybersecurity, Privacy, E-commerce and Fintech, Linklaters Cecilia Poullain, Moderator, International executive coach for women lawyers Feb 11, 2026 Philadelphia: Webinar | Lessons in Leadership: From Executive Suite to Board Seat Debra Sandler, President and CEO, LaGrenade Group, LLC Christa Giordano, Moderator, Trust Administrator, J.P. Morgan Private Bank Emily Turner, Moderator, Investment Advisor, Goldman Sachs July 2026 100 Women in Finance Global Events Page 18 of 337 Jan 29, 2026 Lugano: Private Markets Go Mainstream: Opportunities and Responsibilities for Wealth Managers Andrea Mognon, Head of Asset management, Banca Zarattini & Co Federica Cazzaniga, Senior Portfolio Manager, Partners Group Nicola Mauri, CIO, Valeur Group Giorgia Pozzoli, Moderator, Senior Investor Relations and Business Development, DECALIA Jan 28, 2026 Webinar: 100WF Volunteer Town Hall (8AM NY) Kellan Brown, CDO/COO, 100 Women in Finance Rehana Farrell, CEO, 100 Women in Finance Jan 28, 2026 Webinar: 100WF Volunteer Town Hall (8PM NY) Kellan Brown, CDO/COO, 100 Women in Finance"
+      },
+      {
+        "title": "The grid is set! Screenshot and make your British Grand Prix pick!",
+        "url": "https://www.instagram.com/p/DaYLuX5SmIF",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "... Lorina McLaughlin. aoracingusa's profile picture ... McLaren FORMULA 1 TEAM Norris & McLaren The 2025 Champions Abu Dhabi Grand Prix Yas"
+      },
+      {
+        "title": "stitchmiltonkeynes - Instagram",
+        "url": "https://www.instagram.com/reel/DaU8AhjMaOY",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "This summer, experience the 2026 Formula 1 British Grand Prix at Silverstone as a personal guest of Lorina McLaughlin – the First Lady of"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "35",
+    "Final Selection": "SELECT",
+    "Name": "Lorina McLaughlin",
+    "Clean Name": "Lorina McLaughlin",
+    "Firm": "THE FORCE (historic F1 collection, with husband David McLaughlin)",
+    "Clean Company": "THE FORCE",
+    "Role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "12",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "hagerty.co.uk; classicgp-assen.com",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "hagerty.co.uk; classicgp-assen.com",
+    "Notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "hagerty.co.uk; classicgp-assen.com",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "hagerty.co.uk; classicgp-assen.com",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

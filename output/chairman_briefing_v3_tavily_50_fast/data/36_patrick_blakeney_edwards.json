@@ -1,0 +1,282 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Patrick Blakeney-Edwards"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "Historic motorsport restoration and race preparation",
+        "Goodwood-style collector access and hospitality",
+        "Cross-border classic-car logistics, insurance repair and race support"
+      ],
+      "chairman_hook": "Open on craftsmanship: Blakeney Motorsport says it handles everything from international transport to nut-and-bolt restoration, with 35,000 sq/ft workshops full of marques like Ferrari, Bentley, Jaguar and Frazer Nash.",
+      "business_opportunity": "Use him as an operator/adviser, not a presumed investor: test a Goodwood-quality historic-car activation around Yas race week, with ADGM/Abu Dhabi positioned for collector-family-office convening, insurance, custody and logistics discussions.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the input. Strongest bridge is Goodwood serial presence plus a regional signal that motorsport activity is expanding across MENA.",
+      "latest_or_historical_signal": "The useful signal is serial Goodwood FoS attendance 2021-2024 and Alfa Romeo 8C 2300 entrant/driver notes, showing he is active in the elite historic-racing paddock.",
+      "research_gaps_that_matter": [
+        "Confirm any Yas Marina, Abu Dhabi, UAE client or event touchpoints before using a direct regional relationship angle.",
+        "Verify beneficial ownership, current directorship status and financial scale; no personal net worth or AUM is evidenced.",
+        "Run proper sanctions, adverse-media and litigation checks; the input contains no definitive clearance.",
+        "Confirm whether Blakeney Motorsport has insurance, transport or restoration clients in the Gulf; this affects the ADGM services angle."
+      ]
+    },
+    "bio_information": {
+      "name": "Patrick Blakeney-Edwards",
+      "primary_role": "Principal",
+      "organization": "Blakeney Motorsport",
+      "nationality": null,
+      "net_worth_label": "GBP 3.0-5.5m",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range GBP 3.0-5.5m",
+      "meeting_reason": "Goodwood-connected historic-motorsport operator",
+      "quick_bio": "Founder/principal of Hertfordshire-based Blakeney Motorsport, an internationally recognised historic/vintage race-prep and restoration workshop; also a historic racer linked to Goodwood FoS 2021-2024 with Alfa Romeo 8C 2300 entrant/driver notes.",
+      "purpose_of_meeting": "Test whether his Goodwood historic-racing network can help shape Abu Dhabi collector programming around Yas, mobility heritage and high-end restoration logistics.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Built Blakeney Motorsport in the early nineties; longevity gives the Chairman a craft-and-trust entry point, not a wealth assumption.",
+        "Workshop covers international transport, race/rally support, insurance repairs and nut-and-bolt restorations; useful for Abu Dhabi collector-services mapping.",
+        "Goodwood FoS 2021-2024 and Alfa Romeo 8C 2300 entrant/driver notes indicate active access to serious historic-racing circles."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced; use Yas/historic-motorsport bridge only after confirming prior regional touchpoints.",
+        "Company handles international transport and race/rally support; relevant to cross-border collector-car activation.",
+        "Goodwood serial attendance 2021-2024; credible heritage-event gateway for Abu Dhabi race-week hospitality."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood-level historic-racing access -> test a Yas race-week heritage grid, concours or owner drive format.",
+        "Wealth & Family Offices: restoration, transport and insurance-repair workflows -> surface collector-asset needs ADGM firms could service.",
+        "Luxury Tourism & Hospitality: rare marques and paddock credibility -> package invitation-only collector experiences around Abu Dhabi motorsport calendar."
+      ],
+      "icebreakers": "Yas angle: “Could a Goodwood-quality historic grid work around Abu Dhabi race week?” -> test collector activation; Paddock angle: “Your workshop covers transport through nut-and-bolt restoration - where do owners struggle most?” -> identify service gaps; Second-act angle: “What made Blakeney Motorsport endure since the early nineties?” -> connect craft, succession and institutional capital; Alfa angle: “I saw the 8C 2300 note - what makes it special to owners?” -> passion-led rapport",
+      "red_flags": "No sanctions/adverse-media/litigation clearance evidenced in input; CompanyCheck only supports a register-style director reference - verify before diligence.",
+      "footnote_1": "Blakeney site: founded early nineties; Hertfordshire; restoration/race prep; 35,000 sq ft workshops.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "CompanyCheck: Patrick Bruce Blakeney Edwards listed director since 3 May 2005; verify current filings."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404/person not found; no enriched external profile or portrait available.",
+      "No verified personal net worth, AUM, company revenue or primary financial source in the provided data.",
+      "No direct Abu Dhabi, UAE or ADGM link evidenced; meeting angle depends on confirmation.",
+      "Nationality is not evidenced; leave null rather than infer from location.",
+      "Company/register evidence is third-party and should not be treated as full current-status confirmation.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Patrick Blakeney-Edwards",
+    "generated_at": "2026-07-06T18:43:11.093652+00:00",
+    "source_fanout": {
+      "query_person_name": "Patrick Blakeney-Edwards",
+      "query_company_name": "Blakeney Motorsport",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "36",
+      "final_selection": "SELECT",
+      "name": "Patrick Blakeney-Edwards",
+      "clean_name": "Patrick Blakeney-Edwards",
+      "firm": "Blakeney Motorsport",
+      "clean_company": "Blakeney Motorsport",
+      "role": "Principal, Blakeney Motorsport (historic race prep/restoration); historic racer",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "44",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: Alfa Romeo 8C 2300. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Patrick Blakeney-Edwards",
+        "companyName": "Blakeney Motorsport",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Patrick Blakeney-Edwards",
+            "companyName": "Blakeney Motorsport",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Patrick Blakeney-Edwards",
+            "companyName": "Blakeney Motorsport",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Patrick Blakeney-Edwards",
+      "organization": "Blakeney Motorsport",
+      "role": "Principal, Blakeney Motorsport (historic race prep/restoration); historic racer",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Alfa Romeo 8C 2300. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "36",
+      "Final Selection": "SELECT",
+      "Name": "Patrick Blakeney-Edwards",
+      "Clean Name": "Patrick Blakeney-Edwards",
+      "Firm": "Blakeney Motorsport",
+      "Clean Company": "Blakeney Motorsport",
+      "Role": "Principal, Blakeney Motorsport (historic race prep/restoration); historic racer",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "17",
+      "Selection Score": "44",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Notes": "Car: Alfa Romeo 8C 2300. entrant+driver",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Patrick Blakeney-Edwards\" \"Blakeney Motorsport\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Patrick Blakeney-Edwards\" \"Blakeney Motorsport\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Blakeney Motorsport\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Patrick Blakeney-Edwards\" \"Blakeney Motorsport\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Blakeney Motorsport - BLAKENEY MOTORSPORT",
+        "url": "https://blakeneymotorsport.com",
+        "snippet": "# BLAKENEY MOTORSPORT. ### Blakeney Motorsport is internationally recognised for top quality race preparation and exceptional restoration of historic and vintage cars. ### Patrick Blakeney-Edwards established the company in the early nineties and it is now based in Hertfordshire, 20 miles north of London. BLAKENEY MOTORSPORT - Blakeney Logo Hi Res. We employ a team of highly qualified staff including race engine development, CAD design specialists and chassis set up specialists. We can take care of all aspects of classic car ownership from international transport, race or rally support, insurance repairs and from servicing all the way to nut and bolt restorations. Our 35,000 sq/ft of workshops are always brimming with wonderful historic marques such as Frazer Nash, Ferrari, WO Bentley, Lister, Lola, Jaguar, Vauxhall, BMW and many more. Patrick Blakeney-Edwards giving the BMW CSL a hard time during pre-season testing at Donnington Park in March 2021. A small insight into some of the things we get up to in the Engine Department here at Blakeney Motorsport.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "BLAKENEY MOTORSPORT LIMITED",
+        "url": "https://companycheck.co.uk/company/05441962/BLAKENEY-MOTORSPORT-LIMITED/companies-house-data",
+        "snippet": "Mr Patrick Bruce Blakeney Edwards, Director, Jun 1969, 03 May 2005. Previous Directors & Secretaries. Name. Ashok Bhardwaj · BHARDWAJ CORPORATE SERVICES LIMITED.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Patrick Blakeney Edwards (@patrickblakeneyedwards) - Instagram",
+        "url": "https://www.instagram.com/patrickblakeneyedwards",
+        "snippet": "P2 in Cobra with Martin Hunt. Pre63 GT race. 1664 now in hand. Two race wins and two P2's. Great prep by the BMS boys.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Motorsport Network expands in Middle East & North Africa ...",
+        "url": "https://ftp.motorsportnetwork.com/press/motorsportcom-motorsport-network-expands-in-middle-east-north-africa-with-new-joint-venture",
+        "snippet": "The partnership adds a strong new strategic arm to the business at a time when motorsport activity is blossoming in the region, with increasing number of top",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Blakeney Motorsport - BLAKENEY MOTORSPORT",
+        "url": "https://blakeneymotorsport.com",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# BLAKENEY MOTORSPORT. ### Blakeney Motorsport is internationally recognised for top quality race preparation and exceptional restoration of historic and vintage cars. ### Patrick Blakeney-Edwards established the company in the early nineties and it is now based in Hertfordshire, 20 miles north of London. BLAKENEY MOTORSPORT - Blakeney Logo Hi Res. We employ a team of highly qualified staff including race engine development, CAD design specialists and chassis set up specialists. We can take care of all aspects of classic car ownership from international transport, race or rally support, insurance repairs and from servicing all the way to nut and bolt restorations. Our 35,000 sq/ft of workshops are always brimming with wonderful historic marques such as Frazer Nash, Ferrari, WO Bentley, Lister, Lola, Jaguar, Vauxhall, BMW and many more. Patrick Blakeney-Edwards giving the BMW CSL a hard time during pre-season testing at Donnington Park in March 2021. A small insight into some of the things we get up to in the Engine Department here at Blakeney Motorsport."
+      },
+      {
+        "title": "BLAKENEY MOTORSPORT LIMITED",
+        "url": "https://companycheck.co.uk/company/05441962/BLAKENEY-MOTORSPORT-LIMITED/companies-house-data",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Mr Patrick Bruce Blakeney Edwards, Director, Jun 1969, 03 May 2005. Previous Directors & Secretaries. Name. Ashok Bhardwaj · BHARDWAJ CORPORATE SERVICES LIMITED."
+      },
+      {
+        "title": "Patrick Blakeney Edwards (@patrickblakeneyedwards) - Instagram",
+        "url": "https://www.instagram.com/patrickblakeneyedwards",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "P2 in Cobra with Martin Hunt. Pre63 GT race. 1664 now in hand. Two race wins and two P2's. Great prep by the BMS boys."
+      },
+      {
+        "title": "Motorsport Network expands in Middle East & North Africa ...",
+        "url": "https://ftp.motorsportnetwork.com/press/motorsportcom-motorsport-network-expands-in-middle-east-north-africa-with-new-joint-venture",
+        "intent": "regional_precedent",
+        "text": "The partnership adds a strong new strategic arm to the business at a time when motorsport activity is blossoming in the region, with increasing number of top"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "36",
+    "Final Selection": "SELECT",
+    "Name": "Patrick Blakeney-Edwards",
+    "Clean Name": "Patrick Blakeney-Edwards",
+    "Firm": "Blakeney Motorsport",
+    "Clean Company": "Blakeney Motorsport",
+    "Role": "Principal, Blakeney Motorsport (historic race prep/restoration); historic racer",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "17",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Notes": "Car: Alfa Romeo 8C 2300. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

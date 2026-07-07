@@ -1,0 +1,121 @@
+{
+  "generated_for": "Ehab Allam",
+  "generated_at": "2026-07-06T18:42:35.661116+00:00",
+  "source_fanout": {
+    "query_person_name": "Ehab Allam",
+    "query_company_name": "Allamhouse Limited",
+    "query_person_type": "employee"
+  },
+  "csv_profile": {
+    "overall_rank": "23",
+    "final_selection": "SELECT",
+    "name": "Ehab Allam",
+    "clean_name": "Ehab Allam",
+    "firm": "Allamhouse Limited / Allam Marine",
+    "clean_company": "Allamhouse Limited",
+    "role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+    "category": "Executive/Attendee",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "46",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Assem_Allam"
+    ],
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Assem_Allam"
+    ],
+    "notes": "Car: Benetton B191. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Ehab Allam",
+      "companyName": "Allamhouse Limited",
+      "type": "employee"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Ehab Allam",
+          "companyName": "Allamhouse Limited",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Ehab Allam",
+    "organization": "Allamhouse Limited",
+    "role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+    "category": "Executive/Attendee",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Assem_Allam"
+    ],
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Assem_Allam"
+    ],
+    "notes": "Car: Benetton B191. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "23",
+    "Final Selection": "SELECT",
+    "Name": "Ehab Allam",
+    "Clean Name": "Ehab Allam",
+    "Firm": "Allamhouse Limited / Allam Marine",
+    "Clean Company": "Allamhouse Limited",
+    "Role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+    "Category": "Executive/Attendee",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "20",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Notes": "Car: Benetton B191. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

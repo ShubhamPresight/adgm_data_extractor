@@ -1,0 +1,327 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Joe Lewis"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "Long-horizon private capital via Tavistock Group",
+        "Family-trust and succession governance after ENIC ownership shift",
+        "Sports/luxury access: former Tottenham/ENIC owner, Aviva yacht, Goodwood context speculative"
+      ],
+      "chairman_hook": "“You have built Tavistock across cycles and sectors; Abu Dhabi’s question is where patient private capital, family governance and real assets can compound together.”",
+      "business_opportunity": "Position ADGM as a governance and holding platform for Tavistock/Lewis family regional co-investment, with Abu Dhabi sports, hospitality and private-markets access as the practical entry points.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the supplied search. Strongest bridge is comparable: global sports ownership, private investment scale, yacht/luxury mobility and potential Yas/Abu Dhabi hospitality relevance.",
+      "latest_or_historical_signal": "2022 majority ownership of ENIC reportedly passed to Lewis Family Trust; meeting angle should focus on family-office continuity and governance, not only Joe Lewis personally.",
+      "research_gaps_that_matter": [
+        "Confirm any direct Tavistock, Lewis Family Trust or Aviva touchpoints with Abu Dhabi/UAE before using regional familiarity.",
+        "Confirm current decision-maker: Joe Lewis, family trust representatives, or Tavistock executives.",
+        "Run current sanctions, litigation, adverse-media and register checks given supplied insider-trading conviction reference."
+      ]
+    },
+    "bio_information": {
+      "name": "Joe Lewis",
+      "primary_role": "Founder",
+      "organization": "Tavistock Group",
+      "nationality": "British",
+      "net_worth_label": "£5.096bn, Sunday Times Rich List 2023 estimate supplied via secondary verification",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png\" alt=\"Joe Lewis headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "High-value but speculative",
+      "quick_bio": "Founder of Tavistock Group, a diversified private investment platform cited as backing 200+ companies across ~15 countries; former majority owner of ENIC/Tottenham, with family-trust ownership noted in 2022.",
+      "purpose_of_meeting": "Test whether ADGM can serve Tavistock/Lewis family structures for regional co-investment, governance and sports-luxury capital deployment.",
+      "source_of_wealth": "Family business sale, currency trading, and Tavistock private investment portfolio; 2023 wealth estimate supplied as proxy.",
+      "career_highlights": [
+        "Founded Tavistock in 1975; 51-year private investment platform signals patient capital - position ADGM around continuity, governance and regional access.",
+        "Tavistock is cited as 200+ companies across ~15 countries - ask which sectors need Gulf distribution or co-investment rather than pitching generic finance.",
+        "Former majority owner of ENIC/Tottenham until 2022 family-trust shift - sports ownership lens links naturally to Abu Dhabi’s event and fan-economy ambitions."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE/ADGM link evidenced in supplied search; confirm before using a regional ownership angle.",
+        "Bahamas-based profile and Aviva yacht notes suggest UHNW mobility; UAE marina/hospitality relevance remains unconfirmed.",
+        "UK elite/Goodwood attendance is speculative Tier 4; treat as soft context, not meeting premise."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: former Tottenham/ENIC sports-asset ownership and Goodwood speculative context -> package Yas as sports-fan economy, not only racing hospitality.",
+        "Wealth & Family Offices: Tavistock’s 200+ company private portfolio and family-trust shift -> ADGM holding/family-office platform for Gulf co-investment and succession governance.",
+        "Luxury Tourism & Hospitality: Aviva yacht and Bahamas/Med mobility notes -> map Abu Dhabi marina, hospitality and collector-event calendar to his travel pattern, after confirmation."
+      ],
+      "icebreakers": "Yas angle: “Your sports-asset experience is rare - what would make a race weekend become a year-round investment platform?” -> frame Yas beyond hospitality; Paddock angle: “Tavistock has backed many sectors -> connect this to an ADGM next step; Second-act angle: where do Gulf partners add real value?” -> identify co-investment lanes; Second-act angle: “With the 2022 family-trust shift, what must a jurisdiction get right for continuity?” -> open ADGM governance discussion",
+      "red_flags": "No sanctions data supplied; adverse media includes insider-trading conviction reference; litigation/register status not independently cleared - confirm before any public-facing announcement.",
+      "footnote_1": "Wealth estimate from supplied Sunday Times 2023/Wikipedia verification; confirm direct source before external use.",
+      "footnote_2": "Direct UAE/ADGM searches returned no substantive match in supplied evidence.",
+      "footnote_3": "Insider-trading conviction mentioned in supplied Wikipedia extract; requires legal diligence."
+    },
+    "data_quality_flags": [
+      "No direct UAE/ADGM evidence found; angle depends on confirming current regional touchpoints.",
+      "Net worth source is supplied via secondary/Wikipedia links; confirm primary Rich List or Forbes before publication.",
+      "Kruncher LinkedIn/profile image is tied to Joe Lewis, but CSV says LinkedIn missing; reconcile identity source.",
+      "Adverse media/legal context requires fresh sanctions, litigation and register checks before engagement."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Joe Lewis",
+    "generated_at": "2026-07-06T18:42:19.016922+00:00",
+    "source_fanout": {
+      "query_person_name": "Joe Lewis",
+      "query_company_name": "Tavistock Group",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "17",
+      "final_selection": "SELECT",
+      "name": "Joe Lewis",
+      "clean_name": "Joe Lewis",
+      "firm": "Tavistock Group",
+      "clean_company": "Tavistock Group",
+      "role": "Founder, Tavistock Group (investor)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "49",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Tavistock Group — diversified global private investment company (200+ companies across ~15 countries)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.forbes.com/profile/joseph-lewis/",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Tavistock Group — diversified global private investment company (200+ compani...",
+      "verified_metric_type": "Net worth / private investment portfolio",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Joe_Lewis_%28businessman%29",
+        "https://en.wikipedia.org/wiki/Tavistock_Group"
+      ],
+      "source_urls": [
+        "https://www.forbes.com/profile/joseph-lewis/"
+      ],
+      "notes": "yacht: Aviva (98m Abeking & Rasmussen, motor); British investor (Tavistock Group), ex-Tottenham Hotspur owner. Finance/investment HNWI. Vessel Med/Bahamas-based; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Partially verified via web search; update with direct Forbes/Sunday Times profile for final use",
+      "verification_notes": "Personal/family wealth proxy and private investment portfolio, not AUM."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Joe Lewis",
+        "companyName": "Tavistock Group",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Joe Lewis",
+            "companyName": "Tavistock Group",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Joe Lewis",
+        "roleInCompany": "Founder",
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/joe-lewis-b14ba73b",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_same_industry\",\"label\":\"51 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/joe-lewis-b14ba73b\",\"linkedinPermalink\":\"joe-lewis-b14ba73b\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"51 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/joe-lewis-b14ba73b\",\"linkedinPermalink\":\"joe-lewis-b14ba73b\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "country": "The Bahamas",
+        "city": "null",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "founder",
+          "type": "founder",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png",
+          "fullName": "Joe Lewis",
+          "roleInCompany": "Founder",
+          "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_same_industry\",\"label\":\"51 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/joe-lewis-b14ba73b\",\"linkedinPermalink\":\"joe-lewis-b14ba73b\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"51 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/joe-lewis-b14ba73b\",\"linkedinPermalink\":\"joe-lewis-b14ba73b\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/joe-lewis-b14ba73b\"}]",
+          "highlights": "[\"Founder of Tavistock Group, an international private investment organization.\",\"51 years in startups.\",\"Established and led the international private investment organization Tavistock Group since 1975.\",\"Recognized as a prominent businessman, investor, and philanthropist.\"]",
+          "pastExperience": "[{\"role\":\"Founder\",\"name\":\"Tavistock Group . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tavistock_group___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.tavistock.com/\",\"startDate\":\"01/1975\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"10362104\",\"isCurrent\":true},{\"role\":\"Owner\",\"name\":\"ENIC Group\",\"logo\":null,\"website_url\":null,\"startDate\":\"06/1991\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"21032265\",\"isCurrent\":false},{\"role\":\"Owner\",\"name\":\"ENIC Group . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/enic_group___undefined_logo_linkedinapi_png\",\"website_url\":null,\"startDate\":\"01/1991\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"21032265\",\"isCurrent\":false},{\"role\":\"Founder\",\"name\":\"Tavistock Group\",\"logo\":null,\"website_url\":\"http://www.tavistock.com/\",\"startDate\":\"06/1975\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"10362104\",\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "Founder of Tavistock Group and ENIC Group, businessman, investor, and philanthropist with extensive experience in private investment.",
+          "country": "The Bahamas",
+          "countryCode": "BS",
+          "city": "null",
+          "addressWithoutCountry": "null",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"51 Years\",\"row_number\":51,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"51 Years 6 Months\",\"row_number\":618,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"51 Years\",\"row_number\":51,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"51 Years\",\"row_number\":51},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":\"51 Years\",\"row_number\":51},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":4,\"row_number\":4},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"154 Months\",\"row_number\":154.52156057494867},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Tavistock Group . undefined, Founder\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Investment\",\"list_of_skills\":\"Private equity, asset management, investment strategy\"},{\"label\":\"Business Leadership\",\"list_of_skills\":\"Entrepreneurship, organizational leadership, business development\"},{\"label\":\"Philanthropy\",\"list_of_skills\":\"Charitable giving, philanthropic initiatives\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**ENIC Group, Owner** • (Jun 1991 - Present) • 35 Years 1 Month\",\"**ENIC Group . undefined, Owner** • (Jan 1991 - Present) • 35 Years 6 Months\",\"**Tavistock Group, Founder** • (Jun 1975 - Present) • 51 Years 1 Month\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+          "linkedinConnection": 109,
+          "linkedinFollowers": 123,
+          "yearOfBirth": "1937",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Joe",
+          "surname": "Lewis",
+          "linkedinUrl": "https://www.linkedin.com/in/joe-lewis-b14ba73b",
+          "description": "Businessman, Investor, Philanthropist",
+          "source": "person_research_api",
+          "key": "person_research_api_joe_lewis",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "{\"role\":\"Founder\",\"name\":\"Tavistock Group . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tavistock_group___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.tavistock.com/\",\"startDate\":\"01/1975\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":\"10362104\"}"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Joe Lewis",
+      "organization": "Tavistock Group",
+      "role": "Founder",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/joe-lewis-b14ba73b",
+      "kruncher_full_name": "Joe Lewis",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "founder",
+      "events": "",
+      "financial_metric": "Tavistock Group — diversified global private investment company (200+ companies across ~15 countries)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Net worth / private investment portfolio",
+      "source_urls": [
+        "https://www.forbes.com/profile/joseph-lewis/"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Joe_Lewis_%28businessman%29",
+        "https://en.wikipedia.org/wiki/Tavistock_Group"
+      ],
+      "notes": "yacht: Aviva (98m Abeking & Rasmussen, motor); British investor (Tavistock Group), ex-Tottenham Hotspur owner. Finance/investment HNWI. Vessel Med/Bahamas-based; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "17",
+      "Final Selection": "SELECT",
+      "Name": "Joe Lewis",
+      "Clean Name": "Joe Lewis",
+      "Firm": "Tavistock Group",
+      "Clean Company": "Tavistock Group",
+      "Role": "Founder, Tavistock Group (investor)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "21",
+      "Selection Score": "49",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Tavistock Group — diversified global private investment company (200+ companies across ~15 countries)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.forbes.com/profile/joseph-lewis/",
+      "Goodwood Evidence #": "5",
+      "Source URLs": "https://www.forbes.com/profile/joseph-lewis/",
+      "Notes": "yacht: Aviva (98m Abeking & Rasmussen, motor); British investor (Tavistock Group), ex-Tottenham Hotspur owner. Finance/investment HNWI. Vessel Med/Bahamas-based; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "Tavistock Group — diversified global private investment company (200+ compani...",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://www.forbes.com/profile/joseph-lewis/",
+      "Verification Pass Status": "Partially verified via web search; update with direct Forbes/Sunday Times profile for final use",
+      "Verified Metric Type": "Net worth / private investment portfolio",
+      "Verified Net Worth Value": "5096000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "6471920000",
+      "Verified Assets / Portfolio / Revenue Detail": "Tavistock Group private investment portfolio with investments across countries; Sunday Times 2023 net worth £5.096bn; majority ownership of ENIC passed to Lewis Family Trust in 2022.",
+      "Verified Metric As-of Date": "2023",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Joe_Lewis_%28businessman%29 | https://en.wikipedia.org/wiki/Tavistock_Group",
+      "Verification Notes": "Personal/family wealth proxy and private investment portfolio, not AUM."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Joe Lewis\" \"Tavistock Group\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Joe Lewis\" \"Tavistock Group\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Tavistock Group\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Joe Lewis (businessman) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joe_Lewis_(businessman)",
+        "snippet": "# Joe Lewis (businessman). * Edit&action=edit \"Edit this page [e]\"). Lewis** (born 5 February 1937) is a British businessman and investor who holds many assets mainly through his Tavistock Group investment portfolio. He was previously the majority owner of ENIC Group, which is also the majority owner of Tottenham Hotspur Football Club, between 1991 until October 2022. According to the *Sunday Times Rich List* in 2023, Lewis has a net worth of £5.096 billion, an increase of £811 million from 2022. [edit&action=edit&section=1 \"Edit section: Early life\")]. [edit&action=edit&section=2 \"Edit section: Currency trading\")]. After selling the family business in the late 1970s, Lewis moved into currency trading in the 1980s and 1990s, resulting in his move to the Bahamas where he is now a tax exile. [edit&action=edit&section=3 \"Edit section: Tavistock Group\")]. [edit&action=edit&section=4 \"Edit section: Property\")]. [edit&action=edit&section=5 \"Edit section: Lake Nona Medical City\")]. [edit&action=edit&section=6 \"Edit section: Lewis Scholarship\")]. [edit&action=edit&section=7 \"Edit section: Bear Stearns\")]. [edit&action=edit&section=8 \"Edit section: Mitchells & Butlers\")]. [edit&action=edit&section=9 \"Edit section: Insider trading conviction\")].",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Joe Lewis (businessman) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joe_Lewis_(businessman)",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Joe Lewis (businessman). * Edit&action=edit \"Edit this page [e]\"). Lewis** (born 5 February 1937) is a British businessman and investor who holds many assets mainly through his Tavistock Group investment portfolio. He was previously the majority owner of ENIC Group, which is also the majority owner of Tottenham Hotspur Football Club, between 1991 until October 2022. According to the *Sunday Times Rich List* in 2023, Lewis has a net worth of £5.096 billion, an increase of £811 million from 2022. [edit&action=edit&section=1 \"Edit section: Early life\")]. [edit&action=edit&section=2 \"Edit section: Currency trading\")]. After selling the family business in the late 1970s, Lewis moved into currency trading in the 1980s and 1990s, resulting in his move to the Bahamas where he is now a tax exile. [edit&action=edit&section=3 \"Edit section: Tavistock Group\")]. [edit&action=edit&section=4 \"Edit section: Property\")]. [edit&action=edit&section=5 \"Edit section: Lake Nona Medical City\")]. [edit&action=edit&section=6 \"Edit section: Lewis Scholarship\")]. [edit&action=edit&section=7 \"Edit section: Bear Stearns\")]. [edit&action=edit&section=8 \"Edit section: Mitchells & Butlers\")]. [edit&action=edit&section=9 \"Edit section: Insider trading conviction\")]."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "17",
+    "Final Selection": "SELECT",
+    "Name": "Joe Lewis",
+    "Clean Name": "Joe Lewis",
+    "Firm": "Tavistock Group",
+    "Clean Company": "Tavistock Group",
+    "Role": "Founder, Tavistock Group (investor)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "21",
+    "Selection Score": "49",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Tavistock Group — diversified global private investment company (200+ companies across ~15 countries)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.forbes.com/profile/joseph-lewis/",
+    "Goodwood Evidence #": "5",
+    "Source URLs": "https://www.forbes.com/profile/joseph-lewis/",
+    "Notes": "yacht: Aviva (98m Abeking & Rasmussen, motor); British investor (Tavistock Group), ex-Tottenham Hotspur owner. Finance/investment HNWI. Vessel Med/Bahamas-based; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Tavistock Group — diversified global private investment company (200+ compani...",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.forbes.com/profile/joseph-lewis/",
+    "Verification Pass Status": "Partially verified via web search; update with direct Forbes/Sunday Times profile for final use",
+    "Verified Metric Type": "Net worth / private investment portfolio",
+    "Verified Net Worth Value": "5096000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "6471920000",
+    "Verified Assets / Portfolio / Revenue Detail": "Tavistock Group private investment portfolio with investments across countries; Sunday Times 2023 net worth £5.096bn; majority ownership of ENIC passed to Lewis Family Trust in 2022.",
+    "Verified Metric As-of Date": "2023",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Joe_Lewis_%28businessman%29 | https://en.wikipedia.org/wiki/Tavistock_Group",
+    "Verification Notes": "Personal/family wealth proxy and private investment portfolio, not AUM."
+  }
+}

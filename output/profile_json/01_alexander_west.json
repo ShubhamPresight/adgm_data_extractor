@@ -1,0 +1,140 @@
+{
+  "generated_for": "Alexander West",
+  "generated_at": "2026-07-06T18:41:11.070827+00:00",
+  "source_fanout": {
+    "query_person_name": "Alexander West",
+    "query_company_name": "Blue Pool Capital",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "1",
+    "final_selection": "SELECT",
+    "name": "Alexander West",
+    "clean_name": "Alexander West",
+    "firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+    "clean_company": "Blue Pool Capital",
+    "role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "A",
+    "selection_score": "71",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+    ],
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Alexander_West",
+      "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+    ],
+    "notes": "Car: Ferrari 499P M. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Alexander West",
+      "companyName": "Blue Pool Capital",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Alexander West",
+          "companyName": "Blue Pool Capital",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Alexander West",
+          "companyName": "Blue Pool Capital",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Alexander West",
+    "organization": "Blue Pool Capital",
+    "role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "financial_metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Alexander_West",
+      "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+    ],
+    "notes": "Car: Ferrari 499P M. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "1",
+    "Final Selection": "SELECT",
+    "Name": "Alexander West",
+    "Clean Name": "Alexander West",
+    "Firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+    "Clean Company": "Blue Pool Capital",
+    "Role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "A",
+    "Base Score": "29",
+    "Selection Score": "71",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Alexander_West | https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Notes": "Car: Ferrari 499P M. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "1,390,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "1,390,000,000",
+    "Financial As-of / Date": "2021",
+    "Financial Scale Display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "1390000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "1390000000",
+    "Verified Metric As-of Date": "2021",
+    "Verified Metric Source URLs": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

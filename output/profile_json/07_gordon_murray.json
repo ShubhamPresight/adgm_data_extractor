@@ -1,0 +1,136 @@
+{
+  "generated_for": "Gordon Murray",
+  "generated_at": "2026-07-06T18:41:46.204165+00:00",
+  "source_fanout": {
+    "query_person_name": "Gordon Murray",
+    "query_company_name": "Gordon Murray Group",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "7",
+    "final_selection": "SELECT",
+    "name": "Gordon Murray",
+    "clean_name": "Gordon Murray",
+    "firm": "Gordon Murray Group (Gordon Murray Automotive / Gordon Murray Design)",
+    "clean_company": "Gordon Murray Group",
+    "role": "Founder/Chairman & designer (private entrant)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2026",
+    "attendance_probability": "Tier 1 - confirmed / near-certain",
+    "identity_match": "A",
+    "selection_score": "56",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Owner/chairman of Gordon Murray Group; company received a $120M growth invest...",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill..."
+    ],
+    "source_urls": [
+      "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment"
+    ],
+    "notes": "Car: IGM T4. named driver at FoS",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Gordon Murray",
+      "companyName": "Gordon Murray Group",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Gordon Murray",
+          "companyName": "Gordon Murray Group",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Gordon Murray",
+          "companyName": "Gordon Murray Group",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Gordon Murray",
+    "organization": "Gordon Murray Group",
+    "role": "Founder/Chairman & designer (private entrant)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2026",
+    "financial_metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill..."
+    ],
+    "notes": "Car: IGM T4. named driver at FoS",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "7",
+    "Final Selection": "SELECT",
+    "Name": "Gordon Murray",
+    "Clean Name": "Gordon Murray",
+    "Firm": "Gordon Murray Group (Gordon Murray Automotive / Gordon Murray Design)",
+    "Clean Company": "Gordon Murray Group",
+    "Role": "Founder/Chairman & designer (private entrant)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2026",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "23",
+    "Selection Score": "56",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Owner/chairman of Gordon Murray Group; company received a $120M growth investment (2024). HNWI business-owner signal (no reliable personal net-worth figure).",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-million-investment",
+    "Notes": "Car: IGM T4. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "120,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "120,000,000",
+    "Financial Scale Display": "Owner/chairman of Gordon Murray Group; company received a $120M growth invest...",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "120000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "120000000",
+    "Verified Metric Source URLs": "https://www.roadandtrack.com/news/a69797455/gordon-murray-automotive-120-mill...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

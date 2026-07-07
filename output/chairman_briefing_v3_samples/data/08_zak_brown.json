@@ -1,0 +1,826 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Zak Brown"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "McLaren Racing commercial growth and sponsor economics",
+        "Abu Dhabi motorsport, AI and advanced automotive technology bridge",
+        "F1 team valuations as institutional sports assets",
+        "Goodwood/classic motorsport relationship-building"
+      ],
+      "chairman_hook": "Reference the reported Sheikh Khaled–Brown meeting before the Abu Dhabi GP on AI and advanced automotive technologies, then ask what would make that collaboration commercially scalable.",
+      "business_opportunity": "Use ADGM as the financial structuring and convening platform for motorsport-tech ventures, sponsor capital and AI/advanced mobility initiatives linked to Abu Dhabi GP momentum.",
+      "uae_abu_dhabi_bridge": "Strongest bridge: provided web evidence says H.H. Sheikh Khaled met Brown ahead of the Abu Dhabi GP to discuss AI and advanced automotive technologies; no ADGM-specific link is evidenced.",
+      "latest_or_historical_signal": "Useful signal: reports of a McLaren Racing minority stake sale valuing the team around US$5bn; Brown frames F1 teams as still having growth runway.",
+      "research_gaps_that_matter": [
+        "Confirm the Sheikh Khaled meeting through an official Abu Dhabi or McLaren source before using the governmental partnership angle.",
+        "Confirm whether McLaren Racing, Brown or United Autosports has any ADGM vehicle, adviser or regional financing relationship.",
+        "Verify McLaren stake-sale valuation and investor details before making a capital-market or ownership-structure ask.",
+        "Complete sanctions, PEP, adverse media and litigation checks before any formal engagement framing."
+      ]
+    },
+    "bio_information": {
+      "name": "Zak Brown",
+      "primary_role": "CEO, McLaren Racing; co-owner, United Autosports",
+      "organization": "McLaren Racing",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png\" alt=\"Zak Brown headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Motorsport CEO with reported Abu Dhabi leadership touchpoint; useful",
+      "quick_bio": "McLaren Racing CEO since Apr 2018; United Autosports Chairman/co-owner since 2009; founder of Just Marketing, Inc. His edge is converting racing performance into sponsorship and capital value.",
+      "purpose_of_meeting": "Turn Abu Dhabi’s McLaren touchpoint into a concrete conversation on motorsport-tech, AI mobility and ADGM-enabled sponsor-capital structures.",
+      "source_of_wealth": "Career earnings and ownership interests from motorsport leadership, United Autosports co-ownership and sports-marketing entrepreneurship; personal wealth not verified.",
+      "career_highlights": [
+        "2018 - present: McLaren Racing CEO; role connects F1 performance, sponsors and institutional-capital valuation discussion.",
+        "2009 - present: United Autosports Chairman/co-owner; 17-year racing-team lens broadens discussion beyond F1 operations.",
+        "1995 - 2016: Just Marketing, Inc. founder; 21-year sports-marketing build explains his sponsor-led commercial playbook."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi bridge: web evidence says Sheikh Khaled met Brown before Abu Dhabi GP on AI and automotive technologies.",
+        "Goodwood pattern: workbook places him at Goodwood FoS 2021, 2023 and probable 2025; Austin Seven entrant-driver.",
+        "No ADGM-specific relationship evidenced; confirm before positioning financial-centre or ownership-channel asks."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Convert the reported Sheikh Khaled - McLaren AI/automotive discussion into an ADGM-hosted motorsport-tech financing track around Abu Dhabi GP.",
+        "Wealth & Family Offices: McLaren’s reported US$5bn valuation and sponsor demand make F1 a credible sports-asset class conversation for Abu Dhabi capital.",
+        "Luxury Tourism & Hospitality: Brown’s Goodwood Austin Seven entrant-driver note supports a classic-motorsport hospitality bridge, replicable around Abu Dhabi GP/Goodwood-style experiences."
+      ],
+      "icebreakers": "Abu Dhabi innovation angle: Your reported discussion with Sheikh Khaled linked motorsport, AI and advanced automotive - what would make it commercially real?; Capital angle: With McLaren’s reported valuation step-change, which parts of F1 economics are most investable?; Goodwood angle: What keeps the Austin Seven fun alongside running a global racing business?",
+      "red_flags": "No sanctions/PEP/adverse media/litigation checks supplied; Companies House results include unconfirmed namesakes, so avoid register assertions until identity matched.",
+      "footnote_1": "1 Role history from Kruncher/LinkedIn-derived data; some company-name artefacts present.",
+      "footnote_2": "2 Sheikh Khaled meeting from supplied web evidence; official confirmation recommended.",
+      "footnote_3": "3 Net-worth proxy retained in workbook but not independently verified."
+    },
+    "data_quality_flags": [
+      "Workbook cites an estimated US$100m net-worth proxy, but verification notes say source-level verification is still needed; slide uses not publicly disclosed.",
+      "No sanctions, PEP, adverse media or litigation results were supplied; absence of data is not clearance.",
+      "Companies House search returned multiple Zak Brown namesakes with no confirmed match to the McLaren Racing CEO.",
+      "Direct ADGM relationship is not evidenced; Abu Dhabi bridge relies on supplied web evidence about Sheikh Khaled and Abu Dhabi GP.",
+      "Kruncher data contains formatting artefacts and current-role inconsistencies; use role dates cautiously."
+    ]
+  },
+  "api_payload": {
+    "id": "08_zak_brown",
+    "entity": {
+      "name": "Zak BROWN",
+      "input_name": "Zak Brown",
+      "type": "person",
+      "summary": "Zak Brown is identified in the supplied evidence as CEO of McLaren Racing, Chairman of United Autosports, and founder of Just Marketing, Inc., with a background in sports marketing, motorsport leadership, and business development.",
+      "known_roles": [
+        "CEO",
+        "Chairman",
+        "Group Chief Executive Officer",
+        "Founder"
+      ],
+      "affiliated_companies": [
+        "McLaren Racing",
+        "United Autosports",
+        "Just Marketing, Inc.",
+        "Chime Sports Marketing"
+      ],
+      "geography": [
+        "country: United Kingdom",
+        "country_code: GB",
+        "city_or_region: Greater London",
+        "address_without_country: Greater London",
+        "companies_house_notes: Companies House search results include several officers named Zak Brown or similar, with differing dates of birth and addresses. The supplied evidence does not confirm which, if any, corresponds to the McLaren Racing CEO profile."
+      ],
+      "companies_house_officer_matches": [
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1",
+          "address_snippet": "1160 Coventry Road, Birmingham, B25 8DA",
+          "appointment_count": 1,
+          "date_of_birth": {},
+          "links": {
+            "self": "/officers/q4A83XJkqei2g0tUsAfpQH79iws/appointments"
+          }
+        },
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1 - Born December 2006",
+          "address_snippet": "C/O Wynne Wynne Solutions Ltd, 5 Church Street, Hamilton, South Lanarkshire, Lanarkshire, United Kingdom, ML3 6BA",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 12,
+            "year": 2006
+          },
+          "links": {
+            "self": "/officers/PEAIYjZlgur-vthwHNHrr-uQFt0/appointments"
+          }
+        },
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1 - Born April 2000",
+          "address_snippet": "36 Heygate Way, Walsall, England, WS9 8SD",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 4,
+            "year": 2000
+          },
+          "links": {
+            "self": "/officers/q9ZY5iMfinUxYGTUd0YiXzTGqRQ/appointments"
+          }
+        },
+        {
+          "title": "Zak Kyle BROWN",
+          "description": "Total number of appointments 4 - Born July 1999",
+          "address_snippet": "3rd Floor, 86-90, Paul Street, London, England, EC2A 4NE",
+          "appointment_count": 4,
+          "date_of_birth": {
+            "month": 7,
+            "year": 1999
+          },
+          "links": {
+            "self": "/officers/BQgNNMWlncytgw6CLo8O74lnkFc/appointments"
+          }
+        },
+        {
+          "title": "Zak Andre BROWN",
+          "description": "Total number of appointments 2 - Born March 1987",
+          "address_snippet": "31 Burgess Walk, St. Ives, England, PE27 5AS",
+          "appointment_count": 2,
+          "date_of_birth": {
+            "month": 3,
+            "year": 1987
+          },
+          "links": {
+            "self": "/officers/_tWWamVEBoxBhdRaY__lvSQDMWc/appointments"
+          }
+        }
+      ],
+      "wikidata_match": {
+        "label": "Zak Brown",
+        "description": null,
+        "wikidata_id": "Q106030822",
+        "url": "https://www.wikidata.org/wiki/Q106030822",
+        "aliases": []
+      },
+      "kruncher": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful"
+        },
+        "data": {
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+          "fullName": "Zak Brown",
+          "tags": "[{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Just Marketing, Inc. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: McLaren Racing . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 246M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: private_equity @ McLaren Racing . undefined, private_equity 246,354,289 USD @ McLaren Racing . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"31 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"500K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/zak-brown-46b168104\"}]",
+          "highlights": "[\"CEO at McLaren Racing with extensive sports marketing expertise.\",\"21 years in startups, Raised 246M, Worked during Exit.\",\"Founded Just Marketing, Inc., a major sports marketing agency.\",\"Co-owner of United Autosports racing team.\"]",
+          "pastExperience": "[{\"role\":\"CEO\",\"name\":\"McLaren Racing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/mclaren_racing___undefined_logo_linkedinapi_png\",\"website_url\":\"https://mclaren.com\",\"startDate\":\"04/2018\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"3016067\",\"isCurrent\":false},{\"role\":\"Chairman\",\"name\":\"United Autosports . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/united_autosports___undefined_logo_linkedinapi_png\",\"website_url\":\"https://unitedautosports.com\",\"startDate\":\"01/2009\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"2421060\",\"isCurrent\":false},{\"role\":\"Group Chief Executive Officer\",\"name\":\"Chime Sports Marketing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/chime_sports_marketing___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.csm.com\",\"startDate\":\"03/2015\",\"endDate\":\"12/2016\",\"isTopCompany\":null,\"company_linkedin_id\":\"3259152\",\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "CEO at McLaren Racing and Chairman at United Autosports, with a background in sports marketing and business leadership.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Greater London",
+          "addressWithoutCountry": "Greater London",
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":6,\"row_number\":6},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"62 Months\",\"row_number\":62.84462696783026},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Just Marketing, Inc. . undefined, Founder, 21 Years 10 Months\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Sports marketing, brand partnerships, sponsorship management\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, CEO, Chairman, business development\"},{\"label\":\"Motorsport\",\"list_of_skills\":\"Racing team management, automotive industry leadership\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":true,\"container_data\":[{\"row_key\":\"early_stage\",\"row_label\":\"Early Stage Startups Worked:\",\"row_value\":\"\",\"row_number\":0,\"row_display\":true},{\"row_key\":\"funding_rounds\",\"row_label\":\"Funding Rounds Raised:\",\"row_value\":\"2 round(s) (McLaren Racing . undefined), 246,354,289USD (McLaren Racing . undefined)\",\"row_number\":0,\"row_display\":true}]}",
+          "pastExperienceFormatted": "{\"more\":\"1 more\",\"list\":[\"**McLaren Racing . undefined, CEO** • (Apr 2018 - Present) • 8 Years 3 Months\",\"**United Autosports . undefined, Chairman** • (Jan 2009 - Present) • 17 Years 6 Months\",\"**Chime Sports Marketing . undefined, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Chime Sports Marketing, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Just Marketing, Inc. . undefined, Founder** • (Feb 1995 - Dec 2016) • 21 Years 10 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 516874,
+          "yearOfBirth": "1973",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 21,
+          "name": "Zak",
+          "surname": "Brown",
+          "linkedinUrl": "https://www.linkedin.com/in/zak-brown-46b168104",
+          "description": "CEO at McLaren Racing Ltd.",
+          "key": "person_research_api_zak_brown",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        }
+      },
+      "overall_confidence": 0.6
+    },
+    "profile": {
+      "name": "Zak Brown",
+      "type": "person",
+      "headline": "Zak Brown is identified in the supplied evidence as CEO of McLaren Racing, Chairman of United Autosports, and founder of Just Marketing, Inc., with a background in sports marketing, motorsport leadership, and business development.",
+      "profile_background": "{\"full_name\": \"Zak Brown\", \"year_of_birth\": \"1973\", \"short_bio\": \"CEO at McLaren Racing and Chairman at United Autosports, with a background in sports marketing and business leadership.\", \"linkedin\": \"https://www.linkedin.com/in/zak-brown-46b168104\", \"linkedin_followers\": 516874, \"reported_experience\": \"31 years working; 21 years in startups; 21 years of sales experience.\", \"skills\": [\"Sports marketing\", \"Brand partnerships\", \"Sponsorship management\", \"Executive management\", \"Business development\", \"Racing team management\", \"Automotive industry leadership\"], \"education\": []}",
+      "company_profile": "{\"current_company\": \"McLaren Racing\", \"company_website\": \"https://mclaren.com\", \"reported_company_funding_context\": \"Kruncher reports 2 private-equity funding rounds at McLaren Racing totaling USD 246,354,289 during a period in which Zak Brown held a C-level role. This does not establish that he personally raised the funds.\", \"other_company_context\": [{\"company\": \"United Autosports\", \"website\": \"https://unitedautosports.com\", \"context\": \"Reported as Chairman from January 2009 to present; Kruncher highlights also describe him as co-owner.\"}, {\"company\": \"Just Marketing, Inc.\", \"context\": \"Reported founder from February 1995 to December 2016.\"}, {\"company\": \"Chime Sports Marketing\", \"website\": \"http://www.csm.com\", \"context\": \"Reported Group Chief Executive Officer from March 2015 to December 2016.\"}]}",
+      "known_roles": [
+        "CEO",
+        "Chairman",
+        "Group Chief Executive Officer",
+        "Founder"
+      ],
+      "aum": null,
+      "investments": [],
+      "key_entities": [
+        "McLaren Racing",
+        "United Autosports",
+        "Just Marketing, Inc.",
+        "Chime Sports Marketing"
+      ],
+      "geography": [
+        "country: United Kingdom",
+        "country_code: GB",
+        "city_or_region: Greater London",
+        "address_without_country: Greater London",
+        "companies_house_notes: Companies House search results include several officers named Zak Brown or similar, with differing dates of birth and addresses. The supplied evidence does not confirm which, if any, corresponds to the McLaren Racing CEO profile."
+      ],
+      "kyc_checks": [
+        "companies_house: {'matched_subject': None, 'notes': 'No confirmed Companies House match was supplied. Search results include multiple possible Zak Brown records, including Zak Brown, Zak Kyle Brown, and Zak Andre Brown, but none are linked in the evidence to McLaren Racing CEO Zak Brown.'}",
+        "wikidata: {'possible_matches': [{'label': 'Zak Brown', 'description': 'American businessman and racing driver', 'wikidata_id': 'Q8064960', 'url': 'https://www.wikidata.org/wiki/Q8064960'}, {'label': 'Zak Brown', 'description': 'English footballer', 'wikidata_id': 'Q101500073', 'url': 'https://www.wikidata.org/wiki/Q101500073'}, {'label': 'Zak Brown', 'description': None, 'wikidata_id': 'Q106030822', 'url': 'https://www.wikidata.org/wiki/Q106030822'}]}"
+      ],
+      "meeting_angles": [
+        "Motorsport and sports marketing leadership: discuss how McLaren Racing approaches commercial growth, sponsorships, and brand partnerships.",
+        "Entrepreneurial background: explore lessons from founding Just Marketing, Inc. and scaling in sports marketing.",
+        "Racing-team operations: discuss leadership across McLaren Racing and United Autosports.",
+        "Fundraising and capital context: if relevant, ask about strategic priorities following private-equity funding reported for McLaren Racing, without assuming he personally raised the capital."
+      ],
+      "openers": [
+        "You have built a career across racing, sports marketing, and executive leadership — how do you see the commercial side of motorsport evolving?",
+        "Your background includes founding Just Marketing, Inc. and later leading McLaren Racing. What lessons from agency-building have carried over into team leadership?",
+        "McLaren Racing and United Autosports give you exposure across different parts of motorsport. Where do you see the most interesting growth opportunities?"
+      ],
+      "risks_or_gaps": [
+        "Companies House identity is not confirmed; multiple officers with similar names appear in search results.",
+        "No AUM data was supplied.",
+        "No confirmed personal investment portfolio was supplied.",
+        "No education details were supplied.",
+        "No KYC results for sanctions, PEP status, litigation, or adverse media were supplied.",
+        "Kruncher data contains some formatting artefacts such as company names ending in '. undefined' and an isCurrent flag that appears inconsistent with roles listed as present."
+      ],
+      "companies_house": [],
+      "companies_house_officers": [
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1",
+          "address_snippet": "1160 Coventry Road, Birmingham, B25 8DA",
+          "appointment_count": 1,
+          "date_of_birth": {},
+          "links": {
+            "self": "/officers/q4A83XJkqei2g0tUsAfpQH79iws/appointments"
+          }
+        },
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1 - Born December 2006",
+          "address_snippet": "C/O Wynne Wynne Solutions Ltd, 5 Church Street, Hamilton, South Lanarkshire, Lanarkshire, United Kingdom, ML3 6BA",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 12,
+            "year": 2006
+          },
+          "links": {
+            "self": "/officers/PEAIYjZlgur-vthwHNHrr-uQFt0/appointments"
+          }
+        },
+        {
+          "title": "Zak BROWN",
+          "description": "Total number of appointments 1 - Born April 2000",
+          "address_snippet": "36 Heygate Way, Walsall, England, WS9 8SD",
+          "appointment_count": 1,
+          "date_of_birth": {
+            "month": 4,
+            "year": 2000
+          },
+          "links": {
+            "self": "/officers/q9ZY5iMfinUxYGTUd0YiXzTGqRQ/appointments"
+          }
+        },
+        {
+          "title": "Zak Kyle BROWN",
+          "description": "Total number of appointments 4 - Born July 1999",
+          "address_snippet": "3rd Floor, 86-90, Paul Street, London, England, EC2A 4NE",
+          "appointment_count": 4,
+          "date_of_birth": {
+            "month": 7,
+            "year": 1999
+          },
+          "links": {
+            "self": "/officers/BQgNNMWlncytgw6CLo8O74lnkFc/appointments"
+          }
+        },
+        {
+          "title": "Zak Andre BROWN",
+          "description": "Total number of appointments 2 - Born March 1987",
+          "address_snippet": "31 Burgess Walk, St. Ives, England, PE27 5AS",
+          "appointment_count": 2,
+          "date_of_birth": {
+            "month": 3,
+            "year": 1987
+          },
+          "links": {
+            "self": "/officers/_tWWamVEBoxBhdRaY__lvSQDMWc/appointments"
+          }
+        }
+      ],
+      "wikidata": [
+        {
+          "label": "Zak Brown",
+          "description": null,
+          "wikidata_id": "Q106030822",
+          "url": "https://www.wikidata.org/wiki/Q106030822",
+          "aliases": []
+        },
+        {
+          "label": "Zak Brown",
+          "description": "American businessman and racing driver",
+          "wikidata_id": "Q8064960",
+          "url": "https://www.wikidata.org/wiki/Q8064960",
+          "aliases": []
+        },
+        {
+          "label": "Zak Brown",
+          "description": "English footballer",
+          "wikidata_id": "Q101500073",
+          "url": "https://www.wikidata.org/wiki/Q101500073",
+          "aliases": []
+        }
+      ],
+      "kruncher": {
+        "full_name": "Zak Brown",
+        "company_name": "McLaren Racing",
+        "person_type": "founder",
+        "raw": {
+          "metadata": {
+            "code": "1000",
+            "title": "Successful",
+            "description": ""
+          },
+          "data": {
+            "kruncherEntityPersonId": null,
+            "employeeType": "executive",
+            "type": "employee",
+            "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+            "fullName": "Zak Brown",
+            "roleInCompany": null,
+            "tags": "[{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Just Marketing, Inc. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: McLaren Racing . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 246M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: private_equity @ McLaren Racing . undefined, private_equity 246,354,289 USD @ McLaren Racing . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"31 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"500K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+            "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/zak-brown-46b168104\"}]",
+            "highlights": "[\"CEO at McLaren Racing with extensive sports marketing expertise.\",\"21 years in startups, Raised 246M, Worked during Exit.\",\"Founded Just Marketing, Inc., a major sports marketing agency.\",\"Co-owner of United Autosports racing team.\"]",
+            "pastExperience": "[{\"role\":\"CEO\",\"name\":\"McLaren Racing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/mclaren_racing___undefined_logo_linkedinapi_png\",\"website_url\":\"https://mclaren.com\",\"startDate\":\"04/2018\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"3016067\",\"isCurrent\":false},{\"role\":\"Chairman\",\"name\":\"United Autosports . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/united_autosports___undefined_logo_linkedinapi_png\",\"website_url\":\"https://unitedautosports.com\",\"startDate\":\"01/2009\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"2421060\",\"isCurrent\":false},{\"role\":\"Group Chief Executive Officer\",\"name\":\"Chime Sports Marketing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/chime_sports_marketing___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.csm.com\",\"startDate\":\"03/2015\",\"endDate\":\"12/2016\",\"isTopCompany\":null,\"company_linkedin_id\":\"3259152\",\"isCurrent\":false}]",
+            "education": "[]",
+            "shortBio": "CEO at McLaren Racing and Chairman at United Autosports, with a background in sports marketing and business leadership.",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "city": "Greater London",
+            "addressWithoutCountry": "Greater London",
+            "emailAddress": null,
+            "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":6,\"row_number\":6},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"62 Months\",\"row_number\":62.84462696783026},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Just Marketing, Inc. . undefined, Founder, 21 Years 10 Months\",\"row_number\":null}]}]",
+            "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Sports marketing, brand partnerships, sponsorship management\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, CEO, Chairman, business development\"},{\"label\":\"Motorsport\",\"list_of_skills\":\"Racing team management, automotive industry leadership\"}]",
+            "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":true,\"container_data\":[{\"row_key\":\"early_stage\",\"row_label\":\"Early Stage Startups Worked:\",\"row_value\":\"\",\"row_number\":0,\"row_display\":true},{\"row_key\":\"funding_rounds\",\"row_label\":\"Funding Rounds Raised:\",\"row_value\":\"2 round(s) (McLaren Racing . undefined), 246,354,289USD (McLaren Racing . undefined)\",\"row_number\":0,\"row_display\":true}]}",
+            "pastExperienceFormatted": "{\"more\":\"1 more\",\"list\":[\"**McLaren Racing . undefined, CEO** • (Apr 2018 - Present) • 8 Years 3 Months\",\"**United Autosports . undefined, Chairman** • (Jan 2009 - Present) • 17 Years 6 Months\",\"**Chime Sports Marketing . undefined, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Chime Sports Marketing, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Just Marketing, Inc. . undefined, Founder** • (Feb 1995 - Dec 2016) • 21 Years 10 Months\"]}",
+            "educationFormatted": "{\"more\":null,\"list\":[]}",
+            "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+            "linkedinConnection": 500,
+            "linkedinFollowers": 516874,
+            "yearOfBirth": "1973",
+            "startupFullTime": true,
+            "salesExperience": true,
+            "yearSalesExperience": 21,
+            "name": "Zak",
+            "surname": "Brown",
+            "linkedinUrl": "https://www.linkedin.com/in/zak-brown-46b168104",
+            "description": "CEO at McLaren Racing Ltd.",
+            "source": "person_research_api",
+            "key": "person_research_api_zak_brown",
+            "isCurrentEmployee": true,
+            "isPartTime": false,
+            "status": "complete",
+            "alternativeProfiles": "null",
+            "currentCompany": "null"
+          },
+          "pagination": null
+        }
+      },
+      "kruncher_projects": null
+    },
+    "confidence": {
+      "name": {
+        "score": 1.0,
+        "reason": "Provided by request."
+      },
+      "type": {
+        "score": 1.0,
+        "reason": "Provided by request."
+      },
+      "headline": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "profile_background": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "company_profile": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "known_roles": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "aum": {
+        "score": 0.0,
+        "reason": "Not found in available evidence."
+      },
+      "investments": {
+        "score": 0.0,
+        "reason": "Not found in available evidence."
+      },
+      "key_entities": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "geography": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "kyc_checks": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "meeting_angles": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "openers": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "risks_or_gaps": {
+        "score": 0.7,
+        "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+      },
+      "companies_house": {
+        "score": 0.0,
+        "reason": "Not searched for person subjects."
+      },
+      "companies_house_officers": {
+        "score": 0.78,
+        "reason": "Direct Companies House officer search match."
+      },
+      "wikidata": {
+        "score": 0.7,
+        "reason": "Wikidata entity match."
+      },
+      "kruncher": {
+        "score": 0.86,
+        "reason": "Kruncher person research result."
+      },
+      "kruncher_projects": {
+        "score": 0.0,
+        "reason": "No Kruncher project search result available."
+      }
+    },
+    "overall_confidence": 0.6,
+    "sources": [],
+    "warnings": []
+  },
+  "enriched_profile_payload": {
+    "generated_for": "Zak Brown",
+    "generated_at": "2026-07-06T09:58:03.417770+00:00",
+    "source_fanout": {
+      "query_person_name": "Zak Brown",
+      "query_company_name": "McLaren Racing",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "8",
+      "final_selection": "SELECT",
+      "name": "Zak Brown",
+      "clean_name": "Zak Brown",
+      "firm": "McLaren Racing (CEO) / United Autosports (co-owner)",
+      "clean_company": "McLaren Racing",
+      "role": "CEO, McLaren Racing; co-owner, United Autosports",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "A",
+      "selection_score": "56",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "~US$100 million (estimated)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://racingnews365.com/zak-brown-net-worth",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "~US$100 million (estimated)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://racingnews365.com/zak-brown-net-worth"
+      ],
+      "source_urls": [
+        "https://racingnews365.com/zak-brown-net-worth"
+      ],
+      "notes": "Car: Austin Seven Ulster. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Zak Brown",
+        "companyName": "McLaren Racing",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Zak Brown",
+            "companyName": "McLaren Racing",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Zak Brown",
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/zak-brown-46b168104",
+        "tags": "[{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Just Marketing, Inc. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: McLaren Racing . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 246M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: private_equity @ McLaren Racing . undefined, private_equity 246,354,289 USD @ McLaren Racing . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"31 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"500K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "United Kingdom",
+        "city": "Greater London",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+          "fullName": "Zak Brown",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Just Marketing, Inc. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: McLaren Racing . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 246M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: private_equity @ McLaren Racing . undefined, private_equity 246,354,289 USD @ McLaren Racing . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"31 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"500K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/zak-brown-46b168104\",\"linkedinPermalink\":\"zak-brown-46b168104\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/zak-brown-46b168104\"}]",
+          "highlights": "[\"CEO at McLaren Racing with extensive sports marketing expertise.\",\"21 years in startups, Raised 246M, Worked during Exit.\",\"Founded Just Marketing, Inc., a major sports marketing agency.\",\"Co-owner of United Autosports racing team.\"]",
+          "pastExperience": "[{\"role\":\"CEO\",\"name\":\"McLaren Racing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/mclaren_racing___undefined_logo_linkedinapi_png\",\"website_url\":\"https://mclaren.com\",\"startDate\":\"04/2018\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"3016067\",\"isCurrent\":false},{\"role\":\"Chairman\",\"name\":\"United Autosports . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/united_autosports___undefined_logo_linkedinapi_png\",\"website_url\":\"https://unitedautosports.com\",\"startDate\":\"01/2009\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"2421060\",\"isCurrent\":false},{\"role\":\"Group Chief Executive Officer\",\"name\":\"Chime Sports Marketing . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/chime_sports_marketing___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.csm.com\",\"startDate\":\"03/2015\",\"endDate\":\"12/2016\",\"isTopCompany\":null,\"company_linkedin_id\":\"3259152\",\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "CEO at McLaren Racing and Chairman at United Autosports, with a background in sports marketing and business leadership.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Greater London",
+          "addressWithoutCountry": "Greater London",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"21 Years\",\"row_number\":21},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":6,\"row_number\":6},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"62 Months\",\"row_number\":62.84462696783026},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Just Marketing, Inc. . undefined, Founder, 21 Years 10 Months\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Sports marketing, brand partnerships, sponsorship management\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, CEO, Chairman, business development\"},{\"label\":\"Motorsport\",\"list_of_skills\":\"Racing team management, automotive industry leadership\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":true,\"container_data\":[{\"row_key\":\"early_stage\",\"row_label\":\"Early Stage Startups Worked:\",\"row_value\":\"\",\"row_number\":0,\"row_display\":true},{\"row_key\":\"funding_rounds\",\"row_label\":\"Funding Rounds Raised:\",\"row_value\":\"2 round(s) (McLaren Racing . undefined), 246,354,289USD (McLaren Racing . undefined)\",\"row_number\":0,\"row_display\":true}]}",
+          "pastExperienceFormatted": "{\"more\":\"1 more\",\"list\":[\"**McLaren Racing . undefined, CEO** • (Apr 2018 - Present) • 8 Years 3 Months\",\"**United Autosports . undefined, Chairman** • (Jan 2009 - Present) • 17 Years 6 Months\",\"**Chime Sports Marketing . undefined, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Chime Sports Marketing, Group Chief Executive Officer** • (Mar 2015 - Dec 2016) • 1 Year 9 Months\",\"**Just Marketing, Inc. . undefined, Founder** • (Feb 1995 - Dec 2016) • 21 Years 10 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":20833,\"label\":\"$20,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 516874,
+          "yearOfBirth": "1973",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 21,
+          "name": "Zak",
+          "surname": "Brown",
+          "linkedinUrl": "https://www.linkedin.com/in/zak-brown-46b168104",
+          "description": "CEO at McLaren Racing Ltd.",
+          "source": "person_research_api",
+          "key": "person_research_api_zak_brown",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Zak Brown",
+      "organization": "McLaren Racing",
+      "role": "CEO, McLaren Racing; co-owner, United Autosports",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/zak-brown-46b168104",
+      "kruncher_full_name": "Zak Brown",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "executive",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "~US$100 million (estimated)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://racingnews365.com/zak-brown-net-worth"
+      ],
+      "verified_metric_source_urls": [
+        "https://racingnews365.com/zak-brown-net-worth"
+      ],
+      "notes": "Car: Austin Seven Ulster. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "8",
+      "Final Selection": "SELECT",
+      "Name": "Zak Brown",
+      "Clean Name": "Zak Brown",
+      "Firm": "McLaren Racing (CEO) / United Autosports (co-owner)",
+      "Clean Company": "McLaren Racing",
+      "Role": "CEO, McLaren Racing; co-owner, United Autosports",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "A",
+      "Base Score": "25",
+      "Selection Score": "56",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "~US$100 million (estimated)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://racingnews365.com/zak-brown-net-worth",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://racingnews365.com/zak-brown-net-worth",
+      "Notes": "Car: Austin Seven Ulster. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "100,000,000",
+      "Net Worth Currency": "USD",
+      "Net Worth USD Approx": "100,000,000",
+      "Financial Scale Display": "~US$100 million (estimated)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://racingnews365.com/zak-brown-net-worth",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "100000000",
+      "Verified Net Worth Currency": "USD",
+      "Verified Net Worth USD Approx": "100000000",
+      "Verified Metric Source URLs": "https://racingnews365.com/zak-brown-net-worth",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "ddgs",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Zak Brown\" \"McLaren Racing\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "direct_falcon_adgm_link",
+        "query": "\"Zak Brown\" \"McLaren Racing\" \"Falcon Economy\" \"Abu Dhabi\""
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Zak Brown\" \"McLaren Racing\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Zak Brown\" \"McLaren Racing\" history founder ownership investment sponsorship"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"McLaren Racing\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "chairman_conversation_hook",
+        "query": "\"Zak Brown\" \"McLaren Racing\" interview philanthropy sports luxury family office"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Zak Brown\" \"McLaren Racing\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "motorsport_comparable_model",
+        "query": "\"McLaren Racing\" Saudi Arabia Singapore motorsport sponsorship event"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zak Brown confirms McLaren Abu Dhabi GP team orders stance: 'Crazy not ...",
+        "url": "https://www.motorsport.com/f1/news/zak-brown-confirms-mclaren-abu-dhabi-gp-team-orders-stance-crazy-not-to-do-what-we-can-to-win/10782413/",
+        "snippet": null,
+        "publisher": "motorsport.com"
+      },
+      {
+        "title": "Zak Brown confirms McLaren Abu Dhabi GP workforce orders stance: 'Loopy ...",
+        "url": "https://motorsports-news.org/2025/12/06/formula-1/zak-brown-confirms-mclaren-abu-dhabi-gp-workforce-orders-stance-loopy-to-not-do-what-we-will-to-win/",
+        "snippet": null,
+        "publisher": "motorsports-news.org"
+      },
+      {
+        "title": "Sheikh Khaled Joins Forces with McLaren CEO to Drive Abu Dhabi into the ...",
+        "url": "https://ceosofdubai.com/sheikh-khaled-joins-forces-with-mclaren-ceo-to-drive-abu-dhabi-into-the-future-of-motorsport/",
+        "snippet": null,
+        "publisher": "ceosofdubai.com"
+      },
+      {
+        "title": "Brown hails 'unbelievable' Abu Dhabi GP: 'Everything went right'",
+        "url": "https://f1i.com/news/555865-brown-hails-unbelievable-abu-dhabi-gp-everything-went-right.html",
+        "snippet": null,
+        "publisher": "f1i.com"
+      },
+      {
+        "title": "Why McLaren F1 CEO Zak Brown Was the Happiest Man in Abu Dhabi - Hagerty",
+        "url": "https://www.hagerty.com/media/motorsports/why-mclaren-f1-ceo-zak-brown-was-the-happiest-man-in-abu-dhabi/",
+        "snippet": null,
+        "publisher": "hagerty.com"
+      },
+      {
+        "title": "Zak Brown confirms McLaren Racing stake sale completed with $4.1billion ...",
+        "url": "https://www.motorsport.com/f1/news/zak-brown-confirms-mclaren-racing-stake-sale-completed-with-41billion-valuation/10763044/",
+        "snippet": null,
+        "publisher": "motorsport.com"
+      },
+      {
+        "title": "Zak Brown predicts F1 teams to continue record-breaking rise",
+        "url": "https://www.planetf1.com/news/zak-brown-predicts-f1-teams-to-continue-record-breaking-rise",
+        "snippet": null,
+        "publisher": "planetf1.com"
+      },
+      {
+        "title": "McLaren Racing Valuation Soars: Zak Brown Confirms Stake Sale ...",
+        "url": "https://www.sohu.com/a/939554550_122342248",
+        "snippet": null,
+        "publisher": "sohu.com"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Zak Brown confirms McLaren Abu Dhabi GP workforce orders stance: 'Loopy ...",
+        "url": "https://motorsports-news.org/2025/12/06/formula-1/zak-brown-confirms-mclaren-abu-dhabi-gp-workforce-orders-stance-loopy-to-not-do-what-we-will-to-win/",
+        "text": "McLaren Racing CEO Zak Brown has confirmed that the workforce will now take into account imposing workforce orders through the season finale in Abu Dhabi if it turns into clear that solely certainly one of its drivers is ready to win the championship.\nLando Norris, Oscar Piastri and Max Verstappen are all nonetheless within the working for the drivers’ title. Norris leads the championship standings with a 12-point lead over Pink Bull’s Verstappen and Piastri follows 4 factors behind the Dutchman.\nMcLaren has maintained its ‘papaya guidelines’ all through the season, whereby it permits each drivers to race freely with the one proviso that they preserve it clear on monitor. Whereas this was met with reward from followers earlier within the season because it resulted in some thrilling on-track battles, because the championship progressed, the method has come beneath a considerable amount of scrutiny.\nWhereas talking concerning the workforce orders scenario through the drivers’ press convention in Abu Dhabi, Norris and Piastri defined that the opportunity of asking each other to maneuver over had not been mentioned inside the workforce. However Brown has now instructed Sky Sports activities F1 that it could be foolish to not implement workforce orders if solely one of many drivers is within the working through the race.\n“Sure, after all. We’re lifelike. We need to win this drivers’ championship,” he mentioned when requested if the workforce would ask Piastri to maneuver over for Norris if he was now not within the working.\n“We’re coming into the weekend figuring out that they each have equal alternative, though there’s clearly a degree unfold.\n“You do not know how qualifying goes to go, reliability, but when we get into the race and it is turning into fairly clear that one has an opportunity and the opposite does not, we will do what we will to win the drivers’ championship. It might be loopy to not.\nZak Brown, McLaren\nPhotograph by: Steven Tee / LAT Pictures through Getty Pictures\n“We need to win the drivers’ championship. So, we’ll sort of see how the race performs out, however we’re not going to not win the championship as a result of we’re attempting to guard a 3rd and a fourth or a sixth and a seventh, or nonetheless the scenario could play out.”\nHe added, “It is a workforce sport, proper? So, we’re attempting to win the constructors’ [championship] as a workforce, and we’re attempting to win the drivers’ [championship] as a workforce.\n“I do know that sor"
+      },
+      {
+        "title": "Sheikh Khaled Joins Forces with McLaren CEO to Drive Abu Dhabi into the ...",
+        "url": "https://ceosofdubai.com/sheikh-khaled-joins-forces-with-mclaren-ceo-to-drive-abu-dhabi-into-the-future-of-motorsport/",
+        "text": "Sheikh Khaled Meets McLaren Racing CEO Ahead of Abu Dhabi Grand Prix\nH.H. Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi and Chairman of the Abu Dhabi Executive Council, met with Zak Brown, CEO of McLaren Racing, in a high-profile meeting ahead of the Formula 1 Etihad Airways Abu Dhabi Grand Prix.\nThe discussion focused on strengthening strategic partnerships in advanced automotive technologies and artificial intelligence, highlighting Abu Dhabi’s commitment to innovation in the global motorsport arena.\nDriving Innovation: Abu Dhabi’s Motorsport Ambitions\nSheikh Khaled emphasized leveraging the emirate’s resources and expertise to reinforce Abu Dhabi’s position as a hub for cutting-edge technology in motorsport. By exploring AI integration and advanced automotive technologies, the meeting signals the UAE’s ambition to remain at the forefront of innovation in high-performance racing.\nZak Brown, McLaren Racing CEO, expressed enthusiasm for further collaboration, noting the shared vision of advancing motorsport technologies while promoting Abu Dhabi as a global center for innovation.\nKey Figures Attend the Strategic Meeting\nThe meeting was attended by several top officials, including:\n- Khaldoon Khalifa Al Mubarak, Chairman of the Executive Affairs Authority\n- Jassem Mohammed Bu Ataba Al Zaabi, Chairman of the Department of Finance – Abu Dhabi\n- Saif Saeed Ghobash, Secretary-General of the Abu Dhabi Executive Council and Chairman of the Office of the Crown Prince\nTheir presence highlights the strategic significance of the partnership, not only in motorsport but also in the broader technological and economic landscape of Abu Dhabi.\nAbu Dhabi’s Motorsport and Tech Vision\nAbu Dhabi has long been a global leader in motorsport, hosting the Formula 1 Etihad Airways Abu Dhabi Grand Prix annually. This meeting reinforces the emirate’s vision of merging sports, technology, and innovation to enhance its global reputation.\nBy integrating AI and advanced automotive technologies into racing, Abu Dhabi aims to foster research and development that can extend beyond motorsport, impacting the automotive industry and tech-driven sectors worldwide.\nA New Era of Collaboration\nThe Sheikh Khaled–McLaren partnership represents more than just motorsport collaboration—it is a blueprint for innovation, sustainability, and global competitiveness. As Abu Dhabi positions itself as a hub for high-tech industries, partnerships with leading organizations like McLar"
+      },
+      {
+        "title": "Brown hails 'unbelievable' Abu Dhabi GP: 'Everything went right'",
+        "url": "https://f1i.com/news/555865-brown-hails-unbelievable-abu-dhabi-gp-everything-went-right.html",
+        "text": "McLaren Racing boss Zak Brown couldn’t hide his delight after Sunday’s “amazing and unbelievable” Abu Dhabi Grand Prix that saw Lando Norris secure the 2025 F1 World Championship.\nFrom a nail-biting race strategy to edge-of-your-seat moments on track, Brown and team principal Andrea Stella reflected on a perfect conclusion to a stellar season.\nFor McLaren’s chief executive, the result was the culmination of a long and challenging season that saw Norris battle fiercely against Max Verstappen and Red Bull, as well as teammate Oscar Piastri.\n“Just amazing. That was an unbelievable race, edge of your seat stuff,” Brown said.\n“Charles was in our DRS, close call with Yuki. Oscar drove brilliantly, Max is a machine, so to beat Max and an awesome team like Red Bull is such an accomplishment. Racing with Lando and Oscar, you couldn't ask for a better driver line-up.”\nThe American highlighted the myriad challenges the team navigated on race day.\n“The pit stops and then having to cover Leclerc, there's just so many things that can go wrong and everything went right. It's a long season,” he added.\nMcLaren clinched back-to-back Constructors’ titles this year, but the Drivers’ Championship – a prize they hadn’t secured since Lewis Hamilton in 2008 – was particularly sweet.\n“You're always asked what's more important and I can tell you the stress and desire to win the Drivers' Championship was every bit as high [as the Constructors'],” Brown added.\n“So rewarding, so happy for the team and both our drivers. I'm looking forward to coming back and racing next year.”\nStrategic Brilliance From the Pit Wall\nWhile Verstappen and Piastri executed one-stop strategies, Norris was tasked with a two-stop approach, adding another layer of complexity. The Briton had to navigate traffic after his first pit stop, then manage a defensive second stop to hold off Charles Leclerc.\nStella described the challenge of deciding the right approach: “The chat at the pit wall was that we just have to cover Leclerc and we kind of go to our defensive, responsive strategy.”\nThe McLaren strategy also involved splitting Norris and Piastri onto different starting tyres to try and counter Verstappen’s pace.\n“With Oscar, we tried to go as long as possible [on the hard], see if we could catch a Safety Car and then see at the end with the medium tyres if we could go and catch Verstappen, but Verstappen was once again too fast and he deserved the victory,” the Italian explained.\nDespite the obstacles, Norris e"
+      },
+      {
+        "title": "Zak Brown predicts F1 teams to continue record-breaking rise",
+        "url": "https://www.planetf1.com/news/zak-brown-predicts-f1-teams-to-continue-record-breaking-rise",
+        "text": "Zak Brown predicts F1 teams to continue record-breaking rise\nMcLaren Racing CEO Zak Brown insists there is still room for growth among F1 teams after his operation soared in value to $5 billion.\nThe sale of a minority stake in McLaren earlier this month, consolidating full ownership with Mumtalakat and CYVN Holdings, set a new record for institutional investment in sports history as its value soared.\nZak Brown: F1 teams ‘on fire’ as valuations soar\nMSP Capital, which acquired a 15 per cent stake in McLaren in 2020, and grew that to 33 per cent, exited the business earlier this month in a transaction that valued McLaren Racing in excess of £3.74billion ($5bn).\nThe British squad had been valued at $2.65 billion by Sportico in 2024. Initial reports claimed the MSP deal valued the team at $4.01 billion, however sources with knowledge of the matter insisted to PlanetF1.com that the true value is nearly 25 per cent higher.\nAnd McLaren boss Zak Brown suggests those rising valuations figures are unlikely to slow down any time soon.\n“Every time there’s a record deal, and whatever sport it is, everyone goes ‘oh, that was crazy’. And then you look back in five years, they’ve still gone up,” he told Bloomberg.\n“I think our sport in particular has a lot of room for growth; 24 races, we have demand for probably 30 grands prix. The demand is strong.\n“Our car has the best brands in the world, the Mastercards, the Googles, etc.\n“The competition is amazing. Last year, four teams won, seven different drivers won multiple races – first time I’ve seen that in my 30 years following the sport.\n“So the on-track competition is great. The off-track drama, as captured by Netflix, is fantastic. The demand for grands prix has never been stronger. So I think the sport, in many ways, is just getting going.”\nThe sport’s growth has coincided with the arrival of Liberty Media, and changes to the regulations which have provided teams with financial stability for the first time in the championship’s history.\nA flatter distribution of prize money under the Concorde Agreement has benefitted the teams at the back end of the grid, while regulations have prohibited those at the front from simply spending their way out of trouble.\nMore on the value of Formula 1\n👉 McLaren sale shatters records as team valuation soars\n👉 Uncovered: The eye-watering costs behind creating an F1 team\nThe result is F1 teams that are no longer fighting for survival, but posting a profit. Such has been the transformation t"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "8",
+    "Final Selection": "SELECT",
+    "Name": "Zak Brown",
+    "Clean Name": "Zak Brown",
+    "Firm": "McLaren Racing (CEO) / United Autosports (co-owner)",
+    "Clean Company": "McLaren Racing",
+    "Role": "CEO, McLaren Racing; co-owner, United Autosports",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "A",
+    "Base Score": "25",
+    "Selection Score": "56",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~US$100 million (estimated)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://racingnews365.com/zak-brown-net-worth",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://racingnews365.com/zak-brown-net-worth",
+    "Notes": "Car: Austin Seven Ulster. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "100,000,000",
+    "Net Worth Currency": "USD",
+    "Net Worth USD Approx": "100,000,000",
+    "Financial Scale Display": "~US$100 million (estimated)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://racingnews365.com/zak-brown-net-worth",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "100000000",
+    "Verified Net Worth Currency": "USD",
+    "Verified Net Worth USD Approx": "100000000",
+    "Verified Metric Source URLs": "https://racingnews365.com/zak-brown-net-worth",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Charles Henry Gordon-Lennox"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "Goodwood as heritage-motorsport convening IP",
+        "Estate-led luxury tourism and experience economy",
+        "Yas/Abu Dhabi replication potential, with direct relationship still unproven"
+      ],
+      "chairman_hook": "Goodwood turned a 12,000-acre estate and historic circuit into a global convening platform; ask what Abu Dhabi should copy, and what it should avoid diluting.",
+      "business_opportunity": "Use Goodwood’s heritage-plus-future-mobility formula to shape a Yas/ADGM platform for collectors, sponsors, mobility founders, luxury brands and family offices around Abu Dhabi GP week.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the provided searches; strongest bridge is Yas Marina/Abu Dhabi GP as a comparable premium motorsport-tourism platform.",
+      "latest_or_historical_signal": "The 1993 Festival of Speed and 1998 Revival launches remain the core signal: he has repeatedly converted heritage racing into durable premium event IP.",
+      "research_gaps_that_matter": [
+        "Confirm any Goodwood-Abu Dhabi, Yas Marina, UAE sponsor or ADGM touchpoints before using an ownership or partnership angle.",
+        "Verify Goodwood turnover, visitor and employee figures against official accounts before external circulation.",
+        "Kruncher returned no person match and LinkedIn is missing, limiting independent profile corroboration.",
+        "Sanctions no match is not definitive clearance; adverse media, litigation and register checks are not evidenced here."
+      ]
+    },
+    "bio_information": {
+      "name": "Charles Henry Gordon-Lennox",
+      "primary_role": "Chairman, Goodwood Group",
+      "organization": "Goodwood Estate Company Ltd",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lord_March.JPG/250px-Lord_March.JPG\" alt=\"Charles Henry Gordon-Lennox headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier A Goodwood",
+      "quick_bio": "Goodwood chairman and founder of Festival of Speed and Revival; estate operator who turned heritage motorsport into a global convening business with reported 800,000 annual visitors.",
+      "purpose_of_meeting": "Test whether Goodwood’s heritage-meets-innovation model can inform a Yas/ADGM platform for collectors, sponsors, mobility founders and family offices.",
+      "source_of_wealth": "Goodwood Estate/company interests; £228m figure is a wealth proxy, not verified personal net worth.",
+      "career_highlights": [
+        "Created Festival of Speed in 1993 -> proven ability to make automotive heritage a sponsor-backed global gathering.",
+        "Launched Goodwood Revival in 1998 -> shows how nostalgia, dress codes and racing can become premium tourism IP.",
+        "Runs 12,000-acre Goodwood Estate with reported 550+ employees/800,000 visitors -> estate-as-platform lessons for Abu Dhabi destinations."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in provided searches; confirm before implying prior regional relationship.",
+        "Strongest bridge is Yas Marina/Abu Dhabi GP: premium motorsport tourism comparable to Goodwood’s event-led estate model.",
+        "President of BARC gives UK racing-club access; useful for Abu Dhabi heritage-motorsport credibility."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood Festival of Speed/Revival IP -> pilot a Yas heritage-and-future-mobility concours around Abu Dhabi GP week.",
+        "Wealth & Family Offices: collector/sponsor ecosystem around Goodwood -> ADGM-hosted private capital salons for car collectors, mobility investors and brand principals.",
+        "Luxury Tourism & Hospitality: 12,000-acre estate attracting reported 800,000 visitors -> replicate estate-style programming across Yas, hotels and cultural assets."
+      ],
+      "icebreakers": "Yas angle: “Goodwood made motorsport feel intimate despite global scale -> connect this to an ADGM next step; Paddock angle: what would you never dilute?” -> apply to Abu Dhabi GP-adjacent programming; Paddock angle: “Your Revival proves heritage can be commercially modern.” -> test a Yas historic-racing/concours format; Second-act angle: “You shifted an estate from agriculture to experiences.” -> compare with Abu Dhabi’s destination economy",
+      "red_flags": "Input shows sanctions no match, not clearance; adverse media/litigation/register status not evidenced here; verify official accounts before citing turnover/visitor figures.",
+      "footnote_1": "£228m input figure treated as wealth proxy, not verified personal net worth.",
+      "footnote_2": "Direct UAE/Abu Dhabi link not found in provided evidence.",
+      "footnote_3": "Goodwood scale figures need confirmation from official accounts before external use."
+    },
+    "data_quality_flags": [
+      "No direct Abu Dhabi/UAE/ADGM link evidenced in supplied search results.",
+      "Kruncher returned 404 person not found; no independent enriched profile image or LinkedIn URL.",
+      "Wealth figure is a retained input wealth proxy, not a verified personal net-worth estimate.",
+      "Goodwood visitor, employee and turnover figures are useful but require official-account verification."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Charles Henry Gordon-Lennox",
+    "generated_at": "2026-07-06T18:41:32.788065+00:00",
+    "source_fanout": {
+      "query_person_name": "Charles Henry Gordon-Lennox",
+      "query_company_name": "Goodwood Estate Company Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "4",
+      "final_selection": "SELECT",
+      "name": "Charles Henry Gordon-Lennox (11th Duke of Richmond)",
+      "clean_name": "Charles Henry Gordon-Lennox",
+      "firm": "Goodwood Estate Company Ltd; British Automobile Racing Club (BARC)",
+      "clean_company": "Goodwood Estate Company Ltd",
+      "role": "Chairman, Goodwood Group of Companies; Founder Goodwood Festival of Speed & Revival; President BARC",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood Festival of Speed (founder, 1993 onward), Goodwood FoS (annual host since 1993), Goodwood FoS (unspecified year), Goodwood FoS 2026, Goodwood Revival (founder, 1998 onward)",
+      "attendance_probability": "Tier 1 - confirmed / near-certain",
+      "identity_match": "A",
+      "selection_score": "62",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£228 million",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£228 million",
+      "verified_metric_type": "Estate / company scale and wealth proxy",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox%2C_11th_Duke_of_Richmond",
+        "https://www.ft.com/content/2fdaa8df-4d22-414d-b21e-272339a41e81",
+        "https://www.thetimes.com/life-style/luxury/article/charles-march-interview-goodwood-estate-sandscript-hamiltons-gallery-mayfair-times-luxury-5pcx9wpvp"
+      ],
+      "source_urls": [
+        "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+        "https://www.linkedin.com/company/goodwood",
+        "https://www.goodwood.com",
+        "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox"
+      ],
+      "notes": "Founder/organiser of the Festival of Speed across all editions since its 1993 inception; owner of Goodwood Estate; President of BARC. Formerly styled Lord March / Earl of March. Source: https://en.wikipedia.org/wiki/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Partially verified via web search; net worth source from original workbook retained; estate scale corroborated by web results",
+      "verification_notes": "Net worth/estate wealth proxy, not AUM. Goodwood corporate turnover and visitor figures should be checked against official accounts before external circulation."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Charles Henry Gordon-Lennox",
+        "companyName": "Goodwood Estate Company Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Charles Henry Gordon-Lennox",
+            "companyName": "Goodwood Estate Company Ltd",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Charles Henry Gordon-Lennox",
+            "companyName": "Goodwood Estate Company Ltd",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Charles Henry Gordon-Lennox",
+      "organization": "Goodwood Estate Company Ltd",
+      "role": "Chairman, Goodwood Group of Companies; Founder Goodwood Festival of Speed & Revival; President BARC",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood Festival of Speed (founder, 1993 onward), Goodwood FoS (annual host since 1993), Goodwood FoS (unspecified year), Goodwood FoS 2026, Goodwood Revival (founder, 1998 onward)",
+      "financial_metric": "£228 million",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Estate / company scale and wealth proxy",
+      "source_urls": [
+        "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+        "https://www.linkedin.com/company/goodwood",
+        "https://www.goodwood.com",
+        "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox%2C_11th_Duke_of_Richmond",
+        "https://www.ft.com/content/2fdaa8df-4d22-414d-b21e-272339a41e81",
+        "https://www.thetimes.com/life-style/luxury/article/charles-march-interview-goodwood-estate-sandscript-hamiltons-gallery-mayfair-times-luxury-5pcx9wpvp"
+      ],
+      "notes": "Founder/organiser of the Festival of Speed across all editions since its 1993 inception; owner of Goodwood Estate; President of BARC. Formerly styled Lord March / Earl of March. Source: https://en.wikipedia.org/wiki/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "4",
+      "Final Selection": "SELECT",
+      "Name": "Charles Henry Gordon-Lennox (11th Duke of Richmond)",
+      "Clean Name": "Charles Henry Gordon-Lennox",
+      "Firm": "Goodwood Estate Company Ltd; British Automobile Racing Club (BARC)",
+      "Clean Company": "Goodwood Estate Company Ltd",
+      "Role": "Chairman, Goodwood Group of Companies; Founder Goodwood Festival of Speed & Revival; President BARC",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood Festival of Speed (founder, 1993 onward), Goodwood FoS (annual host since 1993), Goodwood FoS (unspecified year), Goodwood FoS 2026, Goodwood Revival (founder, 1998 onward)",
+      "Attendance probability": "Tier 1 - confirmed / near-certain",
+      "Identity match": "A",
+      "Base Score": "29",
+      "Selection Score": "62",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£228 million",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+      "Associated Org Match": "Goodwood Estate",
+      "Org Type": "other",
+      "Org Beneficial owner / principals": "Duke of Richmond (Charles Gordon-Lennox, 11th Duke of Richmond)",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "19",
+      "Source URLs": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money | https://www.linkedin.com/company/goodwood | https://www.goodwood.com | https://en.wikipedia.org/wiki/Charles_Gordon-Lennox",
+      "Notes": "Founder/organiser of the Festival of Speed across all editions since its 1993 inception; owner of Goodwood Estate; President of BARC. Formerly styled Lord March / Earl of March. Source: https://en.wikipedia.org/wiki/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "228,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "289,560,000",
+      "Financial Scale Display": "£228 million",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+      "Verification Pass Status": "Partially verified via web search; net worth source from original workbook retained; estate scale corroborated by web results",
+      "Verified Metric Type": "Estate / company scale and wealth proxy",
+      "Verified Net Worth Value": "228000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "289560000",
+      "Verified Assets / Portfolio / Revenue Detail": "Goodwood Estate: 12,000 acres; Goodwood Group employs 550+ and attracts ~800,000 visitors/year; FT reported Goodwood events draw 150,000+ visitors and Times reported £444m annual turnover (needs direct verification).",
+      "Verified Metric As-of Date": "2025-2026",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox%2C_11th_Duke_of_Richmond | https://www.ft.com/content/2fdaa8df-4d22-414d-b21e-272339a41e81 | https://www.thetimes.com/life-style/luxury/article/charles-march-interview-goodwood-estate-sandscript-hamiltons-gallery-mayfair-times-luxury-5pcx9wpvp",
+      "Verification Notes": "Net worth/estate wealth proxy, not AUM. Goodwood corporate turnover and visitor figures should be checked against official accounts before external circulation."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Charles Henry Gordon-Lennox\" \"Goodwood Estate Company Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Charles Henry Gordon-Lennox\" \"Goodwood Estate Company Ltd\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Goodwood Estate Company Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Charles Gordon-Lennox, 11th Duke of Richmond — Grokipedia",
+        "url": "https://grokipedia.com/page/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+        "snippet": "Charles Henry Gordon-Lennox, 11th Duke of Richmond, 11th Duke of Lennox, 11th Duke of Aubigny, and 6th Duke of Gordon (born 8 January 1955), is a British aristocrat, landowner, and motorsport executive renowned for revitalizing the Goodwood Circuit and establishing internationally acclaimed events that celebrate automotive history and racing heritage.](#ref-1)](#ref-2) Born as the eldest son of Charles Henry Gordon-Lennox, 10th Duke of Richmond, and Susan Monica Grenville-Grey, he was known as Earl of March until succeeding his father upon the latter's death on 1 September 2017.](#ref-1)](#ref-3) The Goodwood Estate in West Sussex, acquired by the family in 1697 and seat of the dukes for over three centuries, came under his management in 1994, where he shifted its focus from traditional agriculture toward a multifaceted operation encompassing motorsport, aviation, golf, and equestrian activities.](#ref-4)](#ref-3) A passionate racer and collector of historic vehicles—including rare automobiles and motorcycles—the Duke has participated in motorsport events.](#ref-5)](#ref-3) He founded the Goodwood Festival of Speed in 1993, an annual hillclimb gathering that showcases contemporary and classic cars, and the Goodwood Revival in 1998, a retro racing festival held on the original circuit, both of which have become cornerstones of global motorsport culture.](#ref-2)](#ref-3) Additionally, he serves as president of the British Automobile Racing Club and deputy lieutenant for West Sussex, earning the Commander of the Order of the British Empire (CBE) in the 2024 New Year Honours for his contributions to the automotive industry and heritage preservation.](#ref-6)](#ref-1).",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Charles Gordon-Lennox, 11th Duke of Richmond — Grokipedia",
+        "url": "https://grokipedia.com/page/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Charles Henry Gordon-Lennox, 11th Duke of Richmond, 11th Duke of Lennox, 11th Duke of Aubigny, and 6th Duke of Gordon (born 8 January 1955), is a British aristocrat, landowner, and motorsport executive renowned for revitalizing the Goodwood Circuit and establishing internationally acclaimed events that celebrate automotive history and racing heritage.](#ref-1)](#ref-2) Born as the eldest son of Charles Henry Gordon-Lennox, 10th Duke of Richmond, and Susan Monica Grenville-Grey, he was known as Earl of March until succeeding his father upon the latter's death on 1 September 2017.](#ref-1)](#ref-3) The Goodwood Estate in West Sussex, acquired by the family in 1697 and seat of the dukes for over three centuries, came under his management in 1994, where he shifted its focus from traditional agriculture toward a multifaceted operation encompassing motorsport, aviation, golf, and equestrian activities.](#ref-4)](#ref-3) A passionate racer and collector of historic vehicles—including rare automobiles and motorcycles—the Duke has participated in motorsport events.](#ref-5)](#ref-3) He founded the Goodwood Festival of Speed in 1993, an annual hillclimb gathering that showcases contemporary and classic cars, and the Goodwood Revival in 1998, a retro racing festival held on the original circuit, both of which have become cornerstones of global motorsport culture.](#ref-2)](#ref-3) Additionally, he serves as president of the British Automobile Racing Club and deputy lieutenant for West Sussex, earning the Commander of the Order of the British Empire (CBE) in the 2024 New Year Honours for his contributions to the automotive industry and heritage preservation.](#ref-6)](#ref-1)."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "4",
+    "Final Selection": "SELECT",
+    "Name": "Charles Henry Gordon-Lennox (11th Duke of Richmond)",
+    "Clean Name": "Charles Henry Gordon-Lennox",
+    "Firm": "Goodwood Estate Company Ltd; British Automobile Racing Club (BARC)",
+    "Clean Company": "Goodwood Estate Company Ltd",
+    "Role": "Chairman, Goodwood Group of Companies; Founder Goodwood Festival of Speed & Revival; President BARC",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood Festival of Speed (founder, 1993 onward), Goodwood FoS (annual host since 1993), Goodwood FoS (unspecified year), Goodwood FoS 2026, Goodwood Revival (founder, 1998 onward)",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "29",
+    "Selection Score": "62",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£228 million",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+    "Associated Org Match": "Goodwood Estate",
+    "Org Type": "other",
+    "Org Beneficial owner / principals": "Duke of Richmond (Charles Gordon-Lennox, 11th Duke of Richmond)",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "19",
+    "Source URLs": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money | https://www.linkedin.com/company/goodwood | https://www.goodwood.com | https://en.wikipedia.org/wiki/Charles_Gordon-Lennox",
+    "Notes": "Founder/organiser of the Festival of Speed across all editions since its 1993 inception; owner of Goodwood Estate; President of BARC. Formerly styled Lord March / Earl of March. Source: https://en.wikipedia.org/wiki/Charles_Gordon-Lennox,_11th_Duke_of_Richmond",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "228,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "289,560,000",
+    "Financial Scale Display": "£228 million",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.theargus.co.uk/news/18455350.sussexs-richest-people---made-money",
+    "Verification Pass Status": "Partially verified via web search; net worth source from original workbook retained; estate scale corroborated by web results",
+    "Verified Metric Type": "Estate / company scale and wealth proxy",
+    "Verified Net Worth Value": "228000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "289560000",
+    "Verified Assets / Portfolio / Revenue Detail": "Goodwood Estate: 12,000 acres; Goodwood Group employs 550+ and attracts ~800,000 visitors/year; FT reported Goodwood events draw 150,000+ visitors and Times reported £444m annual turnover (needs direct verification).",
+    "Verified Metric As-of Date": "2025-2026",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Charles_Gordon-Lennox%2C_11th_Duke_of_Richmond | https://www.ft.com/content/2fdaa8df-4d22-414d-b21e-272339a41e81 | https://www.thetimes.com/life-style/luxury/article/charles-march-interview-goodwood-estate-sandscript-hamiltons-gallery-mayfair-times-luxury-5pcx9wpvp",
+    "Verification Notes": "Net worth/estate wealth proxy, not AUM. Goodwood corporate turnover and visitor figures should be checked against official accounts before external circulation."
+  }
+}

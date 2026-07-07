@@ -1,0 +1,307 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "James Glickenhaus"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Boutique motorsport manufacturing",
+        "Goodwood-to-Yas collector event replication",
+        "Collector capital and passion-asset governance"
+      ],
+      "chairman_hook": "Your toughest-races model—Nürburgring, Baja, Le Mans—maps naturally to Abu Dhabi’s track-plus-desert platform.",
+      "business_opportunity": "Use SCG as a credibility-led case study for Abu Dhabi: boutique racing, collector convening and ADGM passion-asset structuring around Yas and desert performance experiences.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced; strongest bridge is SCG’s race-proving narrative and repeated Goodwood FoS relevance.",
+      "latest_or_historical_signal": "Workbook flags Goodwood FoS 2021–2024 and SCG 004C/private entrant context; more useful than weak UAE-search results for shaping the meeting.",
+      "research_gaps_that_matter": [
+        "Confirm any Yas Marina, Abu Dhabi Grand Prix, UAE collector/distributor or ADGM touchpoint before using an existing-relationship angle.",
+        "Verify Glickenhaus & Co role and AUM from primary or institutional sources; AUM must not be treated as personal net worth.",
+        "Resolve identity confidence B, missing LinkedIn and missing website before final Chairman pack distribution.",
+        "Run sanctions, adverse media, litigation and register checks; the input provides no definitive clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "James Glickenhaus",
+      "primary_role": "Founder/Owner; former financier",
+      "organization": "Scuderia Cameron Glickenhaus",
+      "nationality": "American",
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Probable serial Goodwood attendee and private entrant whose SCG 004C/race",
+      "quick_bio": "Founder/owner of SCG, a boutique American performance-car maker and race team; former financier at Glickenhaus & Co. He turns extreme-race credibility into road-car storytelling rather than scale manufacturing. (1)(2)",
+      "purpose_of_meeting": "Test whether SCG’s endurance-racing halo can anchor Abu Dhabi collector, mobility and private-capital programming around Yas/Goodwood-style convening. (3)",
+      "source_of_wealth": "Former Glickenhaus & Co family investment/brokerage role; SCG founder/owner. AUM reference is not personal net worth. (2)",
+      "career_highlights": [
+        "Built SCG around toughest races - Nürburgring, Baja, Le Mans - giving Chairman a performance-authenticity hook beyond celebrity collecting. (3).",
+        "Entered Le Mans Hypercar in 2021 with SCG 007 LMH; shows a boutique entrant can create global attention without OEM scale. (3).",
+        "Workbook ties him to Goodwood FoS 2021 - 2024 and SCG 004C; ask what Goodwood gets right for serious collectors. (1)."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced; confirm before framing Yas Marina or ADGM as a continuation of existing ties.",
+        "Regional bridge is event-led: Goodwood serial attendance offers a model Abu Dhabi could localize for collectors and niche manufacturers. (1).",
+        "SCG’s toughest-races narrative - Nürburgring, Baja, Le Mans - fits Abu Dhabi’s endurance, desert and grand-prix storytelling. (3)."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: SCG 004C/private entrant and Le Mans story -> pilot a Yas-adjacent boutique-racer showcase linked to Goodwood-style collectors.",
+        "Wealth & Family Offices: former Glickenhaus & Co family investment/brokerage background -> convene collector-capital families around ADGM passion-asset governance, not net-worth claims.",
+        "Luxury Tourism & Hospitality: serial Goodwood FoS presence and rare-car storytelling -> replicate a curated Abu Dhabi concours/track-weekend package for HNW visitors."
+      ],
+      "icebreakers": "Yas angle: Your brand is built on the toughest races - what would make Yas a credible proving ground? -> shape track/desert activation; Paddock angle: Goodwood seems to work for you - what should Abu Dhabi copy, not copy? -> event design intelligence; Second-act angle: You moved from finance to machines with a story -> connect ADGM capital with passion-asset builders",
+      "red_flags": "No sanctions/PEP result provided; no adverse media, litigation or register checks evidenced in input - confirm before relying on clearance.",
+      "footnote_1": "Workbook cites Goodwood 2021 - 2024; attendance Tier 2, identity match B.",
+      "footnote_2": "Workbook cites Glickenhaus & Co/AUM; source-level verification still needed.",
+      "footnote_3": "Web extractor cites SCG founding, toughest-races positioning and 2021 Le Mans Hypercar entry."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404/person not found; no portrait or LinkedIn from enriched profile.",
+      "Direct UAE/Abu Dhabi/ADGM link not evidenced in provided web results.",
+      "Financial metric is AUM/family investment-brokerage context, not verified personal net worth.",
+      "Source mix includes workbook, Wikipedia, Supercars.net, Medium and Facebook snippets; primary confirmation recommended before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "James Glickenhaus",
+    "generated_at": "2026-07-06T18:41:22.136981+00:00",
+    "source_fanout": {
+      "query_person_name": "James Glickenhaus",
+      "query_company_name": "Scuderia Cameron Glickenhaus",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "3",
+      "final_selection": "SELECT",
+      "name": "James Glickenhaus",
+      "clean_name": "James Glickenhaus",
+      "firm": "Scuderia Cameron Glickenhaus (SCG)",
+      "clean_company": "Scuderia Cameron Glickenhaus",
+      "role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "66",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "the-lowdown.com",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "the-lowdown.com"
+      ],
+      "source_urls": [
+        "the-lowdown.com",
+        "Hagerty",
+        "the-lowdown.com"
+      ],
+      "notes": "Car: SCG 004C. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "James Glickenhaus",
+        "companyName": "Scuderia Cameron Glickenhaus",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "James Glickenhaus",
+            "companyName": "Scuderia Cameron Glickenhaus",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "James Glickenhaus",
+            "companyName": "Scuderia Cameron Glickenhaus",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "James Glickenhaus",
+      "organization": "Scuderia Cameron Glickenhaus",
+      "role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "financial_metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "the-lowdown.com",
+        "Hagerty",
+        "the-lowdown.com"
+      ],
+      "verified_metric_source_urls": [
+        "the-lowdown.com"
+      ],
+      "notes": "Car: SCG 004C. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "3",
+      "Final Selection": "SELECT",
+      "Name": "James Glickenhaus",
+      "Clean Name": "James Glickenhaus",
+      "Firm": "Scuderia Cameron Glickenhaus (SCG)",
+      "Clean Company": "Scuderia Cameron Glickenhaus",
+      "Role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "29",
+      "Selection Score": "66",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "the-lowdown.com",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "the-lowdown.com; Hagerty | the-lowdown.com",
+      "Notes": "Car: SCG 004C. private entrant/owner",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "the-lowdown.com",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified Metric Source URLs": "the-lowdown.com",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"James Glickenhaus\" \"Scuderia Cameron Glickenhaus\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"James Glickenhaus\" \"Scuderia Cameron Glickenhaus\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Scuderia Cameron Glickenhaus\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"James Glickenhaus\" \"Scuderia Cameron Glickenhaus\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scuderia Cameron Glickenhaus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Cameron_Glickenhaus",
+        "snippet": "# Scuderia Cameron Glickenhaus. Founded in 2004 by American film producer and entrepreneur James Glickenhaus, the company is dedicated to developing and manufacturing high-performance sports cars and race cars. The company's name is a combination of the surnames of James Glickenhaus and his wife, Meg Cameron. American film producer and entrepreneur James Glickenhaus founded Scuderia Cameron Glickenhaus in 2004. Years later, James Glickenhaus announced his intentions to take the P4/5 racing at the Nürburgring 24 Hours, and in 2011, the P4/5 Competizione was revealed as a Glickenhaus-badged sports car, utilizing the chassis and engine from the Ferrari 430 Scuderia chassis and was built to GT2 specification. The company's first proprietary sports car built from the ground up would be presented in 2015 as the Scuderia Cameron Glickenhaus SCG 003. Glickenhaus entered the Le Mans Hypercar category in 2021 with the Scuderia Cameron Glickenhaus SCG 007 LMH.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Scuderia Cameron Glickenhaus (SCG)",
+        "url": "https://www.supercars.net/blog/category/brand/glickenhaus",
+        "snippet": "Scuderia Cameron Glickenhaus (SCG) is a boutique American automaker and racing team founded by filmmaker and car enthusiast James Glickenhaus.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Glickenhaus – A future classic? - Gary Marlowe - Medium",
+        "url": "https://gmarlowe.medium.com/glickenhaus-a5f481b4d1a1",
+        "snippet": "James Glickenhaus is a 71-year-old former film producer and financier. He's also general partner of Glickenhaus & Co., a family partnership",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Scuderia Cameron Glickenhaus",
+        "url": "https://www.facebook.com/ScuderiaCameronGlickenhaus",
+        "snippet": "We find the toughest races in the world and make vehicles to compete in those races: the 24 Hours of Nurburgring, the Baja 1000, Le Mans. Then we make road",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Scuderia Cameron Glickenhaus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Cameron_Glickenhaus",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Scuderia Cameron Glickenhaus. Founded in 2004 by American film producer and entrepreneur James Glickenhaus, the company is dedicated to developing and manufacturing high-performance sports cars and race cars. The company's name is a combination of the surnames of James Glickenhaus and his wife, Meg Cameron. American film producer and entrepreneur James Glickenhaus founded Scuderia Cameron Glickenhaus in 2004. Years later, James Glickenhaus announced his intentions to take the P4/5 racing at the Nürburgring 24 Hours, and in 2011, the P4/5 Competizione was revealed as a Glickenhaus-badged sports car, utilizing the chassis and engine from the Ferrari 430 Scuderia chassis and was built to GT2 specification. The company's first proprietary sports car built from the ground up would be presented in 2015 as the Scuderia Cameron Glickenhaus SCG 003. Glickenhaus entered the Le Mans Hypercar category in 2021 with the Scuderia Cameron Glickenhaus SCG 007 LMH."
+      },
+      {
+        "title": "Scuderia Cameron Glickenhaus (SCG)",
+        "url": "https://www.supercars.net/blog/category/brand/glickenhaus",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Scuderia Cameron Glickenhaus (SCG) is a boutique American automaker and racing team founded by filmmaker and car enthusiast James Glickenhaus."
+      },
+      {
+        "title": "Glickenhaus – A future classic? - Gary Marlowe - Medium",
+        "url": "https://gmarlowe.medium.com/glickenhaus-a5f481b4d1a1",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "James Glickenhaus is a 71-year-old former film producer and financier. He's also general partner of Glickenhaus & Co., a family partnership"
+      },
+      {
+        "title": "Scuderia Cameron Glickenhaus",
+        "url": "https://www.facebook.com/ScuderiaCameronGlickenhaus",
+        "intent": "regional_precedent",
+        "text": "We find the toughest races in the world and make vehicles to compete in those races: the 24 Hours of Nurburgring, the Baja 1000, Le Mans. Then we make road"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "3",
+    "Final Selection": "SELECT",
+    "Name": "James Glickenhaus",
+    "Clean Name": "James Glickenhaus",
+    "Firm": "Scuderia Cameron Glickenhaus (SCG)",
+    "Clean Company": "Scuderia Cameron Glickenhaus",
+    "Role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "29",
+    "Selection Score": "66",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "the-lowdown.com",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "the-lowdown.com; Hagerty | the-lowdown.com",
+    "Notes": "Car: SCG 004C. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "the-lowdown.com",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "the-lowdown.com",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

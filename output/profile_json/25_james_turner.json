@@ -1,0 +1,179 @@
+{
+  "generated_for": "James Turner",
+  "generated_at": "2026-07-06T18:42:39.490606+00:00",
+  "source_fanout": {
+    "query_person_name": "James Turner",
+    "query_company_name": "Sports Purpose Limited",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "25",
+    "final_selection": "SELECT",
+    "name": "James Turner",
+    "clean_name": "James Turner",
+    "firm": "Sports Purpose Limited",
+    "clean_company": "Sports Purpose Limited",
+    "role": "Founder Director, Sports Purpose Limited (classic Porsche specialist)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "46",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [
+      "https://uk.linkedin.com/in/jtfuelhead",
+      "https://www.sports-purpose.com"
+    ],
+    "notes": "Car: Porsche 356 Carrera GT. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "success",
+    "request": {
+      "fullName": "James Turner",
+      "companyName": "Sports Purpose Limited",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "James Turner",
+          "companyName": "Sports Purpose Limited",
+          "type": "founder"
+        },
+        "warning": null,
+        "success": true
+      }
+    ],
+    "warning": null,
+    "summary": {
+      "fullName": "James Turner",
+      "roleInCompany": "Founder Director",
+      "employeeType": "founder",
+      "type": "founder",
+      "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/jtfuelhead_logo_linkedinapi_png",
+      "linkedinUrl": "https://www.linkedin.com/in/jtfuelhead",
+      "tags": "[{\"key\":\"founder_classification\",\"label\":\"Marketing Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Marketing founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: BGC Partners . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 350M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: ipo 350,000,000 USD @ BGC Partners . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_same_industry\",\"label\":\"28 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 12 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/jtfuelhead\",\"linkedinPermalink\":\"jtfuelhead\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"28 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/jtfuelhead\",\"linkedinPermalink\":\"jtfuelhead\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+      "country": "United Kingdom",
+      "city": "Northampton",
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      }
+    },
+    "raw": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      },
+      "data": {
+        "kruncherEntityPersonId": null,
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/jtfuelhead_logo_linkedinapi_png",
+        "fullName": "James Turner",
+        "roleInCompany": "Founder Director",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Marketing Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Marketing founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"number_exit\",\"label\":\"1 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: BGC Partners . undefined (acquisition)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 350M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: ipo 350,000,000 USD @ BGC Partners . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_same_industry\",\"label\":\"28 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 12 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/jtfuelhead\",\"linkedinPermalink\":\"jtfuelhead\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"28 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/jtfuelhead\",\"linkedinPermalink\":\"jtfuelhead\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/jtfuelhead\"}]",
+        "highlights": "[\"Founder Director specializing in automotive marketing and sports strategy.\",\"19 years in startups, Raised 350M, Worked during Exit.\",\"Led commercial operations for Aston Martin Racing's return to Le Mans.\",\"Managed financial and commercial strategy for Honda Racing F1 team.\"]",
+        "pastExperience": "[{\"role\":\"Founder Director\",\"name\":\"Sports Purpose Limited\",\"logo\":null,\"website_url\":null,\"startDate\":\"12/2017\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":true},{\"role\":\"Founder Director\",\"name\":\"Sports Purpose Limited . undefined\",\"logo\":null,\"website_url\":null,\"startDate\":\"12/2017\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Director\",\"name\":\"Fuel Talent . undefined\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/2013\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Director\",\"name\":\"Fuel Talent\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/2013\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false}]",
+        "education": "[{\"logo\":null,\"universityName\":\"oundle school\",\"degree\":\"null, null\",\"person_degree_level\":null,\"startDate\":null,\"completionDate\":null,\"date\":\"\",\"schoolDomain\":null},{\"logo\":null,\"universityName\":\"University of York\",\"degree\":\"BA, English Literature\",\"person_degree_level\":null,\"startDate\":\"06/1990\",\"completionDate\":\"06/1993\",\"date\":\"06/1993\",\"schoolDomain\":\"https://york.ac.uk\"}]",
+        "shortBio": "Founder Director of Sports Purpose Limited, expert in sports marketing, sponsorship, and commercial strategy within the automotive and racing sectors.",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "city": "Northampton",
+        "addressWithoutCountry": "Northampton",
+        "emailAddress": null,
+        "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"19 Years\",\"row_number\":19,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"8 Years 7 Months\",\"row_number\":103,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"28 Years\",\"row_number\":28,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"19 Years\",\"row_number\":19},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":\"7 Years\",\"row_number\":7},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"28 Years\",\"row_number\":28},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":13,\"row_number\":13},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"26 Months\",\"row_number\":26.31369451903333},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Fuel Consulting, Founder & Director\",\"row_number\":null}]}]",
+        "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Sports marketing, marketing communications, digital marketing, public relations, sponsorship\"},{\"label\":\"Sales & Business Development\",\"list_of_skills\":\"New business development, account management, commercial strategy, sales\"},{\"label\":\"Management\",\"list_of_skills\":\"Business strategy, racing driver management, financial control, team leadership\"}]",
+        "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":true,\"container_data\":[{\"row_key\":\"early_stage\",\"row_label\":\"Early Stage Startups Worked:\",\"row_value\":\"Crunch Communications Ltd (3.589041095890411)\",\"row_number\":0,\"row_display\":true},{\"row_key\":\"funding_rounds\",\"row_label\":\"Funding Rounds Raised:\",\"row_value\":\"350,000,000USD (BGC Partners . undefined)\",\"row_number\":0,\"row_display\":true}]}",
+        "pastExperienceFormatted": "{\"more\":\"7 more\",\"list\":[\"**Sports Purpose Limited . undefined, Founder Director** • (Dec 2017 - Present) • 8 Years 7 Months\",\"**Fuel Talent . undefined, Director** • (Jan 2013 - Present) • 13 Years 6 Months\",\"**Fuel Talent, Director** • (Jan 2013 - Present) • 13 Years 6 Months\",\"**BGC Partners . undefined, Director of Client Service [consultant]** • (Aug 2007 - Present) • 18 Years 11 Months\",\"**Fuel Consulting . undefined, Founder & Director** • (Mar 2007 - Present) • 19 Years 4 Months\"]}",
+        "educationFormatted": "{\"more\":null,\"list\":[\"**oundle school, null, null**\",\"**University of York, BA, English Literature** • 1993\"]}",
+        "salaryEstimated": "{\"value\":11250,\"label\":\"$11,200 USD/month\"}",
+        "linkedinConnection": 500,
+        "linkedinFollowers": 949,
+        "yearOfBirth": "1976",
+        "startupFullTime": true,
+        "salesExperience": true,
+        "yearSalesExperience": 28,
+        "name": "James",
+        "surname": "Turner",
+        "linkedinUrl": "https://www.linkedin.com/in/jtfuelhead",
+        "description": "Founder Director of Sports Purpose Limited",
+        "source": "person_research_api",
+        "key": "person_research_api_james_turner",
+        "isCurrentEmployee": true,
+        "isPartTime": false,
+        "status": "complete",
+        "alternativeProfiles": "null",
+        "currentCompany": "{\"role\":\"Founder Director\",\"name\":\"Sports Purpose Limited\",\"logo\":null,\"website_url\":null,\"startDate\":\"12/2017\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":null}"
+      },
+      "pagination": null
+    }
+  },
+  "combined_profile": {
+    "name": "James Turner",
+    "organization": "Sports Purpose Limited",
+    "role": "Founder Director",
+    "category": "Founder/Owner/Principal",
+    "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/jtfuelhead_logo_linkedinapi_png",
+    "linkedin_url": "https://www.linkedin.com/in/jtfuelhead",
+    "kruncher_full_name": "James Turner",
+    "kruncher_company_name": null,
+    "kruncher_employee_type": "founder",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [
+      "https://uk.linkedin.com/in/jtfuelhead",
+      "https://www.sports-purpose.com"
+    ],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Porsche 356 Carrera GT. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": null
+  },
+  "csv_source_table": {
+    "Overall Rank": "25",
+    "Final Selection": "SELECT",
+    "Name": "James Turner",
+    "Clean Name": "James Turner",
+    "Firm": "Sports Purpose Limited",
+    "Clean Company": "Sports Purpose Limited",
+    "Role": "Founder Director, Sports Purpose Limited (classic Porsche specialist)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Associated Org Match": "Sports Purpose",
+    "Org Type": "dealer/broker",
+    "Org Beneficial owner / principals": "James Turner (founder)",
+    "Goodwood Evidence #": "6",
+    "Source URLs": "https://uk.linkedin.com/in/jtfuelhead | https://www.sports-purpose.com",
+    "Notes": "Car: Porsche 356 Carrera GT. entrant+driver",
+    "Research Gaps": "AUM/net worth not found; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

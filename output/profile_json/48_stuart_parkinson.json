@@ -1,0 +1,151 @@
+{
+  "generated_for": "Stuart Parkinson",
+  "generated_at": "2026-07-06T18:43:42.221289+00:00",
+  "source_fanout": {
+    "query_person_name": "Stuart Parkinson",
+    "query_company_name": "Stonehage Fleming",
+    "query_person_type": "executive"
+  },
+  "csv_profile": {
+    "overall_rank": "48",
+    "final_selection": "SELECT",
+    "name": "Stuart Parkinson",
+    "clean_name": "Stuart Parkinson",
+    "firm": "Stonehage Fleming",
+    "clean_company": "Stonehage Fleming",
+    "role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+    "category": "Executive/Attendee",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "41",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£135bn group AUM (2025)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "£135bn group AUM (2025)",
+    "verified_metric_type": "Client assets / family-office platform",
+    "verified_metric_source_urls": [
+      "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+      "https://en.wikipedia.org/wiki/Stonehage_Fleming"
+    ],
+    "source_urls": [
+      "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+      "https://www.linkedin.com/in/stuart-parkinson-a119155b",
+      "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+      "https://www.linkedin.com/company/stonehage-fleming",
+      "https://www.stonehagefleming.com"
+    ],
+    "notes": "Appointed Group CEO Jan 2025.",
+    "research_gaps": "",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Verified / partially updated via web search",
+    "verification_notes": "Post-acquisition Corient combined client assets differ from Stonehage standalone assets; do not combine unless using Corient group."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Stuart Parkinson",
+      "companyName": "Stonehage Fleming",
+      "type": "executive"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Stuart Parkinson",
+          "companyName": "Stonehage Fleming",
+          "type": "executive"
+        },
+        "warning": "Kruncher returned HTTP 400: {\"metadata\":{\"code\":\"Error102\",\"title\":\"Missing input parameter\",\"description\":\"You should add an input parameter as specified in the documentation\"},\"data\":\"type must be one of: founder, investor, employee\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Stuart Parkinson",
+          "companyName": "Stonehage Fleming",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Stuart Parkinson",
+    "organization": "Stonehage Fleming",
+    "role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+    "category": "Executive/Attendee",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "£135bn group AUM (2025)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "Client assets / family-office platform",
+    "source_urls": [
+      "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+      "https://www.linkedin.com/in/stuart-parkinson-a119155b",
+      "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+      "https://www.linkedin.com/company/stonehage-fleming",
+      "https://www.stonehagefleming.com"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+      "https://en.wikipedia.org/wiki/Stonehage_Fleming"
+    ],
+    "notes": "Appointed Group CEO Jan 2025.",
+    "research_gaps": "",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "48",
+    "Final Selection": "SELECT",
+    "Name": "Stuart Parkinson",
+    "Clean Name": "Stuart Parkinson",
+    "Firm": "Stonehage Fleming",
+    "Clean Company": "Stonehage Fleming",
+    "Role": "Group CEO, Stonehage Fleming (appointed Jan 2025)",
+    "Category": "Executive/Attendee",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£135bn group AUM (2025)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+    "Associated Org Match": "Stonehage Fleming",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Acquired by Corient (CI Financial), 2026",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400 | https://www.linkedin.com/in/stuart-parkinson-a119155b | https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/ | https://www.linkedin.com/company/stonehage-fleming | https://www.stonehagefleming.com",
+    "Notes": "Appointed Group CEO Jan 2025.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "135,000,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "171,450,000,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "£135bn group AUM (2025)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.fnlondon.com/articles/stonehage-fleming-hires-ex-hsbc-private-bank-veteran-stuart-parkinson-as-ceo-6d3c6400",
+    "Verification Pass Status": "Verified / partially updated via web search",
+    "Verified Metric Type": "Client assets / family-office platform",
+    "Verified AUM / AUA Value": "18000000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "22860000000",
+    "Verified Assets / Portfolio / Revenue Detail": "Stonehage Fleming manages >£18bn and 900+ employees; Reuters 2025 says acquisition with Stanhope brings >$214bn client assets to Corient.",
+    "Verified Metric As-of Date": "2025-2026",
+    "Verified Metric Source URLs": "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/ | https://en.wikipedia.org/wiki/Stonehage_Fleming",
+    "Verification Notes": "Post-acquisition Corient combined client assets differ from Stonehage standalone assets; do not combine unless using Corient group."
+  }
+}

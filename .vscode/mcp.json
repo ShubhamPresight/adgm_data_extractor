@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "adgm-data-extractor": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "--env-file",
+        ".env",
+        "adgm-data-extractor:latest",
+        "python",
+        "-m",
+        "app.mcp_server"
+      ]
+    }
+  }
+}

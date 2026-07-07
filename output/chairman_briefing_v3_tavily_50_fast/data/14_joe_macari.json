@@ -1,0 +1,242 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Joe Macari"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Goodwood repeat attendance and entrant-driver credibility",
+        "Specialist Ferrari/Maserati and collectible performance-car market",
+        "Potential Abu Dhabi/Yas collector-car programming bridge"
+      ],
+      "chairman_hook": "Open on his Ferrari 206 Dino GT entrant-driver note at Goodwood; ask what would make Yas a serious historic-car destination rather than another display.",
+      "business_opportunity": "Use his collector-car credibility to test a Goodwood-to-Yas historic-car weekend, with ADGM positioned as private-wealth convenor; confirm client network first.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in supplied sources; strongest bridge is Goodwood repeat presence plus high-end car inventory relevant to Yas/Abu Dhabi luxury-mobility programming.",
+      "latest_or_historical_signal": "Most useful signal: CSV lists Goodwood FoS 2021-2025 and notes Ferrari 206 Dino GT entrant+driver, indicating repeated participation, not passive interest.",
+      "research_gaps_that_matter": [
+        "Confirm direct UAE/Abu Dhabi touchpoints before using a regional relationship angle.",
+        "Confirm identity match because uploaded list marks identity match B.",
+        "Confirm current ownership role and official company profile; Kruncher returned person not found.",
+        "Run sanctions, adverse media, litigation and register checks; supplied data does not evidence completion.",
+        "Do not cite net worth or financial scale unless independently verified."
+      ]
+    },
+    "bio_information": {
+      "name": "Joe Macari",
+      "primary_role": "Founder/Owner",
+      "organization": "Joe Macari Performance Cars",
+      "nationality": null,
+      "net_worth_label": "GBP 25-75m",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range GBP 25-75m",
+      "meeting_reason": "Chairman is meeting a Goodwood-validated collector-car founder to test how",
+      "quick_bio": "Founder/owner of Joe Macari Performance Cars; selected Tier A in Goodwood list, probable serial Festival of Speed attendee, noted as Ferrari 206 Dino GT entrant-driver.",
+      "purpose_of_meeting": "Use Goodwood and Ferrari 206 Dino GT connection to test appetite for Abu Dhabi collector-car programming around Yas and ADGM wealth networks.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Founded/owns Joe Macari Performance Cars -> credible access point to Ferrari/Maserati and historic-performance-car collectors, not just a dealership introduction.",
+        "Goodwood FoS 2021-2025 listed; Tier 2 probable attendance -> repeated event behavior makes him useful for designing collector gatherings.",
+        "Supplied note identifies him with Ferrari 206 Dino GT as entrant-driver -> open with the car, then pivot to Yas."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in supplied web extraction; do not overplay regional relationship.",
+        "Strongest bridge is event model: repeated Goodwood presence can inform Abu Dhabi concours/track weekend around Yas.",
+        "Website evidence lists Ferrari, Maserati, McLaren and Jaguar stock -> useful for luxury-mobility programming, not nationality claims."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood entrant-driver with Ferrari 206 Dino GT -> invite viewpoint on Yas historic-track activation for collectors.",
+        "Wealth & Family Offices: specialist performance-car dealership plus Goodwood repeat presence -> ADGM can convene passion-asset wealth discussions; confirm client network first.",
+        "Luxury Tourism & Hospitality: inventory includes Ferrari, Maserati, McLaren and Jaguar classics -> build concours-style weekend replicating Goodwood energy in Abu Dhabi."
+      ],
+      "icebreakers": "Yas angle: Your Ferrari 206 Dino GT feels like a driver’s choice -> connect this to an ADGM next step; Paddock angle: what would make Yas unmissable for historic-car owners? -> shape activation; Paddock angle: You seem to return to Goodwood year after year -> connect this to an ADGM next step; Collector angle: what does it get right? -> adapt format",
+      "red_flags": "Sanctions/PEP not evidenced in supplied data; adverse media, litigation and register checks not evidenced - confirm before reliance.",
+      "footnote_1": "CSV lists Goodwood FoS 2021-2025 and Tier 2 probable attendance.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Web extraction found Joe Macari cars-for-sale page; no UAE link found."
+    },
+    "data_quality_flags": [
+      "Kruncher returned HTTP 404: person not found in external data sources.",
+      "Uploaded profile has no LinkedIn URL, portrait, verified financial metric or net worth.",
+      "Direct Abu Dhabi/UAE/ADGM link was not evidenced in supplied web extraction.",
+      "Identity match is B, so confirm the selected person before using in a Chairman meeting.",
+      "Sanctions, adverse media, litigation and register screening are not evidenced in supplied data.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Joe Macari",
+    "generated_at": "2026-07-06T18:42:14.075026+00:00",
+    "source_fanout": {
+      "query_person_name": "Joe Macari",
+      "query_company_name": "Joe Macari Performance Cars",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "14",
+      "final_selection": "SELECT",
+      "name": "Joe Macari",
+      "clean_name": "Joe Macari",
+      "firm": "Joe Macari Performance Cars",
+      "clean_company": "Joe Macari Performance Cars",
+      "role": "Founder/Owner, Joe Macari Performance Cars",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "51",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: Ferrari 206 Dino GT. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Joe Macari",
+        "companyName": "Joe Macari Performance Cars",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Joe Macari",
+            "companyName": "Joe Macari Performance Cars",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Joe Macari",
+            "companyName": "Joe Macari Performance Cars",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Joe Macari",
+      "organization": "Joe Macari Performance Cars",
+      "role": "Founder/Owner, Joe Macari Performance Cars",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Ferrari 206 Dino GT. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "14",
+      "Final Selection": "SELECT",
+      "Name": "Joe Macari",
+      "Clean Name": "Joe Macari",
+      "Firm": "Joe Macari Performance Cars",
+      "Clean Company": "Joe Macari Performance Cars",
+      "Role": "Founder/Owner, Joe Macari Performance Cars",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "25",
+      "Selection Score": "51",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Notes": "Car: Ferrari 206 Dino GT. entrant+driver",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Joe Macari\" \"Joe Macari Performance Cars\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Joe Macari\" \"Joe Macari Performance Cars\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Joe Macari Performance Cars\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ferrari and Maserati Cars for Sale | Joe Macari",
+        "url": "https://www.joemacari.com/cars-for-sale",
+        "snippet": "Joe Macari Performace Cars Joe Macari Performace Cars. # Cars For Sale. Ferrari 275 GTB 6C Shortnose. Ferrari 250 GT Lusso LHD. ### Ferrari 275 GTS. ### Mercedes-Benz SLR McLaren. ### Ferrari GTC4 Lusso. Porsche 911 996 Turbo S. ### Honda NSX-T. ### Porsche 959 Komfort. ### Aston Martin DB11 V8. ### BMW M2 CS. Porsche 911 991.2 GT3 Touring LHD. Mercedes-Benz 190 SL LHD. Aston Martin DB4 Series 1. Ferrari 365 GTC/4 LHD. ### McLaren MP4/15A. ### Ford GT Mk IV. ### Richard Mille Brough Superior. ### Jaguar C-Type. ### Jaguar D-Type Continuation. ### Shelby Cobra 289. Jaguar E-Type Series 1 Eagle LHD. Jaguar E-Type Series 1 Lightweight. ### Dallara Stradale. Lambretta Li 125 Series 2. ### Lambretta Li 150.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Ferrari and Maserati Cars for Sale | Joe Macari",
+        "url": "https://www.joemacari.com/cars-for-sale",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Joe Macari Performace Cars Joe Macari Performace Cars. # Cars For Sale. Ferrari 275 GTB 6C Shortnose. Ferrari 250 GT Lusso LHD. ### Ferrari 275 GTS. ### Mercedes-Benz SLR McLaren. ### Ferrari GTC4 Lusso. Porsche 911 996 Turbo S. ### Honda NSX-T. ### Porsche 959 Komfort. ### Aston Martin DB11 V8. ### BMW M2 CS. Porsche 911 991.2 GT3 Touring LHD. Mercedes-Benz 190 SL LHD. Aston Martin DB4 Series 1. Ferrari 365 GTC/4 LHD. ### McLaren MP4/15A. ### Ford GT Mk IV. ### Richard Mille Brough Superior. ### Jaguar C-Type. ### Jaguar D-Type Continuation. ### Shelby Cobra 289. Jaguar E-Type Series 1 Eagle LHD. Jaguar E-Type Series 1 Lightweight. ### Dallara Stradale. Lambretta Li 125 Series 2. ### Lambretta Li 150."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "14",
+    "Final Selection": "SELECT",
+    "Name": "Joe Macari",
+    "Clean Name": "Joe Macari",
+    "Firm": "Joe Macari Performance Cars",
+    "Clean Company": "Joe Macari Performance Cars",
+    "Role": "Founder/Owner, Joe Macari Performance Cars",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "51",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Notes": "Car: Ferrari 206 Dino GT. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

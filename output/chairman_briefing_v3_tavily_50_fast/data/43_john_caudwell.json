@@ -1,0 +1,328 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "John Caudwell"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "founder-to-liquidity private capital",
+        "principal-led family office governance",
+        "philanthropy and health causes",
+        "no evidenced UAE/Abu Dhabi touchpoint"
+      ],
+      "chairman_hook": "“You converted the Phones 4u exit into principal-led investing and philanthropy; Abu Dhabi is building a similar founder-to-institutional capital pathway.”",
+      "business_opportunity": "Position ADGM as a Gulf base for Caudwell Holdings: single-family-office structuring, co-investment governance, and a philanthropic/impact channel tied to Abu Dhabi relationships.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the supplied searches; use the bridge of founder capital, family-office governance and philanthropy, not an assumed regional connection.",
+      "latest_or_historical_signal": "The most useful signal is historical: the reported £1.46bn Caudwell Group sale in 2006, showing founder liquidity, private-equity familiarity and post-exit capital formation.",
+      "research_gaps_that_matter": [
+        "Confirm any direct UAE, Abu Dhabi or ADGM touchpoints before using a regional familiarity angle.",
+        "Verify personal net-worth estimate from a primary wealth source; workbook/Wikipedia data is not enough for a visible wealth claim.",
+        "Resolve the workbook sanctions/PEP/adverse-media flag through compliance before high-touch engagement.",
+        "Confirm current Caudwell Holdings investment priorities and whether Gulf expansion is active or only hypothetical."
+      ]
+    },
+    "bio_information": {
+      "name": "John Caudwell",
+      "primary_role": "Founder, Phones 4u",
+      "organization": "Caudwell Holdings Ltd",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier A selected",
+      "quick_bio": "Phones 4u/Caudwell Group exit reported at £1.46bn; now chairs Caudwell Holdings and Caudwell Children, with interests in property, fashion and other industries.",
+      "purpose_of_meeting": "Test whether Caudwell Holdings wants an Abu Dhabi/ADGM base for Gulf investing, governance or co-philanthropy.",
+      "source_of_wealth": "Phones 4u/Caudwell Group exit; subsequent investing in fashion, property and other industries.",
+      "career_highlights": [
+        "Built Phones 4u/Caudwell Communications, then sold wider Caudwell Group for reported £1.46bn in 2006 -> credible founder-to-liquidity story.",
+        "Listed as single PSC of Caudwell Holdings at 75%+ -> decisions may be principal-led, not committee-led.",
+        "Chairs Caudwell Children and Caudwell LymeCo -> philanthropy and health causes can be a deeper connection than finance alone."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced; confirm before using any regional familiarity angle.",
+        "UK upbringing in Birmingham/Stoke is evidenced; connection hook is founder resilience, not nationality.",
+        "Comparable bridge: family-office capital plus philanthropy can map into Abu Dhabi’s private-capital and social-impact ecosystem."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: mobile-retail founder plus Goodwood selection evidence -> use Yas/Goodwood-style convening to discuss connected mobility commerce, not sponsorship.",
+        "Wealth & Family Offices: 75%+ PSC of Caudwell Holdings -> ADGM can pitch principal-led SFO structuring, co-investment governance and Gulf deal access.",
+        "Luxury Tourism & Hospitality: interests in property, fashion and other industries -> test Abu Dhabi luxury real-estate/hospitality adjacency for founder capital."
+      ],
+      "icebreakers": "Yas angle: “We found no UAE touchpoint, so I’d value your first read on Abu Dhabi as a founder-capital hub” -> candid market test; Paddock angle: “Goodwood-style rooms mix owners, collectors and operators - what makes one worth your time?” -> shapes Falcon convening; Second-act angle: “After a £1.46bn exit, what governance keeps a family office entrepreneurial?” -> opens ADGM SFO pitch",
+      "red_flags": "Workbook flags sanctions/PEP/adverse media; no clearance implied. Confirm sanctions, adverse media, litigation and Companies House context before engagement.",
+      "footnote_1": "Wealth figures in workbook/Wikipedia were not source-level verified; avoid visible estimate.",
+      "footnote_2": "Reported Caudwell Group sale value comes from supplied Wikipedia snippet; verify primary transaction source.",
+      "footnote_3": "Supplied searches found no direct UAE/Abu Dhabi/ADGM link; confirm before meeting."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404: person not found in external data sources.",
+      "No direct UAE, Abu Dhabi or ADGM link found in the provided evidence.",
+      "Workbook wealth metric is retained but not independently source-level verified; do not present as confirmed net worth.",
+      "Workbook records sanctions/PEP/adverse-media flag with sensitive context withheld; requires compliance review.",
+      "Attendance is Tier 3 plausible and identity match is B, so confirm meeting attendance and exact profile fit."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "John Caudwell",
+    "generated_at": "2026-07-06T18:43:31.704951+00:00",
+    "source_fanout": {
+      "query_person_name": "John Caudwell",
+      "query_company_name": "Caudwell Holdings Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "43",
+      "final_selection": "SELECT",
+      "name": "John Caudwell",
+      "clean_name": "John Caudwell",
+      "firm": "Caudwell Holdings Ltd (founder Phones 4u)",
+      "clean_company": "Caudwell Holdings Ltd",
+      "role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 3 - plausible / propensity",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£1.6 billion",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://en.wikipedia.org/wiki/John_Caudwell",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£1.6 billion",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/John_Caudwell"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/John_Caudwell",
+        "https://www.bbc.com/news/articles/cy8ln9jj92yo",
+        "https://www.linkedin.com/in/johndcaudwell",
+        "https://johncaudwell.com/"
+      ],
+      "notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+      "research_gaps": "",
+      "sanctions_pep": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "John Caudwell",
+        "companyName": "Caudwell Holdings Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "John Caudwell",
+            "companyName": "Caudwell Holdings Ltd",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "John Caudwell",
+            "companyName": "Caudwell Holdings Ltd",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "John Caudwell",
+      "organization": "Caudwell Holdings Ltd",
+      "role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "£1.6 billion",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/John_Caudwell",
+        "https://www.bbc.com/news/articles/cy8ln9jj92yo",
+        "https://www.linkedin.com/in/johndcaudwell",
+        "https://johncaudwell.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/John_Caudwell"
+      ],
+      "notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+      "research_gaps": "",
+      "sanctions_pep": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "43",
+      "Final Selection": "SELECT",
+      "Name": "John Caudwell",
+      "Clean Name": "John Caudwell",
+      "Firm": "Caudwell Holdings Ltd (founder Phones 4u)",
+      "Clean Company": "Caudwell Holdings Ltd",
+      "Role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 3 - plausible / propensity",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£1.6 billion",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://en.wikipedia.org/wiki/John_Caudwell",
+      "Associated Org Match": "Caudwell (Caudwell Holdings Limited)",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "John Caudwell (Phones4u founder)",
+      "Sanctions/PEP": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+      "Goodwood Evidence #": "19",
+      "Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell | https://www.bbc.com/news/articles/cy8ln9jj92yo | https://www.linkedin.com/in/johndcaudwell | https://johncaudwell.com/",
+      "Notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "1,600,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "2,032,000,000",
+      "Financial Scale Display": "£1.6 billion",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://en.wikipedia.org/wiki/John_Caudwell",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "1600000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "2032000000",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"John Caudwell\" \"Caudwell Holdings Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Caudwell Holdings Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"John Caudwell\" \"Caudwell Holdings Ltd\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"John Caudwell\" \"Caudwell Holdings Ltd\" history founder ownership investment sponsorship"
+      }
+    ],
+    "sources": [
+      {
+        "title": "John Caudwell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Caudwell",
+        "snippet": "He is the founder of mobile phone retailer Phones 4u. He also invests in fashion, property and other industries, and chairs Caudwell Children, a children's charity, and Caudwell LymeCo, promoting chronic Lyme disease beliefs in the UK. On the *Forbes* 2022 list of the world's billionaires, he was ranked #984 with a net worth of US$2.8 billion. Caudwell was born in Birmingham but moved with his family as a baby to Stoke-on-Trent and raised in Wellesley Street in Shelton, Staffordshire, and with his brother Brian attended Shelton Church of England School, and then Berry Hill High School. Caudwell completed the sale of the wider business on 26 September 2006, when it was revealed that the Caudwell Group had been sold for a £1.46 billion to private equity firms Providence Equity Partners and Doughty Hanson. Of the charity, he said: \"I wanted to make sure that every penny that was raised would be put to the best use and spent on the children that needed it.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "John D Caudwell - YouTube",
+        "url": "https://www.youtube.com/johndcaudwell",
+        "snippet": "John Caudwell is a British business leader, philanthropist and founder of Phones 4U, which he sold, as part of his highly successful Caudwell Communications",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "CAUDWELL HOLDINGS LIMITED overview - Companies House",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/12170828",
+        "snippet": "CAUDWELL HOLDINGS LIMITED - Free company information from Companies House including registered office address, filing history, accounts, annual return,",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "Middle East Companies - UAE, Saudi Arabia, Qatar, Bahrain, Oman, Kuwait | AGBI",
+        "url": "https://www.agbi.com/companies",
+        "snippet": "| Abu Dhabi Airports Company | Abu Dhabi Airports Company | United Arab Emirates | Private company | Aviation |. | Abu Dhabi Investment Authority | Abu Dhabi Investment Authority | United Arab Emirates | Investment fund | Banking & Finance |. | Abu Dhabi Investment Office | Abu Dhabi Investment Office | United Arab Emirates | Investment fund | Banking & Finance |. | Abu Dhabi Islamic Bank | Abu Dhabi Islamic Bank | United Arab Emirates | Public company | Banking & Finance |. | Abu Dhabi United Group | Abu Dhabi United Group | United Arab Emirates | Investment fund | Business of Sport |. | Abu Dhabi Commercial Bank | Abu Dhabi Commercial Bank | United Arab Emirates | Public company | Banking & Finance |. | Adnoc | Adnoc | United Arab Emirates | Public company | Oil & Gas |. | Adnoc Gas | Adnoc Gas | United Arab Emirates | Public company | Oil & Gas |. ### Abu Dhabi United Group.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "John Caudwell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Caudwell",
+        "intent": "direct_abu_dhabi_link",
+        "text": "He is the founder of mobile phone retailer Phones 4u. He also invests in fashion, property and other industries, and chairs Caudwell Children, a children's charity, and Caudwell LymeCo, promoting chronic Lyme disease beliefs in the UK. On the *Forbes* 2022 list of the world's billionaires, he was ranked #984 with a net worth of US$2.8 billion. Caudwell was born in Birmingham but moved with his family as a baby to Stoke-on-Trent and raised in Wellesley Street in Shelton, Staffordshire, and with his brother Brian attended Shelton Church of England School, and then Berry Hill High School. Caudwell completed the sale of the wider business on 26 September 2006, when it was revealed that the Caudwell Group had been sold for a £1.46 billion to private equity firms Providence Equity Partners and Doughty Hanson. Of the charity, he said: \"I wanted to make sure that every penny that was raised would be put to the best use and spent on the children that needed it."
+      },
+      {
+        "title": "John D Caudwell - YouTube",
+        "url": "https://www.youtube.com/johndcaudwell",
+        "intent": "direct_abu_dhabi_link",
+        "text": "John Caudwell is a British business leader, philanthropist and founder of Phones 4U, which he sold, as part of his highly successful Caudwell Communications"
+      },
+      {
+        "title": "CAUDWELL HOLDINGS LIMITED overview - Companies House",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/12170828",
+        "intent": "regional_precedent",
+        "text": "CAUDWELL HOLDINGS LIMITED - Free company information from Companies House including registered office address, filing history, accounts, annual return,"
+      },
+      {
+        "title": "Middle East Companies - UAE, Saudi Arabia, Qatar, Bahrain, Oman, Kuwait | AGBI",
+        "url": "https://www.agbi.com/companies",
+        "intent": "regional_precedent",
+        "text": "| Abu Dhabi Airports Company | Abu Dhabi Airports Company | United Arab Emirates | Private company | Aviation |. | Abu Dhabi Investment Authority | Abu Dhabi Investment Authority | United Arab Emirates | Investment fund | Banking & Finance |. | Abu Dhabi Investment Office | Abu Dhabi Investment Office | United Arab Emirates | Investment fund | Banking & Finance |. | Abu Dhabi Islamic Bank | Abu Dhabi Islamic Bank | United Arab Emirates | Public company | Banking & Finance |. | Abu Dhabi United Group | Abu Dhabi United Group | United Arab Emirates | Investment fund | Business of Sport |. | Abu Dhabi Commercial Bank | Abu Dhabi Commercial Bank | United Arab Emirates | Public company | Banking & Finance |. | Adnoc | Adnoc | United Arab Emirates | Public company | Oil & Gas |. | Adnoc Gas | Adnoc Gas | United Arab Emirates | Public company | Oil & Gas |. ### Abu Dhabi United Group."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "43",
+    "Final Selection": "SELECT",
+    "Name": "John Caudwell",
+    "Clean Name": "John Caudwell",
+    "Firm": "Caudwell Holdings Ltd (founder Phones 4u)",
+    "Clean Company": "Caudwell Holdings Ltd",
+    "Role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£1.6 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Associated Org Match": "Caudwell (Caudwell Holdings Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "John Caudwell (Phones4u founder)",
+    "Sanctions/PEP": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+    "Goodwood Evidence #": "19",
+    "Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell | https://www.bbc.com/news/articles/cy8ln9jj92yo | https://www.linkedin.com/in/johndcaudwell | https://johncaudwell.com/",
+    "Notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "1,600,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "2,032,000,000",
+    "Financial Scale Display": "£1.6 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "1600000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "2032000000",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

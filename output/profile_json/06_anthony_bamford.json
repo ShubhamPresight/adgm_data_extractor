@@ -1,0 +1,146 @@
+{
+  "generated_for": "Anthony Bamford",
+  "generated_at": "2026-07-06T18:41:41.287581+00:00",
+  "source_fanout": {
+    "query_person_name": "Anthony Bamford",
+    "query_company_name": "J.C. Bamford Excavators Ltd",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "6",
+    "final_selection": "SELECT",
+    "name": "Anthony Bamford",
+    "clean_name": "Anthony Bamford",
+    "firm": "J.C. Bamford Excavators Ltd (JCB) — Bamford family principal",
+    "clean_company": "J.C. Bamford Excavators Ltd",
+    "role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "57",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£9.45 billion",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "£9.45 billion",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w..."
+    ],
+    "source_urls": [
+      "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+      "https://www.opensanctions.org/search/?q=Anthony%20Bamford",
+      "https://www.linkedin.com/company/wates/",
+      "https://www.wates.co.uk/"
+    ],
+    "notes": "JCB family; assets managed via the Bamford Family Office.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Anthony Bamford",
+      "companyName": "J.C. Bamford Excavators Ltd",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Anthony Bamford",
+          "companyName": "J.C. Bamford Excavators Ltd",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Anthony Bamford",
+          "companyName": "J.C. Bamford Excavators Ltd",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Anthony Bamford",
+    "organization": "J.C. Bamford Excavators Ltd",
+    "role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+    "financial_metric": "£9.45 billion",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+      "https://www.opensanctions.org/search/?q=Anthony%20Bamford",
+      "https://www.linkedin.com/company/wates/",
+      "https://www.wates.co.uk/"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w..."
+    ],
+    "notes": "JCB family; assets managed via the Bamford Family Office.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "6",
+    "Final Selection": "SELECT",
+    "Name": "Anthony Bamford",
+    "Clean Name": "Anthony Bamford",
+    "Firm": "J.C. Bamford Excavators Ltd (JCB) — Bamford family principal",
+    "Clean Company": "J.C. Bamford Excavators Ltd",
+    "Role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "26",
+    "Selection Score": "57",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£9.45 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+    "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+    "Org Type": "holding",
+    "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+    "Sanctions/PEP": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+    "Goodwood Evidence #": "20",
+    "Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed | https://www.opensanctions.org/search/?q=Anthony%20Bamford | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+    "Notes": "JCB family; assets managed via the Bamford Family Office.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "9,450,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "12,001,500,000",
+    "Financial Scale Display": "£9.45 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "9450000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "12001500000",
+    "Verified Metric Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

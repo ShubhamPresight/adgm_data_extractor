@@ -1,0 +1,383 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Harold Goddijn"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "TomTom mapping/navigation expertise as Abu Dhabi mobility-data hook",
+        "Rinkelberg as TomTom founders' family-office/direct-investment platform",
+        "No evidenced UAE/Abu Dhabi relationship; confirm before using regional relationship language"
+      ],
+      "chairman_hook": "“You built TomTom around trusted maps; Abu Dhabi is building mobility infrastructure where trusted location data matters. Where should a capital city pilot first?”",
+      "business_opportunity": "Position ADGM as the family-office and co-investment base for European founder capital, with Abu Dhabi mobility-data and autonomy pilots as the sector entry point.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in supplied searches. Strongest bridge is TomTom's mapping/autonomy relevance to Abu Dhabi mobility and Rinkelberg's family-office capital fit with ADGM.",
+      "latest_or_historical_signal": "Supplied Wikipedia excerpt cites a Reuters 2015 signal: Goddijn said TomTom maps were destined for self-driving cars—useful for a mobility/autonomy conversation.",
+      "research_gaps_that_matter": [
+        "Confirm any prior UAE, Abu Dhabi or ADGM touchpoints before implying relationship history.",
+        "Verify Rinkelberg current structure, principals and investment mandate before proposing ADGM setup or co-investment.",
+        "Confirm Goodwood Revival 2023 attendance; workbook only says Tier 3 plausible propensity.",
+        "Verify personal net-worth estimate from a reliable public source before using the £668 million figure."
+      ]
+    },
+    "bio_information": {
+      "name": "Harold Goddijn",
+      "primary_role": "Co-founder & CEO, TomTom",
+      "organization": "TomTom N.V.; Rinkelberg Capital",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png\" alt=\"Harold Goddijn headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Best angle is",
+      "quick_bio": "Amsterdam-based TomTom co-founder/CEO and Rinkelberg principal; built navigation and digital-mapping expertise into a family-office capital platform with direct-investment posture.",
+      "purpose_of_meeting": "Test Abu Dhabi as a base for European tech-family capital and mobility-data investments; confirm UAE touchpoints before pitching specifics.",
+      "source_of_wealth": "TomTom co-founder equity/proceeds; Rinkelberg stewards founders' capital across venture, private equity, real estate and structured credit.",
+      "career_highlights": [
+        "Co-founded and still leads TomTom; navigation/mapping credibility opens a concrete conversation on Abu Dhabi mobility, autonomous-driving data and smart-city infrastructure.",
+        "Rinkelberg is identified as TomTom founders' family-office vehicle, established 2006 in London; its direct-investment posture fits ADGM family-office relocation/co-investment dialogue.",
+        "Workbook flags Goodwood Revival 2023 as plausible attendance, not confirmed; use automotive-culture entry point only after verifying presence or invitation context."
+      ],
+      "personal_life": [
+        "No direct UAE/Abu Dhabi link evidenced in supplied searches; do not imply prior ADGM relationship.",
+        "Strongest bridge: mobility mapping/autonomy plus family-office capital aligns with Abu Dhabi smart-mobility and ADGM wealth-platform themes.",
+        "Location evidenced as Amsterdam; nationality not confirmed in provided data."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: TomTom navigation/digital-mapping expertise -> Abu Dhabi can frame Yas/smart-city pilots around maps, mobility data and autonomy.",
+        "Wealth & Family Offices: Rinkelberg family-office/direct-investment posture -> ADGM can offer succession, holding-company and co-investment architecture for European founder capital.",
+        "Luxury Tourism & Hospitality: Goodwood Revival 2023 propensity signal -> use heritage-motoring affinity to connect Yas/Gulf classic-car hospitality with investor convening."
+      ],
+      "icebreakers": "Yas angle: “Abu Dhabi is turning mobility into live infrastructure - where do maps create most advantage?” -> invite pilot/co-investment lens; Paddock angle: “Goodwood mixes heritage and high-net-worth convening -> connect this to an ADGM next step; Second-act angle: what would make Yas similarly useful?” -> test invitation/event fit; Second-act angle: “After TomTom, how do you choose direct investments versus funds through Rinkelberg?” -> open ADGM family-office architecture",
+      "red_flags": "Input records sanctions/PEP no match; not clearance. No adverse media/litigation/register issues evidenced in supplied data; verify before regulated discussion.",
+      "footnote_1": "Rinkelberg family-office details from FundinFolks/Altss excerpts in supplied evidence.",
+      "footnote_2": "Workbook/Wikipedia wealth proxy flagged as needing source-level verification.",
+      "footnote_3": "Goodwood Revival 2023 is workbook propensity, not confirmed attendance."
+    },
+    "data_quality_flags": [
+      "Direct UAE/Abu Dhabi/ADGM link not evidenced in supplied search results.",
+      "Net-worth figure is a workbook/Wikipedia wealth proxy and explicitly needs source-level verification.",
+      "Goodwood Revival 2023 is Tier 3 plausible propensity with identity match B, not confirmed attendance.",
+      "Nationality is not explicitly evidenced; only Amsterdam/Netherlands location data appears in supplied profile.",
+      "OpenSanctions-style 'no match' is not definitive clearance."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Harold Goddijn",
+    "generated_at": "2026-07-06T18:42:47.727071+00:00",
+    "source_fanout": {
+      "query_person_name": "Harold Goddijn",
+      "query_company_name": "Rinkelberg Capital",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "28",
+      "final_selection": "SELECT",
+      "name": "Harold Goddijn",
+      "clean_name": "Harold Goddijn",
+      "firm": "Rinkelberg Capital (family investment office); TomTom N.V. (co-founder & CEO)",
+      "clean_company": "Rinkelberg Capital",
+      "role": "Co-founder & CEO TomTom; principal, Rinkelberg Capital",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood Revival 2023",
+      "attendance_probability": "Tier 3 - plausible / propensity",
+      "identity_match": "B",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£668 million",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£668 million",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Harold_Goddijn"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Harold_Goddijn",
+        "https://uk.linkedin.com/company/rinkelberg-capital-ltd",
+        "rinkelberg.com"
+      ],
+      "notes": "TomTom co-founder; Person with Significant Control of Rinkelberg.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Harold Goddijn",
+        "companyName": "Rinkelberg Capital",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Harold Goddijn",
+            "companyName": "Rinkelberg Capital",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Harold Goddijn",
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png",
+        "linkedinUrl": "https://www.linkedin.com/in/haroldgoddijn",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Tech Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Tech founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded TomTom . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"2 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: TomTom . undefined (acquisition), TomTom . undefined (ipo)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 602M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: ipo 602,290,665 USD @ TomTom . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"34 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"1K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "Netherlands",
+        "city": "Amsterdam",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "founder",
+          "type": "founder",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png",
+          "fullName": "Harold Goddijn",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"founder_classification\",\"label\":\"Tech Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Tech founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded TomTom . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"2 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: TomTom . undefined (acquisition), TomTom . undefined (ipo)\"},\"description\":null},{\"key\":\"money_raised\",\"label\":\"Raised 602M\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Total from: ipo 602,290,665 USD @ TomTom . undefined\"},\"description\":\"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"},{\"key\":\"years_working\",\"label\":\"34 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"1K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/haroldgoddijn\",\"linkedinPermalink\":\"haroldgoddijn\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/haroldgoddijn\"}]",
+          "highlights": "[\"CEO at TomTom, leading navigation and mapping technology innovation.\",\"34 years in startups, Raised 602M, Worked during Exit.\",\"Co-founded TomTom, a global leader in navigation and digital mapping solutions.\",\"Active investor through Rinkelberg Capital family investment office.\"]",
+          "pastExperience": "[{\"role\":\"Co Founder & CEO\",\"name\":\"TomTom . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tomtom___undefined_logo_linkedinapi_png\",\"website_url\":\"https://tomtom.com\",\"startDate\":\"11/1991\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"166474\",\"isCurrent\":false}]",
+          "education": "[{\"logo\":null,\"universityName\":\"University of Amsterdam\",\"degree\":\"Economics\",\"person_degree_level\":null,\"startDate\":\"06/1982\",\"completionDate\":\"06/1986\",\"date\":\"06/1986\",\"schoolDomain\":null}]",
+          "shortBio": "Co-Founder and CEO of TomTom, leading the company in navigation and mapping technology since 1991.",
+          "country": "Netherlands",
+          "countryCode": "NL",
+          "city": "Amsterdam",
+          "addressWithoutCountry": "Amsterdam",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"34 Years\",\"row_number\":34},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":1,\"row_number\":1},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"416 Months\",\"row_number\":416.09856262833677},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"TomTom . undefined, Co Founder & CEO\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, strategic planning, corporate leadership\"},{\"label\":\"Technology\",\"list_of_skills\":\"Navigation technology, digital mapping, software development\"},{\"label\":\"Investment\",\"list_of_skills\":\"Family office investment, capital management\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":true,\"container_data\":[{\"row_key\":\"early_stage\",\"row_label\":\"Early Stage Startups Worked:\",\"row_value\":\"\",\"row_number\":0,\"row_display\":true},{\"row_key\":\"funding_rounds\",\"row_label\":\"Funding Rounds Raised:\",\"row_value\":\"602,290,665USD (TomTom . undefined)\",\"row_number\":0,\"row_display\":true}]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**TomTom . undefined, Co Founder & CEO** • (Nov 1991 - Present) • 34 Years 8 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[\"**University of Amsterdam, Economics** • 1986\"]}",
+          "salaryEstimated": "{\"value\":18750,\"label\":\"$18,800 USD/month\"}",
+          "linkedinConnection": 308,
+          "linkedinFollowers": 1441,
+          "yearOfBirth": "1969",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Harold",
+          "surname": "Goddijn",
+          "linkedinUrl": "https://www.linkedin.com/in/haroldgoddijn",
+          "description": "CEO at TomTom",
+          "source": "person_research_api",
+          "key": "person_research_api_harold_goddijn",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Harold Goddijn",
+      "organization": "Rinkelberg Capital",
+      "role": "Co-founder & CEO TomTom; principal, Rinkelberg Capital",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png",
+      "linkedin_url": "https://www.linkedin.com/in/haroldgoddijn",
+      "kruncher_full_name": "Harold Goddijn",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "founder",
+      "events": "Goodwood Revival 2023",
+      "financial_metric": "£668 million",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Harold_Goddijn",
+        "https://uk.linkedin.com/company/rinkelberg-capital-ltd",
+        "rinkelberg.com"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Harold_Goddijn"
+      ],
+      "notes": "TomTom co-founder; Person with Significant Control of Rinkelberg.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "28",
+      "Final Selection": "SELECT",
+      "Name": "Harold Goddijn",
+      "Clean Name": "Harold Goddijn",
+      "Firm": "Rinkelberg Capital (family investment office); TomTom N.V. (co-founder & CEO)",
+      "Clean Company": "Rinkelberg Capital",
+      "Role": "Co-founder & CEO TomTom; principal, Rinkelberg Capital",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood Revival 2023",
+      "Attendance probability": "Tier 3 - plausible / propensity",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£668 million",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+      "Associated Org Match": "Rinkelberg Capital",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "TomTom co-founders (Harold Goddijn, Corinne Vigreux, Pieter Geelen, Caspar de Bono)",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "16",
+      "Source URLs": "https://en.wikipedia.org/wiki/Harold_Goddijn | https://uk.linkedin.com/company/rinkelberg-capital-ltd | rinkelberg.com",
+      "Notes": "TomTom co-founder; Person with Significant Control of Rinkelberg.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "668,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "848,360,000",
+      "Financial Scale Display": "£668 million",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "668000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "848360000",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Harold Goddijn\" \"Rinkelberg Capital\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Harold Goddijn\" \"Rinkelberg Capital\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Rinkelberg Capital\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Harold Goddijn\" \"Rinkelberg Capital\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abu Dhabi's International Financial Centre | ADGM",
+        "url": "https://www.adgm.com",
+        "snippet": "A financial centre that provides transparency, efficiency, and integrity, through its progressive frameworks, future focused infrastructure, all within a familiar independent legal jurisdiction – ADGM is the perfect platform for success. AccessRP is a next-generation digital platform transforming the real estate experience in ADGM. Designed to streamline interactions across the ecosystem, AccessRP brings together landlords, developers, and tenants in one seamless environment, providing real-time access to services, data, and insights. Our community of business professionals, entrepreneurs, and investors can depend on ADGM to provide timely news and reliable insights. At ADGM, we offer various support options, including contact details, FAQs, enquiry forms, and a whistleblowing form. ## World’s premier International Financial Centre in the capital of the UAE. The United Arab Emirates has become a leading centre for innovation in finance attracting global corporations and investment banks, fintech, private equity and venture capitalists, asset managers and advisory firms, thanks to its robust, vibrant, and diverse business environment, and exceptional lifestyle opportunities. ## Operating in ADGM.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Harold Goddijn",
+        "url": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+        "snippet": "[Jump to content](https://en.wikipedia.org/wiki/Harold_Goddijn#bodyContent). *   [(Top)](https://en.wikipedia.org/wiki/Harold_Goddijn#). *   [1 Early life and education](https://en.wikipedia.org/wiki/Harold_Goddijn#Early_life_and_education). *   [2 Early career](https://en.wikipedia.org/wiki/Harold_Goddijn#Early_career). *   [3 TomTom](https://en.wikipedia.org/wiki/Harold_Goddijn#TomTom). *   [4 Other commitment](https://en.wikipedia.org/wiki/Harold_Goddijn#Other_commitment). *   [5 Personal life](https://en.wikipedia.org/wiki/Harold_Goddijn#Personal_life). *   [6 Sources](https://en.wikipedia.org/wiki/Harold_Goddijn#Sources). *   [Article](https://en.wikipedia.org/wiki/Harold_Goddijn \"View the content page [alt-c]\"). *   [Talk](https://en.wikipedia.org/wiki/Talk:Harold_Goddijn \"Discuss improvements to the content page [alt-t]\"). *   [Read](https://en.wikipedia.org/wiki/Harold_Goddijn). *   [Edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit \"Edit this page [alt-e]\"). *   [Read](https://en.wikipedia.org/wiki/Harold_Goddijn). *   [Edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit \"Edit this page [alt-e]\"). *   [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Harold_Goddijn \"List of all English Wikipedia pages containing links to this page [alt-j]\"). *   [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Harold_Goddijn \"Recent changes in pages linked from this page [alt-k]\"). *   [Expand all](https://en.wikipedia.org/wiki/Harold_Goddijn# \"Expand all collapsible elements on the current page\"). [[edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit&section=1 \"Edit section: Early life and education\")]. [[edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit&section=4 \"Edit section: Other commitment\")]. 6.   [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-6 \"Jump up\")Harold Goddijn: TomTom's founder needs his business to turn the corner; Juliette Garside; The Guardian; November 24, 2011. 7.   [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-7 \"Jump up\")[\"TomTom - Management Board\"](http://corporate.tomtom.com/management.cfm). [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-10 \"Jump up\")[\"TomTom CEO says its maps destined for use in self-driving cars\"](https://www.reuters.com/article/us-tomtom-autos-idUSKBN0NP0DZ20150504). [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-12 \"Jump up\")[\"La nana du Tomtom\"](http://www.liberation.fr/futurs/2009/08/14/la-nana-du-tomtom_575914). *   [Edit preview settings](https://en.wikipedia.org/wiki/Harold_Goddijn#). 1 language[Add topic](https://en.wikipedia.org/wiki/Harold_Goddijn#). [](https://en.wikipedia.org/wiki/Harold_Goddijn?action=edit).",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Rinkelberg Capital Private Equity investor - FundinFolks",
+        "url": "https://www.fundinfolks.com/investor/rinkelberg-capital/details",
+        "snippet": "Rinkelberg Capital is the single‑family office of TomTom founders Harold Goddijn and Corinne Vigreux, established in 2006 and headquartered in London.",
+        "intent": "capital_adgm_bridge"
+      },
+      {
+        "title": "Rinkelberg Capital | London Multi Family Office | Altss",
+        "url": "https://altss.com/profile/rinkelberg-capital",
+        "snippet": "# Rinkelberg Capital. Rinkelberg Capital was founded in 2006 by the four TomTom co-founders as their dedicated investment vehicle. Harold Goddijn, Corinne Vigreux, Pieter Geelen and Caspar de Bono created the firm to steward proceeds from the mapping software business they scaled from the Netherlands. The firm allocates across venture capital, private equity, real estate and structured credit. The four TomTom co-founders remain principals and retain final authority over capital allocation. ### How does Rinkelberg Capital source proprietary deal flow? Deal flow originates from the principals' technology networks and existing real-estate relationships in Europe and North America. ### Is Rinkelberg Capital structured as a single family office or does it operate more like a venture firm? It functions as a multi-family office serving the TomTom founding families and maintains a direct-investment posture rather than a fund-of-funds model. ### Does Rinkelberg Capital participate in fund commitments or only direct deals? The capital originates from the four co-founders of TomTom, the Dutch mapping and navigation company.",
+        "intent": "capital_adgm_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Abu Dhabi's International Financial Centre | ADGM",
+        "url": "https://www.adgm.com",
+        "intent": "direct_abu_dhabi_link",
+        "text": "A financial centre that provides transparency, efficiency, and integrity, through its progressive frameworks, future focused infrastructure, all within a familiar independent legal jurisdiction – ADGM is the perfect platform for success. AccessRP is a next-generation digital platform transforming the real estate experience in ADGM. Designed to streamline interactions across the ecosystem, AccessRP brings together landlords, developers, and tenants in one seamless environment, providing real-time access to services, data, and insights. Our community of business professionals, entrepreneurs, and investors can depend on ADGM to provide timely news and reliable insights. At ADGM, we offer various support options, including contact details, FAQs, enquiry forms, and a whistleblowing form. ## World’s premier International Financial Centre in the capital of the UAE. The United Arab Emirates has become a leading centre for innovation in finance attracting global corporations and investment banks, fintech, private equity and venture capitalists, asset managers and advisory firms, thanks to its robust, vibrant, and diverse business environment, and exceptional lifestyle opportunities. ## Operating in ADGM."
+      },
+      {
+        "title": "Harold Goddijn",
+        "url": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+        "intent": "direct_abu_dhabi_link",
+        "text": "[Jump to content](https://en.wikipedia.org/wiki/Harold_Goddijn#bodyContent). *   [(Top)](https://en.wikipedia.org/wiki/Harold_Goddijn#). *   [1 Early life and education](https://en.wikipedia.org/wiki/Harold_Goddijn#Early_life_and_education). *   [2 Early career](https://en.wikipedia.org/wiki/Harold_Goddijn#Early_career). *   [3 TomTom](https://en.wikipedia.org/wiki/Harold_Goddijn#TomTom). *   [4 Other commitment](https://en.wikipedia.org/wiki/Harold_Goddijn#Other_commitment). *   [5 Personal life](https://en.wikipedia.org/wiki/Harold_Goddijn#Personal_life). *   [6 Sources](https://en.wikipedia.org/wiki/Harold_Goddijn#Sources). *   [Article](https://en.wikipedia.org/wiki/Harold_Goddijn \"View the content page [alt-c]\"). *   [Talk](https://en.wikipedia.org/wiki/Talk:Harold_Goddijn \"Discuss improvements to the content page [alt-t]\"). *   [Read](https://en.wikipedia.org/wiki/Harold_Goddijn). *   [Edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit \"Edit this page [alt-e]\"). *   [Read](https://en.wikipedia.org/wiki/Harold_Goddijn). *   [Edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit \"Edit this page [alt-e]\"). *   [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Harold_Goddijn \"List of all English Wikipedia pages containing links to this page [alt-j]\"). *   [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Harold_Goddijn \"Recent changes in pages linked from this page [alt-k]\"). *   [Expand all](https://en.wikipedia.org/wiki/Harold_Goddijn# \"Expand all collapsible elements on the current page\"). [[edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit&section=1 \"Edit section: Early life and education\")]. [[edit](https://en.wikipedia.org/w/index.php?title=Harold_Goddijn&action=edit&section=4 \"Edit section: Other commitment\")]. 6.   [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-6 \"Jump up\")Harold Goddijn: TomTom's founder needs his business to turn the corner; Juliette Garside; The Guardian; November 24, 2011. 7.   [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-7 \"Jump up\")[\"TomTom - Management Board\"](http://corporate.tomtom.com/management.cfm). [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-10 \"Jump up\")[\"TomTom CEO says its maps destined for use in self-driving cars\"](https://www.reuters.com/article/us-tomtom-autos-idUSKBN0NP0DZ20150504). [↑](https://en.wikipedia.org/wiki/Harold_Goddijn#cite_ref-12 \"Jump up\")[\""
+      },
+      {
+        "title": "Rinkelberg Capital Private Equity investor - FundinFolks",
+        "url": "https://www.fundinfolks.com/investor/rinkelberg-capital/details",
+        "intent": "capital_adgm_bridge",
+        "text": "Rinkelberg Capital is the single‑family office of TomTom founders Harold Goddijn and Corinne Vigreux, established in 2006 and headquartered in London."
+      },
+      {
+        "title": "Rinkelberg Capital | London Multi Family Office | Altss",
+        "url": "https://altss.com/profile/rinkelberg-capital",
+        "intent": "capital_adgm_bridge",
+        "text": "# Rinkelberg Capital. Rinkelberg Capital was founded in 2006 by the four TomTom co-founders as their dedicated investment vehicle. Harold Goddijn, Corinne Vigreux, Pieter Geelen and Caspar de Bono created the firm to steward proceeds from the mapping software business they scaled from the Netherlands. The firm allocates across venture capital, private equity, real estate and structured credit. The four TomTom co-founders remain principals and retain final authority over capital allocation. ### How does Rinkelberg Capital source proprietary deal flow? Deal flow originates from the principals' technology networks and existing real-estate relationships in Europe and North America. ### Is Rinkelberg Capital structured as a single family office or does it operate more like a venture firm? It functions as a multi-family office serving the TomTom founding families and maintains a direct-investment posture rather than a fund-of-funds model. ### Does Rinkelberg Capital participate in fund commitments or only direct deals? The capital originates from the four co-founders of TomTom, the Dutch mapping and navigation company."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "28",
+    "Final Selection": "SELECT",
+    "Name": "Harold Goddijn",
+    "Clean Name": "Harold Goddijn",
+    "Firm": "Rinkelberg Capital (family investment office); TomTom N.V. (co-founder & CEO)",
+    "Clean Company": "Rinkelberg Capital",
+    "Role": "Co-founder & CEO TomTom; principal, Rinkelberg Capital",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood Revival 2023",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£668 million",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+    "Associated Org Match": "Rinkelberg Capital",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "TomTom co-founders (Harold Goddijn, Corinne Vigreux, Pieter Geelen, Caspar de Bono)",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "16",
+    "Source URLs": "https://en.wikipedia.org/wiki/Harold_Goddijn | https://uk.linkedin.com/company/rinkelberg-capital-ltd | rinkelberg.com",
+    "Notes": "TomTom co-founder; Person with Significant Control of Rinkelberg.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "668,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "848,360,000",
+    "Financial Scale Display": "£668 million",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "668000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "848360000",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Harold_Goddijn",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

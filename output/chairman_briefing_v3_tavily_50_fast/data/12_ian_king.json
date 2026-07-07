@@ -1,0 +1,242 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Ian King"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "motorcycle drag-racing championship operator",
+        "sponsor-backed performance engineering",
+        "Goodwood-to-Yas experiential motorsport bridge"
+      ],
+      "chairman_hook": "Acknowledge his builder-to-champion path: first custom motorcycle at 13, then twelve FIM European titles and a Gulf Oil-backed Top Fuel Bike story.",
+      "business_opportunity": "Test a Yas/Abu Dhabi sprint-performance showcase: drag-bike engineering demos, premium paddock access and sponsor storytelling that can sit beside major motorsport hospitality.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the provided sources; strongest bridge is Goodwood serial attendance and Gulf Oil Drag Racing heritage relevant to Yas motorsport audiences.",
+      "latest_or_historical_signal": "Historically useful signal: in 2010 he conceived a new Puma/Gulf Oil Top Fuel Bike, followed by eight consecutive FIM European Top Fuel Bike Championships from 2012.",
+      "research_gaps_that_matter": [
+        "Confirm any Yas Marina, UAE or Gulf Oil regional touchpoints before using an Abu Dhabi-local angle.",
+        "Confirm current role, website and LinkedIn because Kruncher did not identify the person and CSV identity match is B.",
+        "Confirm sanctions, adverse media, litigation and register context; provided data contains no clearance source.",
+        "Confirm whether King Racing/Puma Race Engines has current commercial capacity for activations, exhibitions or technical programming."
+      ]
+    },
+    "bio_information": {
+      "name": "Ian King",
+      "primary_role": "Team Principal / Founder",
+      "organization": "King Racing & Puma Race Engines",
+      "nationality": null,
+      "net_worth_label": "GBP 0.8-2.0m",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range GBP 0.8-2.0m",
+      "meeting_reason": "Goodwood-regular drag-bike champion; possible Yas performance-engineering activation",
+      "quick_bio": "Record-breaking motorcycle drag racer and team principal behind King Racing/Puma Race Engines; twelve FIM European titles as rider/principal and Gulf Oil-backed engineering story make him a credible niche-performance builder.",
+      "purpose_of_meeting": "Use Goodwood continuity to test whether drag-bike engineering and Gulf Oil heritage can animate Yas/Abu Dhabi motorsport programming.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Built his first custom motorcycle at 13, signaling maker credibility; useful if discussing Abu Dhabi talent, workshops and applied engineering.",
+        "Won twelve FIM European Championships, ten as rider and two as Team Principal; brings champion-operator perspective beyond celebrity appearances.",
+        "Conceived a world-leading Puma/Gulf Oil Top Fuel Bike in 2010; creates a sponsor-backed engineering-story angle for Yas activation."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced in provided searches; confirm before using a local-market angle.",
+        "Strongest bridge is Gulf Oil Drag Racing plus Goodwood 2021 - 2025 attendance, relevant to Yas motorsport hospitality.",
+        "Regional precedent not evidenced; compare speed-engineering showpiece model with Yas rather than claiming GCC activity."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: twelve-title drag-bike team and Puma engineering -> Yas can pilot a sprint-performance showcase or workshop around two-wheel innovation.",
+        "Wealth & Family Offices: Goodwood serial participant with Gulf Oil-backed racing story -> convene collector-sponsor families around motorsport IP, not balance-sheet wealth.",
+        "Luxury Tourism & Hospitality: Goodwood Festival continuity and rare Top Fuel Bike narrative -> replicate a paddock-access, engineering-demo experience for premium Yas visitors."
+      ],
+      "icebreakers": "Yas angle: You’ve made drag bikes feel like engineering theatre - what would make Yas work for that format? -> test activation fit; Paddock angle: Goodwood seems a constant for you -> connect this to an ADGM next step; Second-act angle: what keeps serious builders returning? -> learn hospitality cues; Second-act angle: From rider to principal, what changed your view of partners? -> sponsorship lesson",
+      "red_flags": "No sanctions/PEP, adverse media, litigation or register confirmation provided; Kruncher 404 is non-identification, not clearance - confirm identity before substantive claims.",
+      "footnote_1": "Hall of Fame source supports titles, records and Gulf Oil bike history.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Searches provided no direct UAE/ADGM evidence; treat bridge as unconfirmed."
+    },
+    "data_quality_flags": [
+      "Identity match is B in source CSV; confirm this Ian King before using in-room.",
+      "Kruncher returned 404/person not found; this is not adverse, but limits corroboration.",
+      "No verified personal net worth, AUM, revenue or primary financial source provided.",
+      "No LinkedIn, website or portrait URL provided.",
+      "No direct Abu Dhabi/UAE/ADGM link found in provided evidence.",
+      "No sanctions, adverse media, litigation or register checks evidenced.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Ian King",
+    "generated_at": "2026-07-06T18:42:06.038363+00:00",
+    "source_fanout": {
+      "query_person_name": "Ian King",
+      "query_company_name": "King Racing",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "12",
+      "final_selection": "SELECT",
+      "name": "Ian King",
+      "clean_name": "Ian King",
+      "firm": "King Racing / Puma Race Engines (Gulf Oil Drag Racing)",
+      "clean_company": "King Racing",
+      "role": "Team Principal / Founder, King Racing & Puma Race Engines",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "51",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: Milwaukee Aprilia RSV4. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Ian King",
+        "companyName": "King Racing",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Ian King",
+            "companyName": "King Racing",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Ian King",
+            "companyName": "King Racing",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Ian King",
+      "organization": "King Racing",
+      "role": "Team Principal / Founder, King Racing & Puma Race Engines",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Milwaukee Aprilia RSV4. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "12",
+      "Final Selection": "SELECT",
+      "Name": "Ian King",
+      "Clean Name": "Ian King",
+      "Firm": "King Racing / Puma Race Engines (Gulf Oil Drag Racing)",
+      "Clean Company": "King Racing",
+      "Role": "Team Principal / Founder, King Racing & Puma Race Engines",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "25",
+      "Selection Score": "51",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Notes": "Car: Milwaukee Aprilia RSV4. entrant+driver",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Ian King\" \"King Racing\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Ian King\" \"King Racing\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"King Racing\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ian King – British Drag Racing Hall of Fame",
+        "url": "https://britishdragracinghof.co.uk/ian-king-2",
+        "snippet": "**Ian King** is a record-breaking, multiple European Drag Racing champion. Ian has won twelve FIM European Championships – 10 as rider, two as Team Principal – plus two ACU British and one MCUI Irish Championships and has broken various track records and an FIM World Land Speed Record. He is the eighth member of the international MTC Engineering Top Fuel Bike 5-Second Club. Ian built his first custom motorcycle at age 13 and became a renowned, multi-award-winning constructor of custom road bikes. From the Street classes he progressed to the full competition FunnyBike class in the UK’s ACU series on a self-built turbo-methanol Suzuki before acquiring his first nitro project, a 2,700cc V8 nitro-injected Puma Top Fuel Bike in 1997. In 2010 Ian sold the multi-championship-winning ride and conceived an all-new, world-leading bike under the auspices of his company Puma Engineering and in conjunction with Gulf Oil International. In 2012 the Gulf Oil Drag Racing team secured the first of eight consecutive FIM European Top Fuel Bike Championships to date.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Ian King – British Drag Racing Hall of Fame",
+        "url": "https://britishdragracinghof.co.uk/ian-king-2",
+        "intent": "direct_abu_dhabi_link",
+        "text": "**Ian King** is a record-breaking, multiple European Drag Racing champion. Ian has won twelve FIM European Championships – 10 as rider, two as Team Principal – plus two ACU British and one MCUI Irish Championships and has broken various track records and an FIM World Land Speed Record. He is the eighth member of the international MTC Engineering Top Fuel Bike 5-Second Club. Ian built his first custom motorcycle at age 13 and became a renowned, multi-award-winning constructor of custom road bikes. From the Street classes he progressed to the full competition FunnyBike class in the UK’s ACU series on a self-built turbo-methanol Suzuki before acquiring his first nitro project, a 2,700cc V8 nitro-injected Puma Top Fuel Bike in 1997. In 2010 Ian sold the multi-championship-winning ride and conceived an all-new, world-leading bike under the auspices of his company Puma Engineering and in conjunction with Gulf Oil International. In 2012 the Gulf Oil Drag Racing team secured the first of eight consecutive FIM European Top Fuel Bike Championships to date."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "12",
+    "Final Selection": "SELECT",
+    "Name": "Ian King",
+    "Clean Name": "Ian King",
+    "Firm": "King Racing / Puma Race Engines (Gulf Oil Drag Racing)",
+    "Clean Company": "King Racing",
+    "Role": "Team Principal / Founder, King Racing & Puma Race Engines",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "51",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Notes": "Car: Milwaukee Aprilia RSV4. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

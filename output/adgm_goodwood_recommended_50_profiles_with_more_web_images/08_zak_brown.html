@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Individual Biography - Zak Brown</title>
+  <style>
+    :root { --page:#ffffff; --ink:#1f2937; --muted:#687284; --line:#dfe5ec; --soft:#f7f9fc; --blue:#1996e6; --blue-dark:#0878c7; --red:#c94545; --panel:#ffffff; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; background:#e9eef4; color:var(--ink); font-family:Arial, Helvetica, sans-serif; }
+    .slide { width:297mm; height:210mm; background:var(--page); border:1px solid #d7dde4; padding:8mm 10mm 14mm; position:relative; overflow:hidden; page-break-after:always; margin:16px auto; }
+    .header { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px; align-items:start; }
+    h1 { margin:0; color:#202936; font-size:22px; line-height:1.08; letter-spacing:2px; font-weight:900; text-transform:uppercase; }
+    .recommended { border:2px solid var(--blue); color:var(--blue-dark); border-radius:22px; padding:8px 16px 7px; font-size:10px; line-height:1; font-weight:900; letter-spacing:1.6px; text-transform:uppercase; white-space:nowrap; }
+    .subtitle { margin-top:10px; color:var(--muted); font-size:12px; line-height:1.28; max-width:690px; }
+    .subtitle strong { color:var(--blue-dark); font-weight:900; }
+    .section-title { margin-top:14px; display:flex; align-items:center; gap:10px; color:#242b36; font-size:15px; line-height:1; font-weight:900; letter-spacing:2.4px; text-transform:uppercase; }
+    .num { width:26px; height:26px; border:2px solid var(--blue); border-radius:50%; display:grid; place-items:center; color:var(--blue-dark); font-size:14px; font-weight:900; flex:0 0 auto; background:#fff; }
+    .profile-grid { margin-top:8px; display:grid; grid-template-columns:34mm minmax(0,1fr) 88mm; gap:10px; min-height:34mm; }
+    .photo { border:1.5px dashed #cfd6df; background:#f1f4f8; border-radius:6px; height:34mm; overflow:hidden; display:grid; place-items:center; text-align:center; color:#8c95a3; font-size:12px; font-weight:800; line-height:1.35; }
+    .photo img { width:100%; height:100%; object-fit:cover; display:block; }
+    .photo-placeholder { width:100%; height:100%; display:grid; place-items:center; text-align:center; }
+    .context-stack { display:grid; grid-template-rows:1fr 1fr; gap:10px; min-width:0; }
+    .box { border:1.5px solid var(--line); border-radius:5px; background:var(--panel); padding:10px 12px; min-width:0; overflow:hidden; }
+    .line-copy { font-size:12px; line-height:1.3; color:var(--muted); white-space:normal; }
+    .line-copy strong { color:#2b303a; font-weight:900; }
+    .line-copy em { color:#747d8c; font-style:italic; font-weight:700; }
+    sup { font-size:9px; vertical-align:super; line-height:0; }
+    .wealth-box { display:grid; grid-template-columns:37mm 1px minmax(0,1fr); gap:12px; align-items:center; min-width:0; }
+    .divider { height:26mm; background:var(--line); }
+    .wealth-value { color:var(--blue); font-size:18px; line-height:1.1; font-weight:900; white-space:normal; overflow-wrap:break-word; }
+    .wealth-label { margin-top:8px; color:#575f6b; font-size:11px; letter-spacing:1.6px; font-weight:900; text-transform:uppercase; }
+    .wealth-source-title { color:#68717e; font-size:11px; letter-spacing:1.4px; font-weight:900; text-transform:uppercase; margin-bottom:8px; }
+    .wealth-source-copy { color:#596371; font-size:11px; line-height:1.25; font-weight:700; font-style:italic; white-space:normal; }
+    .background-grid { margin-top:9px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+    .info-card { height:54mm; border:1.5px solid var(--line); border-radius:5px; padding:9px 10px 10px; overflow:hidden; background:#fff; }
+    .card-title { margin:0 0 7px; color:#303642; font-size:11.8px; line-height:1.2; font-weight:900; }
+    .info-card ul { margin:0 0 0 17px; padding:0; color:#747d8c; font-size:10.4px; line-height:1.32; font-weight:700; font-style:italic; }
+    .info-card li { padding-left:2px; margin-bottom:4px; white-space:normal; }
+    .engagement-grid { margin-top:9px; display:grid; grid-template-columns:minmax(0,1fr) 88mm; gap:12px; }
+    .engagement-box { height:26mm; border:1.5px solid var(--line); border-radius:5px; padding:10px 10px; overflow:hidden; }
+    .engagement-copy { color:#747d8c; font-size:11px; font-style:italic; font-weight:700; line-height:1.35; white-space:normal; }
+    .engagement-copy strong { color:#303642; font-style:normal; font-weight:900; margin-right:6px; }
+    .red-copy strong { color:var(--red); }
+    .footnotes { position:absolute; left:10mm; right:38mm; bottom:4mm; color:#8f98a7; font-size:7.5px; line-height:1.25; font-weight:700; max-height:18px; overflow:hidden; white-space:normal; }
+    .confidential { position:absolute; right:10mm; bottom:4mm; color:#b6bbc3; font-size:9px; letter-spacing:1.6px; font-weight:900; text-transform:uppercase; }
+    @media print { body{background:#fff;} @page{size:A4 landscape; margin:0;} .slide{margin:0; border:0;} }
+</style>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div>
+        <h1>Individual Biography - Zak Brown</h1>
+        <div class="subtitle"><strong>CEO, McLaren Racing; co-owner, United Autosports at McLaren Racing</strong>; estimated wealth ~$100 million (estimated).; Explore Abu Dhabi mobility, luxury automotive and Goodwood-linked partnership angles with McLaren.</div>
+      </div>
+      <div class="recommended">Recommended Brief</div>
+    </header>
+
+    <section>
+      <div class="section-title"><span class="num">1</span><span>Profile &amp; Meeting Context</span></div>
+      <div class="profile-grid">
+        <div class="photo"><img src="https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png" alt="Zak Brown headshot" /></div>
+        <div class="context-stack">
+          <div class="box"><div class="line-copy"><strong>Quick bio</strong> <em>CEO at McLaren Racing and Chairman at United Autosports, with a background in sports marketing and business leadership</em></div></div>
+          <div class="box"><div class="line-copy"><strong>Purpose of meeting<sup>1</sup></strong> <em>Explore Abu Dhabi mobility, luxury automotive and Goodwood-linked partnership angles with McLaren Racing.</em></div></div>
+        </div>
+        <div class="box wealth-box">
+          <div>
+            <div class="wealth-value">~$100 million (estimated).</div>
+            <div class="wealth-label">Total Net Worth<sup>2</sup></div>
+          </div>
+          <div class="divider"></div>
+          <div>
+            <div class="wealth-source-title">Source Of Wealth</div>
+            <div class="wealth-source-copy">~US$100 million (estimated).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><span class="num">2</span><span>Background &amp; Relevance</span></div>
+      <div class="background-grid">
+        <div class="info-card"><h2 class="card-title">Career highlights</h2><ul>
+          <li>04/2018: CEO, McLaren Racing; co-owner, United Autosports at McLaren Racing; current leadership scope.</li><li>Career: CEO at McLaren Racing with extensive sports marketing expertise</li><li>Career: 21 years in startups, Raised 246M, Worked during Exit</li>
+        </ul></div>
+        <div class="info-card"><h2 class="card-title">Personal life</h2><ul>
+          <li>Public profile: Year of birth listed as 1973; confirm before use.</li><li>Location: Public profile places him in Greater London, United Kingdom.</li><li>Interest: Car: Austin Seven Ulster. entrant+driver.</li>
+        </ul></div>
+        <div class="info-card"><h2 class="card-title">Investments &amp; Abu Dhabi Falcon Economy relevance</h2><ul>
+          <li>Motorsport &amp; Mobility: Link Goodwood passion to Yas innovation</li><li>Luxury Tourism: Explore curated automotive visitor experiences</li><li>Falcon Economy: Map practical sector collaboration</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><span class="num">3</span><span>Engagement Notes</span></div>
+      <div class="engagement-grid">
+        <div class="engagement-box"><div class="engagement-copy"><strong>Icebreakers</strong>Mobility: Could Abu Dhabi support a Goodwood-linked showcase?; Capital: Would ADGM help future Gulf partnerships?; Tourism: Which curated experiences would resonate most?</div></div>
+        <div class="engagement-box"><div class="engagement-copy red-copy"><strong>Red flags / Sanctions check<sup>3</sup></strong>No sanctions match returned; adverse-media and regulatory review still required.</div></div>
+      </div>
+    </section>
+
+    <div class="footnotes">1. Meeting objective inferred from ADGM, Goodwood and available profile context | 2. Wealth figure uses supplied source and should be verified before circulation | 3. Screening status is not definitive clearance; analyst review remains required</div>
+    <div class="confidential">Confidential</div>
+  </main>
+</body>
+</html>

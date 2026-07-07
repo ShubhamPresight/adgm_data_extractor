@@ -1,0 +1,114 @@
+{
+  "generated_for": "James Vowles",
+  "generated_at": "2026-07-06T18:43:17.336638+00:00",
+  "source_fanout": {
+    "query_person_name": "James Vowles",
+    "query_company_name": "Atlassian Williams Racing",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "38",
+    "final_selection": "SELECT",
+    "name": "James Vowles",
+    "clean_name": "James Vowles",
+    "firm": "Atlassian Williams Racing (Team Principal)",
+    "clean_company": "Atlassian Williams Racing",
+    "role": "F1 Team Principal (listed as driver in seed)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025, Goodwood FoS 2026",
+    "attendance_probability": "Tier 1 - confirmed / near-certain",
+    "identity_match": "B",
+    "selection_score": "43",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [],
+    "notes": "Car: Williams FW18. named driver at FoS",
+    "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "James Vowles",
+      "companyName": "Atlassian Williams Racing",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "James Vowles",
+          "companyName": "Atlassian Williams Racing",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "James Vowles",
+          "companyName": "Atlassian Williams Racing",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "James Vowles",
+    "organization": "Atlassian Williams Racing",
+    "role": "F1 Team Principal (listed as driver in seed)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025, Goodwood FoS 2026",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Williams FW18. named driver at FoS",
+    "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "38",
+    "Final Selection": "SELECT",
+    "Name": "James Vowles",
+    "Clean Name": "James Vowles",
+    "Firm": "Atlassian Williams Racing (Team Principal)",
+    "Clean Company": "Atlassian Williams Racing",
+    "Role": "F1 Team Principal (listed as driver in seed)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2024, Goodwood FoS 2025, Goodwood FoS 2026",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "B",
+    "Base Score": "15",
+    "Selection Score": "43",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "12",
+    "Notes": "Car: Williams FW18. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "generated_for": "Anthony Bamford",
+  "generated_at": "2026-07-06T18:42:47.029076+00:00",
+  "source_fanout": {
+    "query_person_name": "Anthony Bamford",
+    "query_company_name": "J.C. Bamford Excavators Ltd",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "27",
+    "final_selection": "SELECT",
+    "name": "Anthony Lord Bamford",
+    "clean_name": "Anthony Bamford",
+    "firm": "J.C. Bamford Excavators Ltd (JCB)",
+    "clean_company": "J.C. Bamford Excavators Ltd",
+    "role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 3 - plausible / propensity",
+    "identity_match": "B",
+    "selection_score": "46",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re..."
+    ],
+    "source_urls": [
+      "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love",
+      "https://www.superyachtfan.com/yacht/virginian/owner"
+    ],
+    "notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Anthony Bamford",
+      "companyName": "J.C. Bamford Excavators Ltd",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Anthony Bamford",
+          "companyName": "J.C. Bamford Excavators Ltd",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Anthony Bamford",
+          "companyName": "J.C. Bamford Excavators Ltd",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Anthony Bamford",
+    "organization": "J.C. Bamford Excavators Ltd",
+    "role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love",
+      "https://www.superyachtfan.com/yacht/virginian/owner"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re..."
+    ],
+    "notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "27",
+    "Final Selection": "SELECT",
+    "Name": "Anthony Lord Bamford",
+    "Clean Name": "Anthony Bamford",
+    "Firm": "J.C. Bamford Excavators Ltd (JCB)",
+    "Clean Company": "J.C. Bamford Excavators Ltd",
+    "Role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "22",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+    "Notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "9,450,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "12,001,500,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "9450000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "12001500000",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "profile_image_urls": {
+    "Shaun Lynn": "https://static.standard.co.uk/s3fs-public/thumbnails/image/2012/01/03/09/Shaun%20Lynn-415.jpg?auto=webp&crop=8%3A5%2Csmart&quality=75&width=960",
+    "Charles Henry Gordon-Lennox": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lord_March.JPG/250px-Lord_March.JPG",
+    "Nico Rosberg": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/nicorosberg_logo_coresignal_png",
+    "Zak Brown": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/zak-brown-46b168104_logo_linkedinapi_png",
+    "Jim Ratcliffe": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG/250px-Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG",
+    "Nick Mason": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Bugatti_35_B_-_Nick_Mason_15.08.1981.jpg/250px-Bugatti_35_B_-_Nick_Mason_15.08.1981.jpg",
+    "Max Girardo": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/maxgirardo_logo_linkedinapi_png",
+    "Joe Lewis": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/joe-lewis-b14ba73b_logo_linkedinapi_png",
+    "Andy Degiulio": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png",
+    "Rob Dickinson": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png",
+    "James Turner": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/jtfuelhead_logo_linkedinapi_png",
+    "Harold Goddijn": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/haroldgoddijn_logo_coresignal_png",
+    "Leonard Blavatnik": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Len_Blavatnik.png/250px-Len_Blavatnik.png",
+    "Stefan Johansson": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+    "William Medcalf": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+    "Brian Souter": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Brian_Souter_on_New_Routemaster_%28cropped%29_%28cropped%29.jpg/250px-Brian_Souter_on_New_Routemaster_%28cropped%29_%28cropped%29.jpg",
+    "Michael Platt": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/michael-platt-a95864a3_logo_linkedinapi_png",
+    "James Vowles": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/James_Vowles_at_Goodwood_FOS.png/250px-James_Vowles_at_Goodwood_FOS.png",
+    "Lawrence Stroll": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lawrence_Stroll_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7965%29.jpg/250px-Lawrence_Stroll_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7965%29.jpg",
+    "Ross Mason": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/ross-mason_logo_coresignal_png",
+    "Keith Mills": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Keith_Mills_in_London_2010-07.jpg/250px-Keith_Mills_in_London_2010-07.jpg",
+    "Adam Wethered": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png",
+    "Daniel Pinto": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png"
+  },
+  "wealth_overrides": {
+    "Ian King": {
+      "organization": "King Racing",
+      "label": "GBP 0.8-2.0m",
+      "basis": "estimated personal wealth range"
+    },
+    "Jim Marsden": {
+      "organization": "Gigglepin 4x4 Ltd",
+      "label": "GBP 0.5-1.5m",
+      "basis": "estimated personal wealth range"
+    },
+    "Joe Macari": {
+      "organization": "Joe Macari Performance Cars",
+      "label": "GBP 25-75m",
+      "basis": "estimated personal wealth range"
+    },
+    "Max Girardo": {
+      "organization": "Girardo & Co",
+      "label": "GBP 6-18m",
+      "basis": "estimated personal wealth range"
+    },
+    "Andy Degiulio": {
+      "organization": "A.J.D Off Road Ltd",
+      "label": "GBP 0.3-1.0m",
+      "basis": "estimated personal wealth range"
+    },
+    "Rob Dickinson": {
+      "organization": "Singer Vehicle Design",
+      "label": "USD 15-60m",
+      "basis": "estimated personal wealth range"
+    },
+    "Henrik Lindberg": {
+      "organization": "LINDBERG",
+      "label": "DKK 1.3-2.0bn (~USD 190-290m)",
+      "basis": "estimated wealth/AUM range"
+    },
+    "James Turner": {
+      "organization": "Sports Purpose Limited",
+      "label": "GBP 2-6m",
+      "basis": "estimated personal wealth range"
+    },
+    "Sammy Miller": {
+      "organization": "Sammy Miller Motorcycle Museum",
+      "label": "GBP 2-8m personal (collection GBP 15-35m held in trust)",
+      "basis": "estimated personal wealth range plus trust-held collection range"
+    },
+    "Lukas Hüni": {
+      "organization": "Lukas Hüni AG",
+      "label": "CHF 25-75m",
+      "basis": "estimated personal wealth range"
+    },
+    "Stefan Johansson": {
+      "organization": "H3 Products, Inc",
+      "label": "USD 5-15m",
+      "basis": "estimated personal wealth range"
+    },
+    "William Medcalf": {
+      "organization": "Vintage Bentley",
+      "label": "GBP 4-12m",
+      "basis": "estimated personal wealth range"
+    },
+    "Patrick Blakeney-Edwards": {
+      "organization": "Blakeney Motorsport",
+      "label": "GBP 3.0-5.5m",
+      "basis": "estimated personal wealth range"
+    },
+    "James Vowles": {
+      "organization": "Atlassian Williams Racing",
+      "label": "Not publicly disclosed (Williams team valuation: USD 2.14bn)",
+      "basis": "team valuation only - not personal wealth"
+    }
+  }
+}

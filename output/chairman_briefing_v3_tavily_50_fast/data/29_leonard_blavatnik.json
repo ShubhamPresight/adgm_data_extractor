@@ -1,0 +1,303 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Leonard Blavatnik"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "sports media as investable infrastructure via DAZN",
+        "content-IP value creation via Warner Music",
+        "ADGM as regional holding and co-investment platform for Access Industries"
+      ],
+      "chairman_hook": "“Access has turned content and live sport into investable platforms; Abu Dhabi is building the same convergence around capital, events and media.”",
+      "business_opportunity": "Position ADGM as the regulated Abu Dhabi platform for Access regional co-investments in sports media, content IP and event monetisation around Yas/F1-type assets.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE/ADGM link is evidenced in the supplied sources; strongest bridge is Bloomberg’s DAZN/PIF signal as a Gulf sports-media capital precedent.",
+      "latest_or_historical_signal": "Bloomberg cites DAZN valuation inputs including Foxtel shares in 2024 and a PIF investment in February 2025; useful regional proof point for sports-media capital.",
+      "research_gaps_that_matter": [
+        "Confirm any Access Industries or Blavatnik direct UAE/ADGM relationships before using a local-relationship opening.",
+        "Confirm current sanctions, adverse media, litigation and register position; supplied data does not evidence clearance.",
+        "Confirm whether attendance is real: input marks Tier 4 speculative and no confirmed catchment visit.",
+        "Verify any current personal net-worth estimate at source level; supplied financial metric is portfolio/AUM-like, not personal wealth."
+      ]
+    },
+    "bio_information": {
+      "name": "Leonard Blavatnik",
+      "primary_role": "Founder & Chairman",
+      "organization": "Access Industries",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Len_Blavatnik.png/250px-Len_Blavatnik.png\" alt=\"Leonard Blavatnik headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Access can connect Abu Dhabi capital with sports media, music/content",
+      "quick_bio": "Founder-chairman of Access Industries, a New York private holding company with a $35B+ global portfolio across music, media, chemicals, real estate and venture; best meeting angle is platform-building, not biography.",
+      "purpose_of_meeting": "Test whether Access would use Abu Dhabi/ADGM as a regional platform for sports media, content IP and private-capital co-investment.",
+      "source_of_wealth": "Access Industries holdings across music, media, chemicals, real estate and venture, with major Warner Music and DAZN positions.",
+      "career_highlights": [
+        "Founded Access Industries in 1986; Access describes a $35B+ portfolio, giving ADGM a multi-sector private-capital platform conversation.",
+        "Bought Warner Music for $3.3B in 2011; Access says its 2020 Nasdaq listing valued it at $15B, a content-IP turnaround hook.",
+        "Bloomberg says Access owns a majority of DAZN and cites a February 2025 PIF investment, creating a Gulf sports-media precedent."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE/ADGM link is evidenced in supplied sources; avoid claiming local history.",
+        "Strongest regional bridge: Bloomberg cites DAZN valuation using a PIF investment in February 2025.",
+        "Input notes London-resident investor and Odessa II yacht; no confirmed catchment visit, so attendance remains speculative."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: majority-owned DAZN and PIF-backed sports-streaming precedent -> test Yas/F1 fan monetisation and rights-tech from Abu Dhabi.",
+        "Wealth & Family Offices: Access’ $35B+ global private portfolio -> ADGM can offer regional holding and co-investment architecture for media and venture.",
+        "Luxury Tourism & Hospitality: input notes 74m Odessa II and Med-based superyacht -> test Abu Dhabi marina/events hospitality pull, not assume visit history."
+      ],
+      "icebreakers": "Yas angle: “DAZN makes live sport a capital platform -> connect this to an ADGM next step; Paddock angle: how would you monetise a Grand Prix week beyond broadcast?” -> frame Yas as rights-tech testbed; Paddock angle: “Your PIF/DAZN signal suggests Gulf appetite for sports media is real.” -> ask what Abu Dhabi must add; Second-act angle: “Warner Music was a contrarian content-IP win.” -> pivot to Abu Dhabi as long-duration IP capital",
+      "red_flags": "No sanctions/adverse-media/litigation/register clearance evidenced in supplied data; Kruncher 404 and no OpenSanctions result should be treated as unresolved, not cleared.",
+      "footnote_1": "Access website: private holding company, $35B+ portfolio and Warner Music valuation.",
+      "footnote_2": "Bloomberg snippet: DAZN majority, Foxtel transaction and PIF investment valuation inputs.",
+      "footnote_3": "CSV input: Odessa II note, no confirmed catchment visit and Tier 4 speculative attendance."
+    },
+    "data_quality_flags": [
+      "No direct Abu Dhabi, UAE or ADGM link found in supplied evidence.",
+      "Kruncher returned 404; do not treat as negative diligence or identity clearance.",
+      "Financial inputs describe Access portfolio/AUM-like scale, not verified personal net worth.",
+      "Nationality not explicitly evidenced in supplied data, so left null.",
+      "Portrait URL not provided."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Leonard Blavatnik",
+    "generated_at": "2026-07-06T18:42:51.021389+00:00",
+    "source_fanout": {
+      "query_person_name": "Leonard Blavatnik",
+      "query_company_name": "Access Industries",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "29",
+      "final_selection": "SELECT",
+      "name": "Sir Leonard Blavatnik",
+      "clean_name": "Leonard Blavatnik",
+      "firm": "Access Industries",
+      "clean_company": "Access Industries",
+      "role": "Founder & Chairman, Access Industries (investor)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.forbes.com/profile/len-blavatnik/",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Access Industries — global privately held investment group (music, media, che...",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/profile/len-blavatnik/"
+      ],
+      "source_urls": [
+        "https://www.forbes.com/profile/len-blavatnik/"
+      ],
+      "notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Leonard Blavatnik",
+        "companyName": "Access Industries",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Leonard Blavatnik",
+            "companyName": "Access Industries",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Leonard Blavatnik",
+            "companyName": "Access Industries",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Leonard Blavatnik",
+      "organization": "Access Industries",
+      "role": "Founder & Chairman, Access Industries (investor)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.forbes.com/profile/len-blavatnik/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/profile/len-blavatnik/"
+      ],
+      "notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "29",
+      "Final Selection": "SELECT",
+      "Name": "Sir Leonard Blavatnik",
+      "Clean Name": "Leonard Blavatnik",
+      "Firm": "Access Industries",
+      "Clean Company": "Access Industries",
+      "Role": "Founder & Chairman, Access Industries (investor)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "21",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.forbes.com/profile/len-blavatnik/",
+      "Goodwood Evidence #": "5",
+      "Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+      "Notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "Access Industries — global privately held investment group (music, media, che...",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://www.forbes.com/profile/len-blavatnik/",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified Metric Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Leonard Blavatnik\" \"Access Industries\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Access Industries\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Leonard Blavatnik\" \"Access Industries\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Leonard Blavatnik\" \"Access Industries\" history founder ownership investment sponsorship"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Access Industries - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Access_Industries",
+        "snippet": "# Access Industries. | Subsidiaries | * Warner Music Group (72%) * Access Entertainment * DAZN Group |. **Access Industries, Inc.** is a United States–based privately held multinational investment company which was founded in 1986 by businessman Leonard \"Len\" Blavatnik. The group invests in the United States, Europe, Israel, and Latin America. Access Industries has stakes in companies including Warner Music Group, LyondellBasell, DAZN, Calpine Corporation, A24, Deezer, and Spotter. Len Blavatnik founded Access Industries in 1986 as an investment company. In 1997, Access acquired a 40% stake in the Russian oil company TNK. In 2013, Rosneft acquired TNK-BP for $55 billion, with Access Industries selling its stake and Blavatnik collecting US$7 billion for his share of the oil venture. In 2007, Access Industries purchased a majority stake in the sports media company Perform Group. As of 2010, Access retained ownership in companies such as Icon Film Distribution UK, Perform Group, Top Up TV, Amedia, RGE Group, and Warner Music Group (WMG).",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Bloomberg Billionaires Index",
+        "url": "https://www.bloomberg.com/billionaires/profiles/leonard-blavatnik",
+        "snippet": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support. Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world. Through Access he also owns London-based sports media company DAZN and one-fifth of LyondellBasell, the world's largest producer of polymer compounds. He acquired the company for $3.3 billion in 2011 and listed it on the Nasdaq exchange in 2020 at a $15 billion valuation. He holds his investments, public and private, through Access Industries, a New York-based company he created in 1986. He also owns a majority stake in DAZN, a global live sports streaming platform, which is valued based on two transactions: DAZN's purchase of Foxtel in exchange for shares in 2024 and the PIF's investment in February 2025.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Access Industries: Home",
+        "url": "https://www.accessindustries.com",
+        "snippet": "### Access Industries is a private holding company and global investment firm based in New York. Founded by Len Blavatnik, Access identifies companies with strong business models and management teams, and optimizes their value through financial backing and expertise. ### Our business by numbers. Our holdings are diverse and global. Our investment portfolio is valued at more than $35 billion and spans a range of sectors. In a dramatic turnaround for the music business, the record company was valued at $15 billion on its first day of trading, quadruple the $3.3 billion value when Blavatnik bought the company in 2011, which was widely seen as a contrarian bet at the time. Founded in 1986, Access Industries is one of the world’s most diverse and successful investment companies. Founded in 1986, by businessman and philanthropist Len Blavatnik, Access identifies companies with strong business models and management teams, and optimizes their value through financial backing and expertise.",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "Foreign Policy - If Saudi Arabia, Qatar, and the UAE...",
+        "url": "https://www.facebook.com/foreign.policy.magazine/posts/if-saudi-arabia-qatar-and-the-uae-become-critical-partners-with-the-biggest-amer/1301928041798824",
+        "snippet": "## Foreign Policy's Post. ### **Foreign Policy**. If Saudi Arabia, Qatar, and the UAE become critical partners with the biggest American AI companies, it is a lock that the U.S. will guarantee their security, writes columnist Steven A. For the Gulf States, Investment in AI Is Partly About U.S. Protection. '%3E%3Cpath d='M15.9972 7.9996c0 4.418-3.5815 7.9996-7.9996 7.9996-4.418 0-7.9996-3.5816-7.9996-7.9996S3.5796 0 7.9976 0c4.4181 0 7.9996 3.5815 7.9996 7.9996Z' fill='url(%23paint0_linear_15251_63610)'/%3E%3Cpath d='M15.9973 7.9992c0 4.4178-3.5811 7.9992-7.9987 7.9992C3.5811 15.9984 0 12.417 0 7.9992S3.5811 0 7.9986 0c4.4176 0 7.9987 3.5814 7.9987 7.9992Z' fill='url(%23paint1_radial_15251_63610)'/%3E%3Cpath d='M15.9972 7.9996c0 4.418-3.5815 7.9996-7.9996 7.9996-4.418 0-7.9996-3.5816-7.9996-7.9996S3.5796 0 7.9976 0c4.4181 0 7.9996 3.5815 7.9996 7.9996Z' fill='url(%23paint2_radial_15251_63610)' fill-opacity='.8'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M5.6144 10.8866c.159-1.8461 1.127-2.887 2.382-2.887 1.2551 0 2.2231 1.0418 2.3822 2.887.1591 1.8461-.7342 3.1127-2.3821 3.1127-1.648 0-2.5412-1.2666-2.3821-3.1127Z' fill='%234B280E'/%3E%3Cellipse cx='11.1978' cy='5.6997' rx='1.3999' ry='1.6999' fill='%231C1C1D'/%3E%3Cellipse cx='4.7979' cy='5.6997' rx='1.3999' ry='1.6999' fill='%231C1C1D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.3528 3.166a1.4744 1.4744 0 0 0-1.8591-.3279.4.4 0 1 1-.3976-.6941c.9527-.5457 2.1592-.333 2.8678.5056a.4.4 0 0 1-.6111.5163ZM5.4998 2.8381a1.4744 1.4744 0 0 0-1.859.3278.4.4 0 0 1-.6111-.5162c.7085-.8387 1.915-1.0514 2.8677-.5057a.4.4 0 0 1-.3976.6941Z' fill='%23E0761A'/%3E%3C/g%3E%3Cdefs%3E%3CradialGradient id='paint1_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='matrix(0 7.9992 -7.99863 0 7.9986 7.9992)'%3E%3Cstop offset='.5637' stop-color='%23FF5758' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23FF5758' stop-opacity='.1'/%3E%3C/radialGradient%3E%3CradialGradient id='paint2_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(45 -4.5262 10.9226) scale(10.1818)'%3E%3Cstop stop-color='%23FFF287'/%3E%3Cstop offset='1' stop-color='%23FFF287' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='paint0_linear_15251_63610' x1='2.3979' y1='2.3999' x2='13.5973' y2='13.5993' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23FFF287'/%3E%3Cstop offset='1' stop-color='%23F68628'/%3E%3C/linearGradient%3E%3CclipPath id='clip0_15251_63610'%3E%3Cpath fill='%23fff' d='M-.002 0h15.9992v15.9992H-.002z'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E).",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Access Industries - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Access_Industries",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Access Industries. | Subsidiaries | * Warner Music Group (72%) * Access Entertainment * DAZN Group |. **Access Industries, Inc.** is a United States–based privately held multinational investment company which was founded in 1986 by businessman Leonard \"Len\" Blavatnik. The group invests in the United States, Europe, Israel, and Latin America. Access Industries has stakes in companies including Warner Music Group, LyondellBasell, DAZN, Calpine Corporation, A24, Deezer, and Spotter. Len Blavatnik founded Access Industries in 1986 as an investment company. In 1997, Access acquired a 40% stake in the Russian oil company TNK. In 2013, Rosneft acquired TNK-BP for $55 billion, with Access Industries selling its stake and Blavatnik collecting US$7 billion for his share of the oil venture. In 2007, Access Industries purchased a majority stake in the sports media company Perform Group. As of 2010, Access retained ownership in companies such as Icon Film Distribution UK, Perform Group, Top Up TV, Amedia, RGE Group, and Warner Music Group (WMG)."
+      },
+      {
+        "title": "Bloomberg Billionaires Index",
+        "url": "https://www.bloomberg.com/billionaires/profiles/leonard-blavatnik",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Bloomberg the Company & Its Products The Company & its ProductsBloomberg Terminal Demo RequestBloomberg Anywhere Remote Login Bloomberg Anywhere LoginBloomberg Customer Support Customer Support. Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world. Through Access he also owns London-based sports media company DAZN and one-fifth of LyondellBasell, the world's largest producer of polymer compounds. He acquired the company for $3.3 billion in 2011 and listed it on the Nasdaq exchange in 2020 at a $15 billion valuation. He holds his investments, public and private, through Access Industries, a New York-based company he created in 1986. He also owns a majority stake in DAZN, a global live sports streaming platform, which is valued based on two transactions: DAZN's purchase of Foxtel in exchange for shares in 2024 and the PIF's investment in February 2025."
+      },
+      {
+        "title": "Access Industries: Home",
+        "url": "https://www.accessindustries.com",
+        "intent": "regional_precedent",
+        "text": "### Access Industries is a private holding company and global investment firm based in New York. Founded by Len Blavatnik, Access identifies companies with strong business models and management teams, and optimizes their value through financial backing and expertise. ### Our business by numbers. Our holdings are diverse and global. Our investment portfolio is valued at more than $35 billion and spans a range of sectors. In a dramatic turnaround for the music business, the record company was valued at $15 billion on its first day of trading, quadruple the $3.3 billion value when Blavatnik bought the company in 2011, which was widely seen as a contrarian bet at the time. Founded in 1986, Access Industries is one of the world’s most diverse and successful investment companies. Founded in 1986, by businessman and philanthropist Len Blavatnik, Access identifies companies with strong business models and management teams, and optimizes their value through financial backing and expertise."
+      },
+      {
+        "title": "Foreign Policy - If Saudi Arabia, Qatar, and the UAE...",
+        "url": "https://www.facebook.com/foreign.policy.magazine/posts/if-saudi-arabia-qatar-and-the-uae-become-critical-partners-with-the-biggest-amer/1301928041798824",
+        "intent": "regional_precedent",
+        "text": "## Foreign Policy's Post. ### **Foreign Policy**. If Saudi Arabia, Qatar, and the UAE become critical partners with the biggest American AI companies, it is a lock that the U.S. will guarantee their security, writes columnist Steven A. For the Gulf States, Investment in AI Is Partly About U.S. Protection. '%3E%3Cpath d='M15.9972 7.9996c0 4.418-3.5815 7.9996-7.9996 7.9996-4.418 0-7.9996-3.5816-7.9996-7.9996S3.5796 0 7.9976 0c4.4181 0 7.9996 3.5815 7.9996 7.9996Z' fill='url(%23paint0_linear_15251_63610)'/%3E%3Cpath d='M15.9973 7.9992c0 4.4178-3.5811 7.9992-7.9987 7.9992C3.5811 15.9984 0 12.417 0 7.9992S3.5811 0 7.9986 0c4.4176 0 7.9987 3.5814 7.9987 7.9992Z' fill='url(%23paint1_radial_15251_63610)'/%3E%3Cpath d='M15.9972 7.9996c0 4.418-3.5815 7.9996-7.9996 7.9996-4.418 0-7.9996-3.5816-7.9996-7.9996S3.5796 0 7.9976 0c4.4181 0 7.9996 3.5815 7.9996 7.9996Z' fill='url(%23paint2_radial_15251_63610)' fill-opacity='.8'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M5.6144 10.8866c.159-1.8461 1.127-2.887 2.382-2.887 1.2551 0 2.2231 1.0418 2.3822 2.887.1591 1.8461-.7342 3.1127-2.3821 3.1127-1.648 0-2.5412-1.2666-2.3821-3.1127Z' fill='%234B280E'/%3E%3Cellipse cx='11.1978' cy='5.6997' rx='1.3999' ry='1.6999' fill='%231C1C1D'/%3E%3Cellipse cx='4.7979' cy='5.6997' rx='1.3999' ry='1.6999' fill='%231C1C1D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.3528 3.166a1.4744 1.4744 0 0 0-1.8591-.3279.4.4 0 1 1-.3976-.6941c.9527-.5457 2.1592-.333 2.8678.5056a.4.4 0 0 1-.6111.5163ZM5.4998 2.8381a1.4744 1.4744 0 0 0-1.859.3278.4.4 0 0 1-.6111-.5162c.7085-.8387 1.915-1.0514 2.8677-.5057a.4.4 0 0 1-.3976.6941Z' fill='%23E0761A'/%3E%3C/g%3E%3Cdefs%3E%3CradialGradient id='paint1_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='matrix(0 7.9992 -7.99863 0 7.9986 7.9992)'%3E%3Cstop offset='.5637' stop-color='%23FF5758' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23FF5758' stop-opacity='.1'/%3E%3C/radialGradient%3E%3CradialGradient id='paint2_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(45 -4.5262 10.9226) scale(10.1818)'%3E%3Cstop stop-color='%23FFF287'/%3E%3Cstop offset='1' stop-color='%23FFF287' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='paint0_linear_15251_63610' x1='2.3979' y1='2.3999' x2='13.5973' y2='13.5993' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23FFF287'/%3E%3Cstop offset='1' stop-color='%23F68628'/%3E%3C/linearGradient%3E%3Cc"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "29",
+    "Final Selection": "SELECT",
+    "Name": "Sir Leonard Blavatnik",
+    "Clean Name": "Leonard Blavatnik",
+    "Firm": "Access Industries",
+    "Clean Company": "Access Industries",
+    "Role": "Founder & Chairman, Access Industries (investor)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Access Industries — global privately held investment group (music, media, chemicals, real estate, venture)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.forbes.com/profile/len-blavatnik/",
+    "Goodwood Evidence #": "5",
+    "Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+    "Notes": "yacht: Odessa II (74m Nobiskrug, motor); London-resident investor (Access Industries), very large net worth. Med-based superyacht; no confirmed catchment visit - broad UK-elite net, inference, grade C.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Access Industries — global privately held investment group (music, media, che...",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.forbes.com/profile/len-blavatnik/",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "https://www.forbes.com/profile/len-blavatnik/",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

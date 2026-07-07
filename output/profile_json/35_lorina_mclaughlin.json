@@ -1,0 +1,134 @@
+{
+  "generated_for": "Lorina McLaughlin",
+  "generated_at": "2026-07-06T18:43:05.884545+00:00",
+  "source_fanout": {
+    "query_person_name": "Lorina McLaughlin",
+    "query_company_name": "THE FORCE",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "35",
+    "final_selection": "SELECT",
+    "name": "Lorina McLaughlin",
+    "clean_name": "Lorina McLaughlin",
+    "firm": "THE FORCE (historic F1 collection, with husband David McLaughlin)",
+    "clean_company": "THE FORCE",
+    "role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "44",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "hagerty.co.uk; classicgp-assen.com",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher...",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "hagerty.co.uk",
+      "classicgp-assen.com"
+    ],
+    "source_urls": [
+      "hagerty.co.uk",
+      "classicgp-assen.com"
+    ],
+    "notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Lorina McLaughlin",
+      "companyName": "THE FORCE",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Lorina McLaughlin",
+          "companyName": "THE FORCE",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Lorina McLaughlin",
+          "companyName": "THE FORCE",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Lorina McLaughlin",
+    "organization": "THE FORCE",
+    "role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "financial_metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "hagerty.co.uk",
+      "classicgp-assen.com"
+    ],
+    "verified_metric_source_urls": [
+      "hagerty.co.uk",
+      "classicgp-assen.com"
+    ],
+    "notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "35",
+    "Final Selection": "SELECT",
+    "Name": "Lorina McLaughlin",
+    "Clean Name": "Lorina McLaughlin",
+    "Firm": "THE FORCE (historic F1 collection, with husband David McLaughlin)",
+    "Clean Company": "THE FORCE",
+    "Role": "Owner/collector, historic Formula 1 cars (THE FORCE)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "12",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher Benetton B192)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "hagerty.co.uk; classicgp-assen.com",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "hagerty.co.uk; classicgp-assen.com",
+    "Notes": "Car: Arrows A10-3 Megatron. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI — owns a stable of multi-million-value historic F1 cars (e.g. Schumacher...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "hagerty.co.uk; classicgp-assen.com",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "hagerty.co.uk; classicgp-assen.com",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

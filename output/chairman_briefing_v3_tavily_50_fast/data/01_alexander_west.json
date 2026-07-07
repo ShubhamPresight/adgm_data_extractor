@@ -1,0 +1,322 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Alexander West"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "ADGM family-office corridor",
+        "Yas/Goodwood motorsport investor programming",
+        "Asia-to-GCC private capital connectivity"
+      ],
+      "chairman_hook": "“Your profile sits at an unusual intersection: Hong Kong capital allocation and serious motorsport ownership. Abu Dhabi can make that intersection useful through ADGM and Yas.”",
+      "business_opportunity": "Position ADGM as a GCC platform for Hong Kong-linked family-office and hedge-fund principals, paired with invitation-only Yas/Abu Dhabi GP investor programming.",
+      "uae_abu_dhabi_bridge": "No direct UAE, Abu Dhabi or ADGM link is evidenced in the provided results; strongest bridge is Garage 59/Ferrari motorsport plus Goodwood attendance into Yas Marina, and Hong Kong family-office experience into ADGM.",
+      "latest_or_historical_signal": "Most useful signal is historical: WealthBriefingAsia reported West as co-managing a Joseph Tsai-linked Hong Kong family office; that makes ADGM family-office infrastructure a relevant conversation if current status is confirmed.",
+      "research_gaps_that_matter": [
+        "Confirm any prior Abu Dhabi, Yas Marina, UAE investor or ADGM touchpoints before implying an existing regional relationship.",
+        "Confirm current Blue Pool Capital role, AUM and regulatory footprint; 2021 portfolio data is not personal net worth and source-level verification is flagged.",
+        "Confirm Garage 59 ownership/current involvement and Ferrari 499P M entrant-driver note before using motorsport as the main meeting opener.",
+        "Run sanctions, adverse media, litigation and regulatory-register checks; provided fields do not evidence clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Alexander West",
+      "primary_role": "Founder / CIO, Blue Pool Capital",
+      "organization": "Blue Pool Capital; Garage 59",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: Blue Pool Capital (hedge fund) ~$1.39B portfolio)",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "High-priority Goodwood probable",
+      "quick_bio": "Hong Kong-based founder/CIO of Blue Pool Capital, with reported 2021 portfolio value of ~$1.39B, and co-owner of Garage 59; Goodwood repeat-probable attendee with Ferrari 499P M note.",
+      "purpose_of_meeting": "Test whether his Hong Kong capital network and motorsport platform fit ADGM family-office outreach and Abu Dhabi/Yas investor programming.",
+      "source_of_wealth": "Private capital career: Blue Pool Capital founder/CIO; no verified personal wealth estimate in provided sources.",
+      "career_highlights": [
+        "Built Blue Pool Capital from Hong Kong; evidence cites Asia ex-Japan long/short and special situations - useful for ADGM’s Asia-to-GCC capital corridor pitch.",
+        "Reported co-manager of a Joseph Tsai-linked family office launch; gives Chairman a governance, relocation and ADGM structuring conversation.",
+        "Co-owner of Garage 59 and noted Ferrari 499P M entrant/driver; motorsport passion can connect capital with Yas track experiences."
+      ],
+      "personal_life": [
+        "No direct UAE/Abu Dhabi or ADGM link evidenced in provided search results; confirm before using a regional relationship angle.",
+        "Serial Goodwood evidence and Garage 59 ownership create a credible Yas Marina conversation, but not proof of prior Abu Dhabi activity.",
+        "Hong Kong base and family-office reporting make ADGM’s family-office platform the strongest capital-market bridge."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Garage 59 co-owner plus Ferrari 499P M entrant/driver note -> curate Yas/Goodwood-style investor track programming for capital principals.",
+        "Wealth & Family Offices: Blue Pool Capital Hong Kong founder/CIO; Tsai family-office co-management report -> position ADGM as GCC base for Asian family-office capital.",
+        "Luxury Tourism & Hospitality: repeat Goodwood probability and collector/racing profile -> invite to Abu Dhabi GP/Yas experiences tied to cultural hospitality itineraries."
+      ],
+      "icebreakers": "Yas angle: “Your Garage 59/Ferrari note stood out - how would you design a capital-principal track weekend at Yas?” -> test investor-motorsport format; Paddock angle: “Goodwood seems to be a recurring platform for you.” -> invite Abu Dhabi GP follow-up; Second-act angle: “Hong Kong family offices are professionalizing fast.” -> open ADGM structuring dialogue",
+      "red_flags": "Sanctions/PEP not evidenced in provided fields; adverse media, litigation and regulatory-register status not independently checked; Kruncher no match is not clearance.",
+      "footnote_1": "Insider Monkey/CSV cite Blue Pool role and ~$1.39B 2021 portfolio; verification still needed.",
+      "footnote_2": "WealthBriefingAsia reports Tsai family-office co-management; confirm current mandate before raising.",
+      "footnote_3": "CSV notes Goodwood attendance and Ferrari 499P M; direct Abu Dhabi link not evidenced."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404/person not found; do not treat as negative evidence or identity clearance.",
+      "LinkedIn and official website are missing in the provided profile; current role and ownership should be confirmed.",
+      "AUM/portfolio value is a firm metric, not Alexander West’s personal net worth.",
+      "No direct Abu Dhabi, UAE or ADGM link found in provided web evidence.",
+      "Financial metric retained from workbook/Insider Monkey and explicitly marked as needing source-level verification."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Alexander West",
+    "generated_at": "2026-07-06T18:41:11.070827+00:00",
+    "source_fanout": {
+      "query_person_name": "Alexander West",
+      "query_company_name": "Blue Pool Capital",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "1",
+      "final_selection": "SELECT",
+      "name": "Alexander West",
+      "clean_name": "Alexander West",
+      "firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+      "clean_company": "Blue Pool Capital",
+      "role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "A",
+      "selection_score": "71",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_West",
+        "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+      ],
+      "notes": "Car: Ferrari 499P M. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Alexander West",
+        "companyName": "Blue Pool Capital",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Alexander West",
+            "companyName": "Blue Pool Capital",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Alexander West",
+            "companyName": "Blue Pool Capital",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Alexander West",
+      "organization": "Blue Pool Capital",
+      "role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_West",
+        "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126"
+      ],
+      "notes": "Car: Ferrari 499P M. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "1",
+      "Final Selection": "SELECT",
+      "Name": "Alexander West",
+      "Clean Name": "Alexander West",
+      "Firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+      "Clean Company": "Blue Pool Capital",
+      "Role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "A",
+      "Base Score": "29",
+      "Selection Score": "71",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://en.wikipedia.org/wiki/Alexander_West | https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+      "Notes": "Car: Ferrari 499P M. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "1,390,000,000",
+      "AUM Currency": "USD",
+      "AUM USD Approx": "1,390,000,000",
+      "Financial As-of / Date": "2021",
+      "Financial Scale Display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "1390000000",
+      "Verified AUM / AUA Currency": "USD",
+      "Verified AUM / AUA USD Approx": "1390000000",
+      "Verified Metric As-of Date": "2021",
+      "Verified Metric Source URLs": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Alexander West\" \"Blue Pool Capital\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Alexander West\" \"Blue Pool Capital\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Alexander West\" \"Blue Pool Capital\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Blue Pool Capital\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Alexander West - Crunchbase Person Profile",
+        "url": "https://www.crunchbase.com/person/alexander-west-f6ae",
+        "snippet": "Alexander West is a Founder and Managing Partner, Chief Investment Officer at Blue Pool Capital company.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Alexander West - Blue Pool Capital - 2026 13F Holdings, Performance, and AUM - Insider Monkey",
+        "url": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+        "snippet": "Our #1 AI Stock Pick — 33% OFF: $9.99 (was $14.99)  Monthly picks · Ad-free browsing · 30-day money back guarantee. Our #1 AI Stock Pick — 33% OFF: $9.99 (was $14.99)  Monthly picks · Ad-free browsing. # Hedge Fund - Blue Pool Capital. Blue Pool Capital, founded in 2004 and headquartered in Hong Kong, operates as a hedge fund manager specializing in various investment strategies, with a primary focus on Asia ex-Japan long/short equity and special situations. **Alexander West** serves as the founder, managing partner, and chief investment officer of Blue Pool Capital, a prominent hedge fund headquartered in Hong Kong. As of Q3 2021, the fund boasts a substantial portfolio valued at $1.39 billion, with strategic investments primarily concentrated in sectors such as healthcare, information technology, finance, consumer discretionary, and communications. His tenure at Investor AB continued until 2000, following which he ventured into founding Blue Pool Capital in 2004, marking the inception of a successful and influential career in hedge fund management. | Fund Name: | Blue Pool Capital |.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Blue Pool Capital: Funding, Team & Investors | Startup Intros",
+        "url": "https://startupintros.com/orgs/blue-pool-capital",
+        "snippet": "Blue Pool Capital was founded in 2003 by Alexander West (Founder and Managing Partner, Chief Investment Officer). Blue Pool Capital was founded in 2003 by Alexander West (Founder and Managing Partner, Chief Investment Officer). | Sep 21, 2021 | [Nex](/orgs/nex) | [$25.0M Series B](/news/2021-09-21-nex-series-b) | [Blue Pool Capital](/orgs/blue-pool-capital) | [Albert Pujols](/people/albert-pujols), [Sabrina Ionescu](/people/sabrina-ionescu), [Simu LIU](/people/simu-liu), [Thierry Henry](/people/thierry-henry), [Samsung Ventures](/orgs/samsung-ventures), SparkLabs, Susquehanna |. | Sep 1, 2021 | [HomeCourt](/orgs/homecourt) | [$25.0M Series B](/news/2021-09-01-homecourt-series-b) | [Blue Pool Capital](/orgs/blue-pool-capital) | [Ardent Venture Partners](/orgs/ardent-venture-partners), [Audrey Capital](/orgs/audrey-capital), [Blossom Capital](/orgs/blossom-capital), [Cherubic Ventures](/orgs/cherubic-ventures), Cross Culture Ventures, [Expa](/orgs/expa), [Future Ventures](/orgs/future-ventures), General Catalyst, [Gradient Ventures](/orgs/gradient-ventures), [Heavybit](/orgs/heavybit), [Jared Hecht](/people/jared-hecht), QED Investors, [Sound Ventures](/orgs/sound-ventures), [SV Angel](/orgs/sv-angel), [Symbolic Capital](/orgs/symbolic-capital), [Aaron Levie](/people/aaron-levie), [Adrian Aoun](/people/adrian-aoun), Dylan Field, [Eddie Hartman](/people/eddie-hartman), [Eric WU](/people/eric-wu), [Gokul Rajaram](/people/gokul-rajaram), [Jenna Hannon](/people/jenna-hannon), [Kevin LIN](/people/kevin-lin), [Mark Cuban](/people/mark-cuban), [Saturnin Pugnet](/people/saturnin-pugnet), [Scott Belsky](/people/scott-belsky), [Steve Chen](/people/steve-chen), [Troy Carter](/people/troy-carter), [Vivek Patel](/people/vivek-patel), [Albert Pujols](/people/albert-pujols), [Sabrina Ionescu](/people/sabrina-ionescu), [Simu LIU](/people/simu-liu), [Thierry Henry](/people/thierry-henry), [Samsung Ventures](/orgs/samsung-ventures), SparkLabs, Susquehanna |. | Jan 7, 2021 | [LifeMine Therapeutics](/orgs/lifemine-therapeutics) | [$50.0M Series B](/news/2021-01-07-lifemine-therapeutics-series-b) | [Richard Klausner](/people/richard-klausner), Milky WAY Investments | [ARCH Venture Partners](/orgs/arch-venture-partners), [Foresite Capital](/orgs/foresite-capital), [GV](/orgs/gv), [MRL Ventures Fund](/orgs/mrl-ventures-fund), [WuXi Healthcare Ventures](/orgs/wuxi-healthcare-ventures) |.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "One Of Alibaba's Top Executives To Form Family Office - Report",
+        "url": "https://www.wealthbriefingasia.com/article.php/One-Of-Alibaba's-Top-Executives-To-Form-Family-Office-_dash_-Report-",
+        "snippet": "# One Of Alibaba's Top Executives To Form Family Office - Report. One Of Alibaba's Top Executives To Form Family Office - Report .jpg). Asia is yet relatively underdeveloped as a family office market but an executive at its biggest e-commerce business is to launch one this year, a report says. One of the senior executives at China’s e-commerce giant, Alibaba, is creating a family office to oversee the wealth formed by the $25 billion IPO, the *Wall Street Journal* has reported, citing unnamed sources. Alibaba’s executive vice chairman Joseph Tsai and other senior executives are setting up an office in Hong Kong, looking to start the family office in the summer, a source told the newspaper. The family office will be co-managed by Oliver Weisberg, a managing director in Citadel’s Hong Kong office, and Alexander West, the founding partner of Blue Pool Capital, a Hong Kong-based hedge fund backed by Tsai, the report said.",
+        "intent": "capital_adgm_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Alexander West - Crunchbase Person Profile",
+        "url": "https://www.crunchbase.com/person/alexander-west-f6ae",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Alexander West is a Founder and Managing Partner, Chief Investment Officer at Blue Pool Capital company."
+      },
+      {
+        "title": "Alexander West - Blue Pool Capital - 2026 13F Holdings, Performance, and AUM - Insider Monkey",
+        "url": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Our #1 AI Stock Pick — 33% OFF: $9.99 (was $14.99)  Monthly picks · Ad-free browsing · 30-day money back guarantee. Our #1 AI Stock Pick — 33% OFF: $9.99 (was $14.99)  Monthly picks · Ad-free browsing. # Hedge Fund - Blue Pool Capital. Blue Pool Capital, founded in 2004 and headquartered in Hong Kong, operates as a hedge fund manager specializing in various investment strategies, with a primary focus on Asia ex-Japan long/short equity and special situations. **Alexander West** serves as the founder, managing partner, and chief investment officer of Blue Pool Capital, a prominent hedge fund headquartered in Hong Kong. As of Q3 2021, the fund boasts a substantial portfolio valued at $1.39 billion, with strategic investments primarily concentrated in sectors such as healthcare, information technology, finance, consumer discretionary, and communications. His tenure at Investor AB continued until 2000, following which he ventured into founding Blue Pool Capital in 2004, marking the inception of a successful and influential career in hedge fund management. | Fund Name: | Blue Pool Capital |."
+      },
+      {
+        "title": "Blue Pool Capital: Funding, Team & Investors | Startup Intros",
+        "url": "https://startupintros.com/orgs/blue-pool-capital",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Blue Pool Capital was founded in 2003 by Alexander West (Founder and Managing Partner, Chief Investment Officer). Blue Pool Capital was founded in 2003 by Alexander West (Founder and Managing Partner, Chief Investment Officer). | Sep 21, 2021 | [Nex](/orgs/nex) | [$25.0M Series B](/news/2021-09-21-nex-series-b) | [Blue Pool Capital](/orgs/blue-pool-capital) | [Albert Pujols](/people/albert-pujols), [Sabrina Ionescu](/people/sabrina-ionescu), [Simu LIU](/people/simu-liu), [Thierry Henry](/people/thierry-henry), [Samsung Ventures](/orgs/samsung-ventures), SparkLabs, Susquehanna |. | Sep 1, 2021 | [HomeCourt](/orgs/homecourt) | [$25.0M Series B](/news/2021-09-01-homecourt-series-b) | [Blue Pool Capital](/orgs/blue-pool-capital) | [Ardent Venture Partners](/orgs/ardent-venture-partners), [Audrey Capital](/orgs/audrey-capital), [Blossom Capital](/orgs/blossom-capital), [Cherubic Ventures](/orgs/cherubic-ventures), Cross Culture Ventures, [Expa](/orgs/expa), [Future Ventures](/orgs/future-ventures), General Catalyst, [Gradient Ventures](/orgs/gradient-ventures), [Heavybit](/orgs/heavybit), [Jared Hecht](/people/jared-hecht), QED Investors, [Sound Ventures](/orgs/sound-ventures), [SV Angel](/orgs/sv-angel), [Symbolic Capital](/orgs/symbolic-capital), [Aaron Levie](/people/aaron-levie), [Adrian Aoun](/people/adrian-aoun), Dylan Field, [Eddie Hartman](/people/eddie-hartman), [Eric WU](/people/eric-wu), [Gokul Rajaram](/people/gokul-rajaram), [Jenna Hannon](/people/jenna-hannon), [Kevin LIN](/people/kevin-lin), [Mark Cuban](/people/mark-cuban), [Saturnin Pugnet](/people/saturnin-pugnet), [Scott Belsky](/people/scott-belsky), [Steve Chen](/people/steve-chen), [Troy Carter](/people/troy-carter), [Vivek Patel](/people/vivek-patel), [Albert Pujols](/people/albert-pujols), [Sabrina Ionescu](/people/sabrina-ionescu), [Simu LIU](/people/simu-liu), [Thierry Henry](/people/thierry-henry), [Samsung Ventures](/orgs/samsung-ventures), SparkLabs, Susquehanna |. | Jan 7, 2021 | [LifeMine Therapeutics](/orgs/lifemine-therapeutics) | [$50.0M Series B](/news/2021-01-07-lifemine-therapeutics-series-b) | [Richard Klausner](/people/richard-klausner), Milky WAY Investments | [ARCH Venture Partners](/orgs/arch-venture-partners), [Foresite Capital](/orgs/foresite-capital), [GV](/orgs/gv), [MRL Ventures Fund](/orgs/mrl-ventures-fund), [WuXi Healthcare Ventures](/orgs/wuxi-healthcare-ventures) |."
+      },
+      {
+        "title": "One Of Alibaba's Top Executives To Form Family Office - Report",
+        "url": "https://www.wealthbriefingasia.com/article.php/One-Of-Alibaba's-Top-Executives-To-Form-Family-Office-_dash_-Report-",
+        "intent": "capital_adgm_bridge",
+        "text": "# One Of Alibaba's Top Executives To Form Family Office - Report. One Of Alibaba's Top Executives To Form Family Office - Report .jpg). Asia is yet relatively underdeveloped as a family office market but an executive at its biggest e-commerce business is to launch one this year, a report says. One of the senior executives at China’s e-commerce giant, Alibaba, is creating a family office to oversee the wealth formed by the $25 billion IPO, the *Wall Street Journal* has reported, citing unnamed sources. Alibaba’s executive vice chairman Joseph Tsai and other senior executives are setting up an office in Hong Kong, looking to start the family office in the summer, a source told the newspaper. The family office will be co-managed by Oliver Weisberg, a managing director in Citadel’s Hong Kong office, and Alexander West, the founding partner of Blue Pool Capital, a Hong Kong-based hedge fund backed by Tsai, the report said."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "1",
+    "Final Selection": "SELECT",
+    "Name": "Alexander West",
+    "Clean Name": "Alexander West",
+    "Firm": "Blue Pool Capital (co-founder / CIO); Garage 59 (co-owner)",
+    "Clean Company": "Blue Pool Capital",
+    "Role": "Founder / CIO, Blue Pool Capital; co-owner Garage 59",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "A",
+    "Base Score": "29",
+    "Selection Score": "71",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Alexander_West | https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Notes": "Car: Ferrari 499P M. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "1,390,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "1,390,000,000",
+    "Financial As-of / Date": "2021",
+    "Financial Scale Display": "Blue Pool Capital (hedge fund) ~$1.39B portfolio value (13F, Q3 2021)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "1390000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "1390000000",
+    "Verified Metric As-of Date": "2021",
+    "Verified Metric Source URLs": "https://www.insidermonkey.com/hedge-fund/blue+pool+capital/1126",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

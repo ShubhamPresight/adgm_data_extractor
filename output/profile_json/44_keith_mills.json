@@ -1,0 +1,135 @@
+{
+  "generated_for": "Keith Mills",
+  "generated_at": "2026-07-06T18:43:34.854622+00:00",
+  "source_fanout": {
+    "query_person_name": "Keith Mills",
+    "query_company_name": "Loyalty Management",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "44",
+    "final_selection": "SELECT",
+    "name": "Sir Keith Mills",
+    "clean_name": "Keith Mills",
+    "firm": "Loyalty Management (Air Miles / Nectar founder)",
+    "clean_company": "Loyalty Management",
+    "role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "A",
+    "selection_score": "41",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "~£125m (Sunday Times Rich List)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "~£125m (Sunday Times Rich List)",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+    ],
+    "source_urls": [
+      "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+    ],
+    "notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Keith Mills",
+      "companyName": "Loyalty Management",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Keith Mills",
+          "companyName": "Loyalty Management",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Keith Mills",
+          "companyName": "Loyalty Management",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Keith Mills",
+    "organization": "Loyalty Management",
+    "role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "~£125m (Sunday Times Rich List)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+    ],
+    "notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "44",
+    "Final Selection": "SELECT",
+    "Name": "Sir Keith Mills",
+    "Clean Name": "Keith Mills",
+    "Firm": "Loyalty Management (Air Miles / Nectar founder)",
+    "Clean Company": "Loyalty Management",
+    "Role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~£125m (Sunday Times Rich List)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Goodwood Evidence #": "5",
+    "Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "125,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "158,750,000",
+    "Financial Scale Display": "~£125m (Sunday Times Rich List)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "125000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "158750000",
+    "Verified Metric Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

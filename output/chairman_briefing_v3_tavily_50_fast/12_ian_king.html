@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Individual Biography - Ian King</title>
+  <style>
+    :root {
+      --page: #ffffff;
+      --ink: #1f2937;
+      --muted: #687284;
+      --line: #dfe5ec;
+      --soft: #f7f9fc;
+      --blue: #1996e6;
+      --blue-dark: #0878c7;
+      --red: #c94545;
+      --panel: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #e9eef4;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .slide {
+      width: 297mm;
+      height: 210mm;
+      background: var(--page);
+      border: 1px solid #d7dde4;
+      padding: 8mm 10mm 14mm;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: start;
+    }
+
+    h1 {
+      margin: 0;
+      color: #202936;
+      font-size: 22px;
+      line-height: 1.08;
+      letter-spacing: 2px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .recommended {
+      border: 2px solid var(--blue);
+      color: var(--blue-dark);
+      border-radius: 22px;
+      padding: 8px 16px 7px;
+      font-size: 10px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.28;
+      max-width: 690px;
+    }
+
+    .subtitle strong { color: var(--blue-dark); font-weight: 900; }
+
+    .section-title {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #242b36;
+      font-size: 15px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+    }
+
+    .num {
+      width: 26px;
+      height: 26px;
+      border: 2px solid var(--blue);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--blue-dark);
+      font-size: 14px;
+      font-weight: 900;
+      flex: 0 0 auto;
+      background: #fff;
+    }
+
+    .profile-grid {
+      margin-top: 8px;
+      display: grid;
+      grid-template-columns: 34mm minmax(0, 1fr) 88mm;
+      gap: 10px;
+      min-height: 34mm;
+    }
+
+    .photo {
+      border: 1.5px dashed #cfd6df;
+      background: #f1f4f8;
+      border-radius: 6px;
+      height: 34mm;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: #8c95a3;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+
+    .context-stack {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .box {
+      border: 1.5px solid var(--line);
+      border-radius: 5px;
+      background: var(--panel);
+      padding: 10px 12px;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .line-copy {
+      font-size: 12px;
+      line-height: 1.3;
+      color: var(--muted);
+      white-space: normal;
+    }
+
+    .line-copy strong { color: #2b303a; font-weight: 900; }
+    .line-copy em { color: #747d8c; font-style: italic; font-weight: 700; }
+    sup { font-size: 9px; vertical-align: super; line-height: 0; }
+
+    .wealth-box {
+      display: grid;
+      grid-template-columns: 37mm 1px minmax(0, 1fr);
+      gap: 12px;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .divider { height: 26mm; background: var(--line); }
+
+    .wealth-value {
+      color: var(--blue);
+      font-size: 18px;
+      line-height: 1.1;
+      font-weight: 900;
+      white-space: normal;
+      overflow-wrap: break-word;
+    }
+
+    .wealth-label {
+      margin-top: 8px;
+      color: #575f6b;
+      font-size: 11px;
+      letter-spacing: 1.6px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .wealth-source-title {
+      color: #68717e;
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .wealth-source-copy {
+      color: #596371;
+      font-size: 11px;
+      line-height: 1.25;
+      font-weight: 700;
+      font-style: italic;
+      white-space: normal;
+    }
+
+    .background-grid {
+      margin-top: 9px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    .info-card {
+      height: 54mm;
+      border: 1.5px solid var(--line);
+      border-radius: 5px;
+      padding: 9px 10px 10px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .card-title {
+      margin: 0 0 7px;
+      color: #303642;
+      font-size: 11.8px;
+      line-height: 1.2;
+      font-weight: 900;
+    }
+
+    .info-card ul {
+      margin: 0 0 0 17px;
+      padding: 0;
+      color: #747d8c;
+      font-size: 10.4px;
+      line-height: 1.32;
+      font-weight: 700;
+      font-style: italic;
+    }
+
+    .info-card li {
+      padding-left: 2px;
+      margin-bottom: 4px;
+      white-space: normal;
+    }
+
+    .engagement-grid {
+      margin-top: 9px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 88mm;
+      gap: 12px;
+    }
+
+        .engagement-box {
+            height: 30mm;
+      border: 1.5px solid var(--line);
+      border-radius: 5px;
+      padding: 10px 10px;
+      overflow: hidden;
+    }
+
+        .engagement-copy {
+      color: #747d8c;
+            font-size: 10.5px;
+      font-style: italic;
+      font-weight: 700;
+      line-height: 1.35;
+      white-space: normal;
+    }
+
+    .engagement-copy strong {
+      color: #303642;
+      font-style: normal;
+      font-weight: 900;
+      margin-right: 6px;
+    }
+
+    .red-copy strong { color: var(--red); }
+
+
+    .footnotes {
+      position: absolute;
+      left: 10mm;
+      right: 38mm;
+      bottom: 4mm;
+      color: #8f98a7;
+      font-size: 7.5px;
+      line-height: 1.25;
+      font-weight: 700;
+      max-height: 18px;
+      overflow: hidden;
+      white-space: normal;
+    }
+
+    .confidential {
+      position: absolute;
+      right: 10mm;
+      bottom: 4mm;
+      color: #b6bbc3;
+      font-size: 9px;
+      letter-spacing: 1.6px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    @media print {
+      body { background: #fff; }
+      @page { size: A4 landscape; margin: 0; }
+      .slide { margin: 0; border: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div>
+        <h1>Individual Biography - Ian King</h1>
+        <div class="subtitle"><strong>Team Principal / Founder at King Racing &amp; Puma Race Engines</strong>; estimated wealth range GBP 0.8-2.0m; Goodwood-regular drag-bike champion; possible Yas performance-engineering activation</div>
+      </div>
+      <div class="recommended">Recommended Brief</div>
+    </header>
+
+    <section>
+      <div class="section-title"><span class="num">1</span><span>Profile &amp; Meeting Context</span></div>
+      <div class="profile-grid">
+        <div class="photo"><div class="photo-placeholder">PHOTO<br>head &amp; shoulders</div></div>
+        <div class="context-stack">
+          <div class="box"><div class="line-copy"><strong>Quick bio</strong> <em>Record-breaking motorcycle drag racer and team principal behind King Racing/Puma Race Engines; twelve FIM European titles as rider/principal and Gulf Oil-backed engineering story make him a credible niche-performance builder.</em></div></div>
+          <div class="box"><div class="line-copy"><strong>Purpose of meeting<sup>1</sup></strong> <em>Use Goodwood continuity to test whether drag-bike engineering and Gulf Oil heritage can animate Yas/Abu Dhabi motorsport programming.</em></div></div>
+        </div>
+        <div class="box wealth-box">
+          <div>
+            <div class="wealth-value">GBP 0.8-2.0m</div>
+            <div class="wealth-label">Total Net Worth<sup>2</sup></div>
+          </div>
+          <div class="divider"></div>
+          <div>
+            <div class="wealth-source-title">Source Of Wealth</div>
+            <div class="wealth-source-copy">Override basis: estimated personal wealth range</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><span class="num">2</span><span>Background &amp; Relevance</span></div>
+      <div class="background-grid">
+        <div class="info-card">
+                    <h2 class="card-title">Key biography facts</h2>
+          <ul>
+            <li>Built his first custom motorcycle at 13, signaling maker credibility; useful if discussing Abu Dhabi talent, workshops and applied engineering.</li>
+            <li>Won twelve FIM European Championships, ten as rider and two as Team Principal; brings champion-operator perspective beyond celebrity appearances.</li>
+            <li>Conceived a world-leading Puma/Gulf Oil Top Fuel Bike in 2010; creates a sponsor-backed engineering-story angle for Yas activation.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h2 class="card-title">UAE / Abu Dhabi bridge</h2>
+          <ul>
+            <li>No direct Abu Dhabi/UAE link evidenced in provided searches; confirm before using a local-market angle.</li>
+            <li>Strongest bridge is Gulf Oil Drag Racing plus Goodwood 2021 - 2025 attendance, relevant to Yas motorsport hospitality.</li>
+            <li>Regional precedent not evidenced; compare speed-engineering showpiece model with Yas rather than claiming GCC activity.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+                    <h2 class="card-title">Falcon Economy relevance</h2>
+          <ul>
+            <li>Motorsport &amp; Mobility: twelve-title drag-bike team and Puma engineering -&gt; Yas can pilot a sprint-performance showcase or workshop around two-wheel innovation.</li>
+            <li>Wealth &amp; Family Offices: Goodwood serial participant with Gulf Oil-backed racing story -&gt; convene collector-sponsor families around motorsport IP, not balance-sheet wealth.</li>
+            <li>Luxury Tourism &amp; Hospitality: Goodwood Festival continuity and rare Top Fuel Bike narrative -&gt; replicate a paddock-access, engineering-demo experience for premium Yas visitors.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><span class="num">3</span><span>Engagement Notes</span></div>
+      <div class="engagement-grid">
+                <div class="engagement-box"><div class="engagement-copy"><strong>Icebreakers</strong> Yas angle: You’ve made drag bikes feel like engineering theatre - what would make Yas work for that format? -&gt; test activation fit; Paddock angle: Goodwood seems a constant for you -&gt; connect this to an ADGM next step; Second-act angle: what keeps serious builders returning? -&gt; learn hospitality cues; Second-act angle: From rider to principal, what changed your view of partners? -&gt; sponsorship lesson</div></div>
+        <div class="engagement-box"><div class="engagement-copy red-copy"><strong>Red flags / Sanctions check<sup>3</sup></strong> No sanctions/PEP, adverse media, litigation or register confirmation provided; Kruncher 404 is non-identification, not clearance - confirm identity before substantive claims.</div></div>
+      </div>
+    </section>
+
+    <div class="footnotes">1. Hall of Fame source supports titles, records and Gulf Oil bike history. | 2. Override: estimated personal wealth range; verify before external use | 3. Searches provided no direct UAE/ADGM evidence; treat bridge as unconfirmed.</div>
+    <div class="confidential">Confidential</div>
+  </main>
+</body>
+</html>

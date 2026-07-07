@@ -1,0 +1,315 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Quirina Louwman"
+    },
+    "angle_discovery": {
+      "profile_archetype": "luxury collector",
+      "most_relevant_themes": [
+        "Heritage motoring and provenance-led collector access",
+        "Family-owned mobility business with long-horizon ownership story",
+        "Goodwood-to-Yas festival model for motorsport, hospitality and capital"
+      ],
+      "chairman_hook": "Open on her Goodwood owner-entrant link to the Alfa Romeo 8C 2900B Spyder “The Whale,” then connect preservation, engineering and collector convening to Yas/Abu Dhabi.",
+      "business_opportunity": "Position ADGM and Yas as a joint platform for collector-family convening: heritage cars, mobility innovation, GP hospitality and family-enterprise governance in one Abu Dhabi week.",
+      "uae_abu_dhabi_bridge": "No direct Quirina Louwman/Louwman Group UAE link is evidenced in the supplied data. Strongest bridge is motorsport: Yas Marina source says ADGM partners the Abu Dhabi Grand Prix.",
+      "latest_or_historical_signal": "The useful signal is not a news item: workbook shows Goodwood Festival of Speed presence from 2021–2025 and notes her as entrant/driver of “The Whale.”",
+      "research_gaps_that_matter": [
+        "Confirm identity match and current decision role; workbook marks identity match B, so avoid assuming she speaks for Louwman Group.",
+        "Confirm any UAE or Abu Dhabi touchpoints before using a regional expansion or ownership angle.",
+        "Verify personal wealth from a public estimate if needed; current input is only a family wealth proxy.",
+        "Run sanctions, adverse media, litigation and register checks; no definitive clearance is supplied."
+      ]
+    },
+    "bio_information": {
+      "name": "Quirina Louwman",
+      "primary_role": "Louwman family; owner-entrant",
+      "organization": "Louwman Group / Louwman Museum",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "High-probability Goodwood serial attendee; use heritage-car ownership plus family-owned mobility",
+      "quick_bio": "Louwman family member linked to Royal Louwman Group and Louwman Museum; Goodwood owner-entrant of Alfa Romeo 8C 2900B Spyder “The Whale,” giving a collector-led entry point into mobility, heritage and family enterprise.",
+      "purpose_of_meeting": "Convert Goodwood rapport into Abu Dhabi/Yas heritage-mobility programming and ADGM family-enterprise dialogue; first confirm her decision role.",
+      "source_of_wealth": "Family wealth proxy from Louwman Group ownership and museum association; no verified personal estimate supplied.",
+      "career_highlights": [
+        "Serial Goodwood Festival of Speed attendee 2021 - 2025 in workbook -> likely values paddock credibility more than generic luxury networking.",
+        "Entrant/driver of Alfa Romeo 8C 2900B Spyder “The Whale” -> open with preservation, engineering and provenance.",
+        "Family business traces Louwman Group to 1923; group frames mobility beyond cars, motorcycles and bikes -> ADGM can discuss long-horizon mobility ownership."
+      ],
+      "personal_life": [
+        "Direct Quirina/Louwman Abu Dhabi or UAE activity not evidenced; confirm before using regional expansion language.",
+        "Strongest bridge: Yas Marina Circuit says ADGM partners the Abu Dhabi Grand Prix, tying finance to motorsport hospitality.",
+        "Goodwood serial presence suggests she understands festival-led collector convening; Abu Dhabi can mirror with Yas heritage programming."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: family-owned mobility group plus Goodwood entrant profile -> curate Yas heritage-mobility weekend linking collectors, EV mobility and ADGM capital.",
+        "Wealth & Family Offices: Louwman family wealth proxy and 1923 family-business story -> ADGM family-governance/succession roundtable, subject to confirming her mandate.",
+        "Luxury Tourism & Hospitality: museum/collector assets and “The Whale” provenance -> anchor invitation-only concours content around Abu Dhabi GP hospitality."
+      ],
+      "icebreakers": "Yas angle: “ADGM now partners the Abu Dhabi GP -> connect this to an ADGM next step; Paddock angle: could heritage collectors add a daytime layer to race week?” -> invite Yas concept; Paddock angle: “The Whale is a remarkable Alfa to campaign at Goodwood.” -> discuss provenance-led programming; Second-act angle: “Your group says mobility is more than cars.” -> connect legacy mobility to Abu Dhabi capital",
+      "red_flags": "No sanctions/PEP data supplied; no adverse media/litigation/register findings in provided evidence; Kruncher 404 is an identity-data gap, not clearance.",
+      "footnote_1": "Workbook: Goodwood 2021 - 2025, Tier 2 probable, identity match B.",
+      "footnote_2": "Louwman sites: family business founded 1923; mobility beyond cars, motorcycles and bikes.",
+      "footnote_3": "Yas Marina source: ADGM partnership with Abu Dhabi Grand Prix; no direct Louwman UAE link evidenced."
+    },
+    "data_quality_flags": [
+      "Identity match is B, so current role and authority should be confirmed before the meeting.",
+      "LinkedIn missing and Kruncher returned 404; external person profile not corroborated in supplied data.",
+      "No direct UAE/Abu Dhabi activity evidenced for Quirina Louwman or Louwman Group in supplied sources.",
+      "Financial metric is a family wealth proxy only; it is not a verified personal net worth estimate.",
+      "No portrait URL tied to the selected person is supplied."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Quirina Louwman",
+    "generated_at": "2026-07-06T18:43:02.190232+00:00",
+    "source_fanout": {
+      "query_person_name": "Quirina Louwman",
+      "query_company_name": "Louwman Group",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "34",
+      "final_selection": "SELECT",
+      "name": "Quirina Louwman",
+      "clean_name": "Quirina Louwman",
+      "firm": "Louwman Group / Louwman Museum (family)",
+      "clean_company": "Louwman Group",
+      "role": "Louwman family (Louwman Group/Museum); owner-entrant",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "44",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthie...",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Louwman_Museum"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Louwman_Museum",
+        "https://www.linkedin.com/company/wates/",
+        "https://www.wates.co.uk/"
+      ],
+      "notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Quirina Louwman",
+        "companyName": "Louwman Group",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Quirina Louwman",
+            "companyName": "Louwman Group",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Quirina Louwman",
+            "companyName": "Louwman Group",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Quirina Louwman",
+      "organization": "Louwman Group",
+      "role": "Louwman family (Louwman Group/Museum); owner-entrant",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Louwman_Museum",
+        "https://www.linkedin.com/company/wates/",
+        "https://www.wates.co.uk/"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Louwman_Museum"
+      ],
+      "notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "34",
+      "Final Selection": "SELECT",
+      "Name": "Quirina Louwman",
+      "Clean Name": "Quirina Louwman",
+      "Firm": "Louwman Group / Louwman Museum (family)",
+      "Clean Company": "Louwman Group",
+      "Role": "Louwman family (Louwman Group/Museum); owner-entrant",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "12",
+      "Selection Score": "44",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+      "Org Type": "holding",
+      "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+      "Notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthie...",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Quirina Louwman\" \"Louwman Group\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Quirina Louwman\" \"Louwman Group\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Louwman Group\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Quirina Louwman\" \"Louwman Group\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Louwman Group",
+        "url": "https://www.louwmanexclusive.com/en/louwman-group",
+        "snippet": "Louwman Group is a proud and committed family business, founded in 1923. Started small and grown through entrepreneurship and guts.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Passion to move people Louwman Group - An exceptional family-owned business",
+        "url": "https://www.louwmangroup.com",
+        "snippet": "Go to the companies page. The passion to move people. ## Royal Louwman Group is a proud and involved family-owned business, established in 1923. Because mobility is more than a car, motorcycle or a bike. That’s why we want to push our boundaries each new day. ## Mobility means more than a car, motorcycle or bike. ## About Louwman. We maintain sustainable working relationships with each other, with our customers and with our partners. Together we form a tight-knit family of strong companies that cooperate with pleasure and improve each other. Our activities are allocated across three business units, group staff and the Louwman Museum. All of our CSR activities are for the benefit of mankind and the environment. In the meantime, we’re working on many more beautiful initiatives. By continuing to feel responsible and doing things better than yesterday each new day. Ahead of us, there’s a fantastic road to travel. And the heart of this family business.”.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Ethara has announced ADGM - Abu Dhabi",
+        "url": "https://www.yasmarinacircuit.com/en/w/ethara-announces-adgm-1",
+        "snippet": "One of the world's largest financial districts, Abu Dhabi Global Market confirms its partnership with the iconic Abu Dhabi Grand Prix.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Abu Dhabi Motorsports Management partners with Castore",
+        "url": "https://www.blackbookmotorsport.com/news/abu-dhabi-motorsports-management-castore-yas-marina-circuit",
+        "snippet": "Castore becomes the official apparel partner of ADMM, and the agreement includes a retail and merchandise partnership with Yas Marina Circuit.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Louwman Group",
+        "url": "https://www.louwmanexclusive.com/en/louwman-group",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Louwman Group is a proud and committed family business, founded in 1923. Started small and grown through entrepreneurship and guts."
+      },
+      {
+        "title": "Passion to move people Louwman Group - An exceptional family-owned business",
+        "url": "https://www.louwmangroup.com",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Go to the companies page. The passion to move people. ## Royal Louwman Group is a proud and involved family-owned business, established in 1923. Because mobility is more than a car, motorcycle or a bike. That’s why we want to push our boundaries each new day. ## Mobility means more than a car, motorcycle or bike. ## About Louwman. We maintain sustainable working relationships with each other, with our customers and with our partners. Together we form a tight-knit family of strong companies that cooperate with pleasure and improve each other. Our activities are allocated across three business units, group staff and the Louwman Museum. All of our CSR activities are for the benefit of mankind and the environment. In the meantime, we’re working on many more beautiful initiatives. By continuing to feel responsible and doing things better than yesterday each new day. Ahead of us, there’s a fantastic road to travel. And the heart of this family business.”."
+      },
+      {
+        "title": "Ethara has announced ADGM - Abu Dhabi",
+        "url": "https://www.yasmarinacircuit.com/en/w/ethara-announces-adgm-1",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "One of the world's largest financial districts, Abu Dhabi Global Market confirms its partnership with the iconic Abu Dhabi Grand Prix."
+      },
+      {
+        "title": "Abu Dhabi Motorsports Management partners with Castore",
+        "url": "https://www.blackbookmotorsport.com/news/abu-dhabi-motorsports-management-castore-yas-marina-circuit",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Castore becomes the official apparel partner of ADMM, and the agreement includes a retail and merchandise partnership with Yas Marina Circuit."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "34",
+    "Final Selection": "SELECT",
+    "Name": "Quirina Louwman",
+    "Clean Name": "Quirina Louwman",
+    "Firm": "Louwman Group / Louwman Museum (family)",
+    "Clean Company": "Louwman Group",
+    "Role": "Louwman family (Louwman Group/Museum); owner-entrant",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "12",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+    "Org Type": "holding",
+    "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+    "Notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthie...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "generated_for": "Max Girardo",
+  "generated_at": "2026-07-06T18:42:15.080369+00:00",
+  "source_fanout": {
+    "query_person_name": "Max Girardo",
+    "query_company_name": "Girardo & Co",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "15",
+    "final_selection": "SELECT",
+    "name": "Max Girardo",
+    "clean_name": "Max Girardo",
+    "firm": "Girardo & Co",
+    "clean_company": "Girardo & Co",
+    "role": "Founder/Owner, Girardo & Co",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "51",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [
+      "https://uk.linkedin.com/in/maxgirardo",
+      "https://girardo.com"
+    ],
+    "notes": "Car: Alfa Romeo 179C. entrant+driver",
+    "research_gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "success",
+    "request": {
+      "fullName": "Max Girardo",
+      "companyName": "Girardo & Co",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Max Girardo",
+          "companyName": "Girardo & Co",
+          "type": "founder"
+        },
+        "warning": null,
+        "success": true
+      }
+    ],
+    "warning": null,
+    "summary": {
+      "fullName": "Max Girardo",
+      "employeeType": "founder",
+      "type": "founder",
+      "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/maxgirardo_logo_linkedinapi_png",
+      "linkedinUrl": "https://www.linkedin.com/in/maxgirardo",
+      "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Girardo & Co. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_working\",\"label\":\"29 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"2K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+      "country": "United Kingdom",
+      "city": "Greater London",
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      }
+    },
+    "raw": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      },
+      "data": {
+        "kruncherEntityPersonId": null,
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/maxgirardo_logo_linkedinapi_png",
+        "fullName": "Max Girardo",
+        "roleInCompany": null,
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Girardo & Co. . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_working\",\"label\":\"29 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"2K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/maxgirardo\",\"linkedinPermalink\":\"maxgirardo\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/maxgirardo\"}]",
+        "highlights": "[\"Founder of Girardo & Co. specializing in automotive sales.\",\"10 years in startups.\",\"Led RM Auctions' first European branch and managed major Ferrari auctions.\",\"Over two decades of leadership in the global automotive auction market.\"]",
+        "pastExperience": "[{\"role\":\"Founder\",\"name\":\"Girardo & Co. . undefined\",\"logo\":null,\"website_url\":\"https://girardo.com\",\"startDate\":\"05/2016\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Founder\",\"name\":\"Girardo & Co.\",\"logo\":null,\"website_url\":\"https://girardo.com\",\"startDate\":\"05/2016\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Managing Director & Motorcar Specialist\",\"name\":\"RM Auctions . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/rm_auctions___undefined_logo_linkedinapi_png\",\"website_url\":\"https://rmsothebys.com\",\"startDate\":\"07/2006\",\"endDate\":\"04/2016\",\"isTopCompany\":null,\"company_linkedin_id\":\"263037\",\"isCurrent\":false}]",
+        "education": "[{\"logo\":null,\"universityName\":\"International School of Geneva\",\"degree\":\"null, null\",\"person_degree_level\":null,\"startDate\":null,\"completionDate\":null,\"date\":\"\",\"schoolDomain\":null}]",
+        "shortBio": "Founder of Girardo & Co., expert in sourcing and selling world-class automobiles with extensive auction house leadership experience.",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "city": "Greater London",
+        "addressWithoutCountry": "Greater London",
+        "emailAddress": null,
+        "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"10 Years\",\"row_number\":10},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"29 Years\",\"row_number\":29},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":8,\"row_number\":8},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"44 Months\",\"row_number\":44.012320328542096},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Girardo & Co., Founder\",\"row_number\":null}]}]",
+        "skillSummary": "[{\"label\":\"Sales & Business Development\",\"list_of_skills\":\"Auctions, Sales, Selling, Management\"},{\"label\":\"Automotive Expertise\",\"list_of_skills\":\"Automobile, Automotive, Vehicles\"},{\"label\":\"Languages\",\"list_of_skills\":\"French, Italian\"}]",
+        "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+        "pastExperienceFormatted": "{\"more\":\"3 more\",\"list\":[\"**Girardo & Co. . undefined, Founder** • (May 2016 - Present) • 10 Years 2 Months\",\"**Girardo & Co., Founder** • (May 2016 - Present) • 10 Years 2 Months\",\"**RM Auctions . undefined, Managing Director & Motorcar Specialist** • (Jul 2006 - Apr 2016) • 9 Years 9 Months\",\"**RM Auctions, Managing Director & Motorcar Specialist** • (Jul 2006 - Apr 2016) • 9 Years 9 Months\",\"**CARS Europe, Managing Director** • (Jun 2002 - Jun 2006) • 4 Years\"]}",
+        "educationFormatted": "{\"more\":null,\"list\":[\"**International School of Geneva, null, null**\"]}",
+        "salaryEstimated": "{\"value\":15416,\"label\":\"$15,400 USD/month\"}",
+        "linkedinConnection": 500,
+        "linkedinFollowers": 2196,
+        "yearOfBirth": "1975",
+        "startupFullTime": true,
+        "salesExperience": true,
+        "yearSalesExperience": 29,
+        "name": "Max",
+        "surname": "Girardo",
+        "linkedinUrl": "https://www.linkedin.com/in/maxgirardo",
+        "description": "Founder at Girardo & Co.",
+        "source": "person_research_api",
+        "key": "person_research_api_max_girardo",
+        "isCurrentEmployee": true,
+        "isPartTime": false,
+        "status": "complete",
+        "alternativeProfiles": "null",
+        "currentCompany": "null"
+      },
+      "pagination": null
+    }
+  },
+  "combined_profile": {
+    "name": "Max Girardo",
+    "organization": "Girardo & Co",
+    "role": "Founder/Owner, Girardo & Co",
+    "category": "Founder/Owner/Principal",
+    "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/maxgirardo_logo_linkedinapi_png",
+    "linkedin_url": "https://www.linkedin.com/in/maxgirardo",
+    "kruncher_full_name": "Max Girardo",
+    "kruncher_company_name": null,
+    "kruncher_employee_type": "founder",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [
+      "https://uk.linkedin.com/in/maxgirardo",
+      "https://girardo.com"
+    ],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Alfa Romeo 179C. entrant+driver",
+    "research_gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": null
+  },
+  "csv_source_table": {
+    "Overall Rank": "15",
+    "Final Selection": "SELECT",
+    "Name": "Max Girardo",
+    "Clean Name": "Max Girardo",
+    "Firm": "Girardo & Co",
+    "Clean Company": "Girardo & Co",
+    "Role": "Founder/Owner, Girardo & Co",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "51",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Associated Org Match": "Girardo & Co",
+    "Org Type": "dealer/broker",
+    "Org Beneficial owner / principals": "Max Girardo",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://uk.linkedin.com/in/maxgirardo | https://girardo.com",
+    "Notes": "Car: Alfa Romeo 179C. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

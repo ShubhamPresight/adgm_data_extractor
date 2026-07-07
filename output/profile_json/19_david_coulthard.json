@@ -1,0 +1,136 @@
+{
+  "generated_for": "David Coulthard",
+  "generated_at": "2026-07-06T18:42:25.707299+00:00",
+  "source_fanout": {
+    "query_person_name": "David Coulthard",
+    "query_company_name": "Whisper Group",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "19",
+    "final_selection": "SELECT",
+    "name": "David Coulthard",
+    "clean_name": "David Coulthard",
+    "firm": "Whisper Group (Whisper Films)",
+    "clean_company": "Whisper Group",
+    "role": "Ex-F1 driver; co-founder, Whisper Group",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 3 - plausible / propensity",
+    "identity_match": "B",
+    "selection_score": "48",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "~$77m (celebrity estimate)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.alux.com/richest-tv-pundits/10",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "~$77m (celebrity estimate)",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.alux.com/richest-tv-pundits/10"
+    ],
+    "source_urls": [
+      "https://www.alux.com/richest-tv-pundits/10"
+    ],
+    "notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "David Coulthard",
+      "companyName": "Whisper Group",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "David Coulthard",
+          "companyName": "Whisper Group",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "David Coulthard",
+          "companyName": "Whisper Group",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "David Coulthard",
+    "organization": "Whisper Group",
+    "role": "Ex-F1 driver; co-founder, Whisper Group",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "~$77m (celebrity estimate)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.alux.com/richest-tv-pundits/10"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.alux.com/richest-tv-pundits/10"
+    ],
+    "notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "19",
+    "Final Selection": "SELECT",
+    "Name": "David Coulthard",
+    "Clean Name": "David Coulthard",
+    "Firm": "Whisper Group (Whisper Films)",
+    "Clean Company": "Whisper Group",
+    "Role": "Ex-F1 driver; co-founder, Whisper Group",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "48",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~$77m (celebrity estimate)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.alux.com/richest-tv-pundits/10",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+    "Notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "77,000,000",
+    "Net Worth Currency": "USD",
+    "Net Worth USD Approx": "77,000,000",
+    "Financial Scale Display": "~$77m (celebrity estimate)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.alux.com/richest-tv-pundits/10",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "77000000",
+    "Verified Net Worth Currency": "USD",
+    "Verified Net Worth USD Approx": "77000000",
+    "Verified Metric Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Andy Degiulio"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Land Rover/off-road specialist founder-operator",
+        "Serial Goodwood Festival of Speed entrant/driver",
+        "Potential Yas/Abu Dhabi collector-mobility activation bridge"
+      ],
+      "chairman_hook": "“You have lived both sides of the paddock: building a specialist Land Rover business since 1989 and driving the AJD Milner R5 at Goodwood.”",
+      "business_opportunity": "Test a small, credible Abu Dhabi pilot around Yas: off-road/heritage vehicle technical clinics, collector hospitality, and desert-drive concierge support.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the input; strongest bridge is his repeated Goodwood FoS presence, a comparable event-led motorsport hospitality model.",
+      "latest_or_historical_signal": "Historical signal matters most: AJD Off Road was founded by Andy Degiulio in 1989 and adapted through Land Rover’s technical evolution, showing durable niche operator credibility.",
+      "research_gaps_that_matter": [
+        "Confirm any Yas Marina, UAE customer, or regional rally/off-road activity before using a direct Abu Dhabi angle.",
+        "Confirm company scale, client base, and ability to service HNW/collector demand; current financial metric is not found.",
+        "Confirm current Goodwood 2025 attendance and entrant status before using the AJD Milner R5 as the opening hook.",
+        "Run sanctions, adverse media, litigation, and company-register checks; none are evidenced in the provided input."
+      ]
+    },
+    "bio_information": {
+      "name": "Andy Degiulio",
+      "primary_role": "Managing Director / Owner",
+      "organization": "A.J.D Off Road Ltd",
+      "nationality": null,
+      "net_worth_label": "GBP 0.3-1.0m",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png\" alt=\"Andy Degiulio headshot\" />",
+      "net_worth_phrase": "estimated wealth range GBP 0.3-1.0m",
+      "meeting_reason": "Goodwood-linked off-road founder",
+      "quick_bio": "Enfield-based automotive founder; established AJD Off Road in 1989 and built a Land Rover repair/parts specialist with modern diagnostics. Serial Goodwood entrant/driver in AJD Milner R5.",
+      "purpose_of_meeting": "Use Goodwood/Yas conversation to test whether specialist off-road and heritage motorsport capability can anchor Abu Dhabi collector and mobility experiences.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Founded AJD Off Road in Enfield in 1989 from “humble beginnings” -> authentic founder story the Chairman can reference.",
+        "Built nearly 30 years of Land Rover servicing/parts capability -> niche off-road expertise relevant to desert mobility and collector support.",
+        "Listed as Goodwood FoS 2021 - 2025 probable serial entrant/driver in AJD Milner R5 -> motorsport relationship hook."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced; confirm before positioning as Yas or UAE-ready.",
+        "Strongest bridge is Goodwood FoS serial attendance: event-led motorsport hospitality comparable to Yas conversations.",
+        "UK/Enfield location evidenced; nationality is not confirmed."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood FoS entrant/driver plus AJD Milner R5 -> invite into Yas off-road/heritage activation concept.",
+        "Wealth & Family Offices: collector-car and Land Rover specialist network -> source UK HNW classic/off-road owners for Abu Dhabi servicing fly-ins.",
+        "Luxury Tourism & Hospitality: purpose-built workshop and Land Rover expertise -> replicate desert-drive concierge/technical clinic around Abu Dhabi luxury itineraries."
+      ],
+      "icebreakers": "Yas angle: “You know Goodwood’s magic from the driver side -> connect this to an ADGM next step; Paddock angle: what would make a Yas off-road weekend credible?” -> test pilot concept; Paddock angle: “The AJD Milner R5 is a distinctive calling card.” -> discuss collector/entrant network; Second-act angle: “You built AJD since 1989 through Land Rover’s technical evolution.” -> invite advisory view on specialist mobility services",
+      "red_flags": "No sanctions/PEP/adverse media/litigation/register checks evidenced in input; treat as unverified, not clearance.",
+      "footnote_1": "AJD About page: founded by Andy DeGiulio in Enfield in 1989; Land Rover specialist.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Input web searches found no direct UAE/Abu Dhabi evidence beyond AJD company background."
+    },
+    "data_quality_flags": [
+      "Identity match is graded B in the input; verify the LinkedIn/person match before external use.",
+      "Company financial metric, AUM, revenue, and personal net worth were not found in the workbook.",
+      "Only one fetched web source is provided, the AJD About page; UAE/regional evidence is absent.",
+      "Kruncher image URL is preserved but should be visually confirmed as tied to Andy Degiulio before slide production.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Andy Degiulio",
+    "generated_at": "2026-07-06T18:42:20.071623+00:00",
+    "source_fanout": {
+      "query_person_name": "Andy Degiulio",
+      "query_company_name": "A.J.D Off Road Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "18",
+      "final_selection": "SELECT",
+      "name": "Andy Degiulio",
+      "clean_name": "Andy Degiulio",
+      "firm": "A.J.D Off Road Ltd (also A.J.D Landrovers Ltd)",
+      "clean_company": "A.J.D Off Road Ltd",
+      "role": "Managing Director / Owner, A.J.D Off Road Ltd",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "48",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [
+        "https://uk.linkedin.com/in/andy-degiulio-32633982"
+      ],
+      "notes": "Car: AJD Milner R5. entrant+driver",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Andy Degiulio",
+        "companyName": "A.J.D Off Road Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Andy Degiulio",
+            "companyName": "A.J.D Off Road Ltd",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Andy Degiulio",
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png",
+        "linkedinUrl": "https://www.linkedin.com/in/andy-degiulio-32633982",
+        "tags": "[{\"key\":\"years_working\",\"label\":\"37 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/andy-degiulio-32633982\",\"linkedinPermalink\":\"andy-degiulio-32633982\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "country": "United Kingdom",
+        "city": "Enfield",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png",
+          "fullName": "Andy Degiulio",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"years_working\",\"label\":\"37 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/andy-degiulio-32633982\",\"linkedinPermalink\":\"andy-degiulio-32633982\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/andy-degiulio-32633982\"}]",
+          "highlights": "[\"Managing Director specializing in automotive business strategy and sales.\",\"Led A.J.D Landrovers for over three decades in the automotive sector.\",\"Maintained long-term leadership in the automotive industry since 1989.\"]",
+          "pastExperience": "[{\"role\":\"Managing Director\",\"name\":\"A.J.D Landrovers LTD . undefined\",\"logo\":null,\"website_url\":\"https://ajdoffroad.co.uk\",\"startDate\":\"01/1989\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Managing Director\",\"name\":\"A.J.D Landrovers LTD\",\"logo\":null,\"website_url\":\"ajdoffroad.co.uk\",\"startDate\":\"01/1989\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "Managing Director at A.J.D Off Road LTD with over 37 years of experience in automotive business management and sales.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Enfield",
+          "addressWithoutCountry": "Enfield",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"37 Years\",\"row_number\":37},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":2,\"row_number\":2},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"225 Months\",\"row_number\":225.03490759753595},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"A.J.D Landrovers LTD, Managing Director\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Sales and Business Development\",\"list_of_skills\":\"Sales Management, New Business Development, B2B, Account Management\"},{\"label\":\"Management and Strategy\",\"list_of_skills\":\"Business Strategy, Strategic Planning, Business Planning, Management\"},{\"label\":\"Automotive and Operations\",\"list_of_skills\":\"Automotive, Manufacturing, Product Development\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**A.J.D Landrovers LTD . undefined, Managing Director** • (Jan 1989 - Present) • 37 Years 6 Months\",\"**A.J.D Landrovers LTD, Managing Director** • (Jan 1989 - Present) • 37 Years 6 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":9583,\"label\":\"$9,600 USD/month\"}",
+          "linkedinConnection": 237,
+          "linkedinFollowers": 246,
+          "yearOfBirth": "1967",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 37,
+          "name": "Andy",
+          "surname": "Degiulio",
+          "linkedinUrl": "https://www.linkedin.com/in/andy-degiulio-32633982",
+          "description": "Managing Director at A.J.D Off Road LTD",
+          "source": "person_research_api",
+          "key": "person_research_api_andy_degiulio",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Andy Degiulio",
+      "organization": "A.J.D Off Road Ltd",
+      "role": "Managing Director / Owner, A.J.D Off Road Ltd",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/andy-degiulio-32633982_logo_coresignal_png",
+      "linkedin_url": "https://www.linkedin.com/in/andy-degiulio-32633982",
+      "kruncher_full_name": "Andy Degiulio",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "executive",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [
+        "https://uk.linkedin.com/in/andy-degiulio-32633982"
+      ],
+      "verified_metric_source_urls": [],
+      "notes": "Car: AJD Milner R5. entrant+driver",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "18",
+      "Final Selection": "SELECT",
+      "Name": "Andy Degiulio",
+      "Clean Name": "Andy Degiulio",
+      "Firm": "A.J.D Off Road Ltd (also A.J.D Landrovers Ltd)",
+      "Clean Company": "A.J.D Off Road Ltd",
+      "Role": "Managing Director / Owner, A.J.D Off Road Ltd",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "22",
+      "Selection Score": "48",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://uk.linkedin.com/in/andy-degiulio-32633982",
+      "Notes": "Car: AJD Milner R5. entrant+driver",
+      "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Andy Degiulio\" \"A.J.D Off Road Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Andy Degiulio\" \"A.J.D Off Road Ltd\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"A.J.D Off Road Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "About – AJD Off Road LTD",
+        "url": "https://ajdoffroad.co.uk/about",
+        "snippet": "AJD Off Road was established from humble beginnings at Lincoln Road Enfield in 1989 by Andy DeGiulio. We have been repairing, Servicing and supplying parts for Land Rover vehicles for nearly 30 years. AJD pride themselves for adapting and growing with the technological and mechanical changes through Land Rover evolution. AJD Off Road now boast a purpose built workshop in Hertfordshire with the latest diagnostic equipment and a computer controlled parts stocking system. Behind the company stand a committed team of Land Rover mechanical experts aiming to fulfil your mechanical needs to a first class standard.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "About – AJD Off Road LTD",
+        "url": "https://ajdoffroad.co.uk/about",
+        "intent": "direct_abu_dhabi_link",
+        "text": "AJD Off Road was established from humble beginnings at Lincoln Road Enfield in 1989 by Andy DeGiulio. We have been repairing, Servicing and supplying parts for Land Rover vehicles for nearly 30 years. AJD pride themselves for adapting and growing with the technological and mechanical changes through Land Rover evolution. AJD Off Road now boast a purpose built workshop in Hertfordshire with the latest diagnostic equipment and a computer controlled parts stocking system. Behind the company stand a committed team of Land Rover mechanical experts aiming to fulfil your mechanical needs to a first class standard."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "18",
+    "Final Selection": "SELECT",
+    "Name": "Andy Degiulio",
+    "Clean Name": "Andy Degiulio",
+    "Firm": "A.J.D Off Road Ltd (also A.J.D Landrovers Ltd)",
+    "Clean Company": "A.J.D Off Road Ltd",
+    "Role": "Managing Director / Owner, A.J.D Off Road Ltd",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "22",
+    "Selection Score": "48",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://uk.linkedin.com/in/andy-degiulio-32633982",
+    "Notes": "Car: AJD Milner R5. entrant+driver",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

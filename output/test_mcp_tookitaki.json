@@ -1,0 +1,364 @@
+{
+  "id": "364ed19a4cec42ceb60ae8ca7ea7afb9",
+  "entity": {
+    "name": "TOOKITAKI TECHNOLOGIES UK LTD",
+    "input_name": "Tookitaki",
+    "type": "organization",
+    "summary": "Tookitaki is a Singapore-based B2B fintech/software company founded in 2015, providing AI-driven fraud prevention and anti-money laundering compliance software; Kruncher data states it was acquired by Thunes on 19 Apr 2022.",
+    "company_number": "13353253",
+    "company_status": "dissolved",
+    "company_type": "ltd",
+    "date_of_creation": "2021-04-23",
+    "registered_address": "10 John Street, London, United Kingdom, WC1N 2EB",
+    "affiliated_entities": [
+      "Tookitaki",
+      "TOOKITAKI TECHNOLOGIES UK LTD | dissolved | 13353253",
+      "Thunes",
+      "FinCense",
+      "Anti-Financial Crime Ecosystem"
+    ],
+    "geography": [
+      {
+        "location": "Singapore"
+      },
+      {
+        "location": "United Kingdom"
+      }
+    ],
+    "kruncher_projects": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful"
+      },
+      "data": [
+        {
+          "colorLogo": "red",
+          "id": "880e43ed-f4b6-46d4-ba48-311b5a820680",
+          "companyName": "Tookitaki",
+          "companyWebsite": "https://www.tookitaki.com",
+          "companyIndustry": "fintech,artificialintelligenceandmachinelearning,software",
+          "companyCountry": "SG",
+          "companyBusinessModel": "b2b",
+          "companyStage": "growthSeriesBC",
+          "companyRevenueRange": "above250k",
+          "employeeCount": 81,
+          "foundedYear": 2015,
+          "companyLogo": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_com_logo_dealroomscraper_png",
+          "companySummary": "Tookitaki provides AI-driven fraud prevention and anti-money laundering compliance software for global banks and fintech companies.",
+          "companyLongSummary": "Tookitaki is transforming financial services by building a robust trust layer focused on preventing fraud and combating money laundering. The company leverages collaborative intelligence and a federated AI approach to deliver real-time fraud detection and AML compliance solutions. Its key offerings include the community-driven Anti-Financial Crime (AFC) Ecosystem and the end-to-end FinCense compliance platform. Tookitaki serves prominent global banks and fintech companies, ensuring they meet regulatory requirements and mitigate non-compliance risks. The company has been recognized by leading financial entities in Asia and received awards like the World Economic Forum Technology Pioneer.",
+          "companyKeywordSummary": "B2B, Financial Services, Anti-Money Laundering, Fraud Prevention, Artificial Intelligence",
+          "investmentCustomer": 0,
+          "investmentCustomerCurrency": "USD",
+          "isVisibile": true,
+          "isPending": false,
+          "processing": "Done",
+          "originType": "manualUpload",
+          "originFullName": "Shubham Goyal (Web Upload)",
+          "investmentCriteriaOutcome": "match",
+          "dealScore": 81,
+          "growingScoreOutcome": "companyAcquired",
+          "growingScore": 0,
+          "growingScoreExplanation": "The company state override applies because datapoints explicitly confirm Tookitaki was acquired by Thunes on 19/Apr/2022. That sets the growthScore to companyAcquired regardless of other operating signals. For context, recent signals show modest hiring activity, a senior leader hire, and stronger partner-logo growth, offset by declining web traffic and largely flat functional headcount.",
+          "mostRelevantEventLastAnalysis": "positive",
+          "hasDuplicates": false,
+          "projectuser": {
+            "role": "owner",
+            "notifyUser": false
+          },
+          "projectstatus": {
+            "name": "New",
+            "code": "new",
+            "order": 0,
+            "isVisible": "N",
+            "hasProjectPhase": "N"
+          },
+          "projectphase": {
+            "name": "-",
+            "code": "undecided",
+            "order": 10,
+            "isVisible": "N"
+          },
+          "projectowner": {
+            "initials": "SG",
+            "colorLogo": "indigo",
+            "fullName": "Shubham Goyal",
+            "email": "shubham.goyal@presight.ai",
+            "status": "active"
+          },
+          "analyses": [
+            {
+              "id": "fcbf6dae-f550-4c6f-a4af-e6d03a527368",
+              "type": "company",
+              "status": "completed",
+              "createdAt": "2026-06-30T06:14:23.107Z"
+            }
+          ],
+          "projectscores": [
+            {
+              "status": "done",
+              "scoreText": "Match",
+              "score": 48,
+              "structuredData": "[{\"status\":\"secondary\",\"criteriadimensionType\":\"companyIndustry\",\"criteriadimensionLabel\":\"Industry\",\"criteriaSelectedCodes\":\"fintech,artificialintelligenceandmachinelearning,software\",\"criteriaSelectedNames\":\"Fintech, AI and Machine Learning, Software\",\"postanalysisoutputId\":\"77e928b6-f99d-4a79-aed6-273cb555ff78\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyStage\",\"criteriadimensionLabel\":\"Company Stage\",\"criteriaSelectedCodes\":\"growthSeriesBC\",\"criteriaSelectedNames\":\"Growth (Series B/C)\",\"postanalysisoutputId\":\"be774018-2948-4921-a559-d9465c4478cd\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyBusinessModel\",\"criteriadimensionLabel\":\"Business Model\",\"criteriaSelectedCodes\":\"b2b\",\"criteriaSelectedNames\":\"B2B\",\"postanalysisoutputId\":\"385f2dd2-914e-4d3b-98bb-1cd2e60844f5\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyCountry\",\"criteriadimensionLabel\":\"Geography\",\"criteriaSelectedCodes\":\"SG\",\"criteriaSelectedNames\":\"Singapore\",\"postanalysisoutputId\":\"19d452ba-a28d-4644-862a-8e524aae3e98\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyRevenueRange\",\"criteriadimensionLabel\":\"Monthly Revenue Range\",\"criteriaSelectedCodes\":\"above250k\",\"criteriaSelectedNames\":\"Sales: > 250K $/month\",\"postanalysisoutputId\":\"9b4edc6d-3d1f-47d5-ad48-91fbf12737f5\"}]"
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "page": 0,
+        "totalCount": 1,
+        "pageSize": 20,
+        "nextPage": false,
+        "totalPages": 1
+      }
+    },
+    "overall_confidence": 0.58
+  },
+  "profile": {
+    "name": "Tookitaki",
+    "type": "organization",
+    "headline": "Tookitaki is a Singapore-based B2B fintech/software company founded in 2015, providing AI-driven fraud prevention and anti-money laundering compliance software; Kruncher data states it was acquired by Thunes on 19 Apr 2022.",
+    "profile_background": "Tookitaki is described as building a trust layer for financial services, using collaborative intelligence and federated AI for real-time fraud detection and AML compliance. Its customers are described as global banks and fintech companies. Kruncher lists the company as growth stage, with 81 employees, monthly revenue range above USD 250k, and a deal score of 81.",
+    "company_profile": "{\"name\": \"Tookitaki\", \"website\": \"https://www.tookitaki.com\", \"founded_year\": 2015, \"country\": \"SG\", \"industry\": [\"fintech\", \"artificial intelligence and machine learning\", \"software\"], \"business_model\": \"B2B\", \"stage\": \"Growth / Series B-C\", \"employee_count\": 81, \"revenue_range\": \"above USD 250k per month\", \"summary\": \"AI-driven fraud prevention and anti-money laundering compliance software for global banks and fintech companies.\", \"products_or_platforms\": [\"Anti-Financial Crime Ecosystem\", \"FinCense compliance platform\"], \"status_notes\": \"Kruncher growth-score explanation states Tookitaki was acquired by Thunes on 19 Apr 2022.\"}",
+    "known_roles": [
+      "Provider of fraud prevention and AML compliance software",
+      "Acquirer of Tookitaki, according to Kruncher data"
+    ],
+    "aum": null,
+    "investments": [],
+    "key_entities": [
+      "Tookitaki",
+      "TOOKITAKI TECHNOLOGIES UK LTD | dissolved | 13353253",
+      "Thunes",
+      "FinCense",
+      "Anti-Financial Crime Ecosystem"
+    ],
+    "geography": [
+      "{\"location\": \"Singapore\", \"evidence\": \"Kruncher lists companyCountry as SG.\"}",
+      "{\"location\": \"United Kingdom\", \"evidence\": \"Companies House record supplied for TOOKITAKI TECHNOLOGIES UK LTD, now dissolved.\"}"
+    ],
+    "kyc_checks": [
+      "companies_house: [{'company_name': 'TOOKITAKI TECHNOLOGIES UK LTD', 'company_number': '13353253', 'status': 'dissolved', 'company_type': 'ltd', 'date_of_creation': '2021-04-23', 'address_snippet': '10 John Street, London, United Kingdom, WC1N 2EB', 'officers': []}]",
+      "notes: No sanctions, PEP, adverse-media, or officer findings were supplied."
+    ],
+    "meeting_angles": [
+      "Discuss how Tookitaki positions its AI and federated-learning approach versus other AML and fraud-detection vendors.",
+      "Clarify current operating structure and go-to-market since the reported acquisition by Thunes.",
+      "Explore customer segments across banks and fintechs, including any focus on Asia or global financial institutions.",
+      "Understand adoption and differentiation of FinCense and the Anti-Financial Crime Ecosystem.",
+      "Confirm current growth indicators given Kruncher notes modest hiring, senior leader hire, stronger partner-logo growth, declining web traffic, and largely flat functional headcount."
+    ],
+    "openers": [
+      "How has Tookitaki’s strategy evolved since the Thunes acquisition?",
+      "Which customer pain points are driving demand for FinCense today: fraud prevention, AML compliance, or broader financial-crime operations?",
+      "How does the community-driven AFC Ecosystem contribute to detection quality or model performance?",
+      "What is the current geographic focus for new bank and fintech customers?"
+    ],
+    "risks_or_gaps": [
+      "Kruncher states Tookitaki was acquired by Thunes; current legal ownership and operating independence should be confirmed.",
+      "The supplied UK Companies House entity is dissolved; determine whether any other active UK or international entities are relevant.",
+      "No Companies House officers were supplied.",
+      "No sanctions, PEP, adverse-media, or beneficial-ownership checks were supplied.",
+      "AUM is not applicable or not supplied.",
+      "No investment activity by Tookitaki was supplied."
+    ],
+    "companies_house": [
+      {
+        "company_name": "TOOKITAKI TECHNOLOGIES UK LTD",
+        "company_number": "13353253",
+        "company_status": "dissolved",
+        "company_type": "ltd",
+        "date_of_creation": "2021-04-23",
+        "address_snippet": "10 John Street, London, United Kingdom, WC1N 2EB",
+        "links": {
+          "self": "/company/13353253"
+        }
+      }
+    ],
+    "companies_house_officers": [],
+    "wikidata": [],
+    "kruncher": null,
+    "kruncher_projects": {
+      "search": "Tookitaki",
+      "page": 0,
+      "page_size": 20,
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": [
+          {
+            "initial": "",
+            "colorLogo": "red",
+            "id": "880e43ed-f4b6-46d4-ba48-311b5a820680",
+            "name": null,
+            "companyName": "Tookitaki",
+            "companyLegalName": null,
+            "companyEmail": null,
+            "companyWebsite": "https://www.tookitaki.com",
+            "companyAlternativeWebsite": [],
+            "companyIndustry": "fintech,artificialintelligenceandmachinelearning,software",
+            "companyCountry": "SG",
+            "companyBusinessModel": "b2b",
+            "companyStage": "growthSeriesBC",
+            "companyStatus": null,
+            "companyRevenueRange": "above250k",
+            "employeeCount": 81,
+            "foundedYear": 2015,
+            "companyLogo": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_com_logo_dealroomscraper_png",
+            "companySummary": "Tookitaki provides AI-driven fraud prevention and anti-money laundering compliance software for global banks and fintech companies.",
+            "companyLongSummary": "Tookitaki is transforming financial services by building a robust trust layer focused on preventing fraud and combating money laundering. The company leverages collaborative intelligence and a federated AI approach to deliver real-time fraud detection and AML compliance solutions. Its key offerings include the community-driven Anti-Financial Crime (AFC) Ecosystem and the end-to-end FinCense compliance platform. Tookitaki serves prominent global banks and fintech companies, ensuring they meet regulatory requirements and mitigate non-compliance risks. The company has been recognized by leading financial entities in Asia and received awards like the World Economic Forum Technology Pioneer.",
+            "companyKeywordSummary": "B2B, Financial Services, Anti-Money Laundering, Fraud Prevention, Artificial Intelligence",
+            "changeStatusReason": null,
+            "investmentCustomer": 0,
+            "investmentCustomerCurrency": "USD",
+            "isVisibile": true,
+            "isPending": false,
+            "processing": "Done",
+            "originType": "manualUpload",
+            "originFullName": "Shubham Goyal (Web Upload)",
+            "sourceSenderEmail": null,
+            "sourceSenderType": null,
+            "sourceAdapter": null,
+            "investmentCriteriaOutcome": "match",
+            "dealScore": 81,
+            "growingScoreOutcome": "companyAcquired",
+            "growingScore": 0,
+            "growingScoreExplanation": "The company state override applies because datapoints explicitly confirm Tookitaki was acquired by Thunes on 19/Apr/2022. That sets the growthScore to companyAcquired regardless of other operating signals. For context, recent signals show modest hiring activity, a senior leader hire, and stronger partner-logo growth, offset by declining web traffic and largely flat functional headcount.",
+            "mostRelevantEventLastAnalysis": "positive",
+            "hasDuplicates": false,
+            "projectuser": {
+              "role": "owner",
+              "notifyUser": false
+            },
+            "projectstatus": {
+              "name": "New",
+              "code": "new",
+              "order": 0,
+              "isVisible": "N",
+              "hasProjectPhase": "N"
+            },
+            "projectphase": {
+              "name": "-",
+              "code": "undecided",
+              "order": 10,
+              "isVisible": "N"
+            },
+            "projectowner": {
+              "initials": "SG",
+              "colorLogo": "indigo",
+              "fullName": "Shubham Goyal",
+              "email": "shubham.goyal@presight.ai",
+              "status": "active"
+            },
+            "analyses": [
+              {
+                "id": "fcbf6dae-f550-4c6f-a4af-e6d03a527368",
+                "type": "company",
+                "status": "completed",
+                "createdAt": "2026-06-30T06:14:23.107Z"
+              }
+            ],
+            "projectscores": [
+              {
+                "status": "done",
+                "scoreText": "Match",
+                "score": 48,
+                "structuredData": "[{\"status\":\"secondary\",\"criteriadimensionType\":\"companyIndustry\",\"criteriadimensionLabel\":\"Industry\",\"criteriaSelectedCodes\":\"fintech,artificialintelligenceandmachinelearning,software\",\"criteriaSelectedNames\":\"Fintech, AI and Machine Learning, Software\",\"postanalysisoutputId\":\"77e928b6-f99d-4a79-aed6-273cb555ff78\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyStage\",\"criteriadimensionLabel\":\"Company Stage\",\"criteriaSelectedCodes\":\"growthSeriesBC\",\"criteriaSelectedNames\":\"Growth (Series B/C)\",\"postanalysisoutputId\":\"be774018-2948-4921-a559-d9465c4478cd\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyBusinessModel\",\"criteriadimensionLabel\":\"Business Model\",\"criteriaSelectedCodes\":\"b2b\",\"criteriaSelectedNames\":\"B2B\",\"postanalysisoutputId\":\"385f2dd2-914e-4d3b-98bb-1cd2e60844f5\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyCountry\",\"criteriadimensionLabel\":\"Geography\",\"criteriaSelectedCodes\":\"SG\",\"criteriaSelectedNames\":\"Singapore\",\"postanalysisoutputId\":\"19d452ba-a28d-4644-862a-8e524aae3e98\"},{\"status\":\"secondary\",\"criteriadimensionType\":\"companyRevenueRange\",\"criteriadimensionLabel\":\"Monthly Revenue Range\",\"criteriaSelectedCodes\":\"above250k\",\"criteriaSelectedNames\":\"Sales: > 250K $/month\",\"postanalysisoutputId\":\"9b4edc6d-3d1f-47d5-ad48-91fbf12737f5\"}]"
+              }
+            ]
+          }
+        ],
+        "pagination": {
+          "page": 0,
+          "totalCount": 1,
+          "pageSize": 20,
+          "nextPage": false,
+          "totalPages": 1
+        }
+      }
+    }
+  },
+  "confidence": {
+    "name": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "type": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "headline": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "profile_background": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "company_profile": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "known_roles": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "aum": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "investments": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "key_entities": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "geography": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "kyc_checks": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "meeting_angles": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "openers": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "risks_or_gaps": {
+      "score": 0.72,
+      "reason": "Derived from organization enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "companies_house": {
+      "score": 0.92,
+      "reason": "Direct Companies House API match."
+    },
+    "companies_house_officers": {
+      "score": 0.0,
+      "reason": "No Companies House officer match available."
+    },
+    "wikidata": {
+      "score": 0.0,
+      "reason": "No Wikidata entity match available."
+    },
+    "kruncher": {
+      "score": 0.0,
+      "reason": "No Kruncher research result available."
+    },
+    "kruncher_projects": {
+      "score": 0.86,
+      "reason": "Kruncher project search result."
+    }
+  },
+  "overall_confidence": 0.58,
+  "sources": [],
+  "warnings": []
+}

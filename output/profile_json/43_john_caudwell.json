@@ -1,0 +1,144 @@
+{
+  "generated_for": "John Caudwell",
+  "generated_at": "2026-07-06T18:43:31.704951+00:00",
+  "source_fanout": {
+    "query_person_name": "John Caudwell",
+    "query_company_name": "Caudwell Holdings Ltd",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "43",
+    "final_selection": "SELECT",
+    "name": "John Caudwell",
+    "clean_name": "John Caudwell",
+    "firm": "Caudwell Holdings Ltd (founder Phones 4u)",
+    "clean_company": "Caudwell Holdings Ltd",
+    "role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 3 - plausible / propensity",
+    "identity_match": "B",
+    "selection_score": "41",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£1.6 billion",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "£1.6 billion",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/John_Caudwell"
+    ],
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/John_Caudwell",
+      "https://www.bbc.com/news/articles/cy8ln9jj92yo",
+      "https://www.linkedin.com/in/johndcaudwell",
+      "https://johncaudwell.com/"
+    ],
+    "notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+    "research_gaps": "",
+    "sanctions_pep": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "John Caudwell",
+      "companyName": "Caudwell Holdings Ltd",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "John Caudwell",
+          "companyName": "Caudwell Holdings Ltd",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "John Caudwell",
+          "companyName": "Caudwell Holdings Ltd",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "John Caudwell",
+    "organization": "Caudwell Holdings Ltd",
+    "role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "£1.6 billion",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/John_Caudwell",
+      "https://www.bbc.com/news/articles/cy8ln9jj92yo",
+      "https://www.linkedin.com/in/johndcaudwell",
+      "https://johncaudwell.com/"
+    ],
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/John_Caudwell"
+    ],
+    "notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+    "research_gaps": "",
+    "sanctions_pep": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "43",
+    "Final Selection": "SELECT",
+    "Name": "John Caudwell",
+    "Clean Name": "John Caudwell",
+    "Firm": "Caudwell Holdings Ltd (founder Phones 4u)",
+    "Clean Company": "Caudwell Holdings Ltd",
+    "Role": "Founder Phones 4u; Chairman Caudwell Holdings / Caudwell Children",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£1.6 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Associated Org Match": "Caudwell (Caudwell Holdings Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "John Caudwell (Phones4u founder)",
+    "Sanctions/PEP": "adverse-media / PEP flag recorded (sensitive context withheld; see source)",
+    "Goodwood Evidence #": "19",
+    "Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell | https://www.bbc.com/news/articles/cy8ln9jj92yo | https://www.linkedin.com/in/johndcaudwell | https://johncaudwell.com/",
+    "Notes": "Founder of Phones4u; single PSC of Caudwell Holdings at 75%+.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "1,600,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "2,032,000,000",
+    "Financial Scale Display": "£1.6 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "1600000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "2032000000",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/John_Caudwell",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

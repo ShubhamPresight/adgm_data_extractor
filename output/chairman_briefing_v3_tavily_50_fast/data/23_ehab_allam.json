@@ -1,0 +1,297 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Ehab Allam"
+    },
+    "angle_discovery": {
+      "profile_archetype": "luxury collector",
+      "most_relevant_themes": [
+        "Historic F1 collector access and Goodwood-to-Yas event bridge",
+        "Family enterprise governance and post-Hull City second act",
+        "Allam Marine / Allamhouse operating-business credibility"
+      ],
+      "chairman_hook": "Open on his Benetton B191 and repeated Goodwood attendance: ask what Abu Dhabi would need to offer to feel as personal and collector-led as Goodwood.",
+      "business_opportunity": "Position ADGM as a discreet governance and holding-structure platform for family enterprise, collector assets, and future sports/luxury investments, using Yas GP as the relationship anchor.",
+      "uae_abu_dhabi_bridge": "No direct Ehab Allam-Abu Dhabi/UAE activity is evidenced in the supplied sources; strongest bridge is motorsport: Yas Marina’s Abu Dhabi GP platform and ADNOC’s founding-partner role.",
+      "latest_or_historical_signal": "Most useful signal: serial Goodwood FoS attendance listed for 2021, 2022, 2024 and 2025, plus private entrant/owner note for a Benetton B191.",
+      "research_gaps_that_matter": [
+        "Confirm current Allamhouse title because CSV says Managing Director while LinkedIn directory snippet says Chairman.",
+        "Confirm any direct Abu Dhabi/UAE relationships before using a regional familiarity angle.",
+        "Verify whether Benetton B191 ownership/entry is current and personally tied to Ehab Allam.",
+        "Run sanctions, adverse media, litigation and company-register checks before discussing regulated or capital-structuring matters.",
+        "Verify personal wealth independently; supplied HNWI label is a family wealth proxy, not personal net worth."
+      ]
+    },
+    "bio_information": {
+      "name": "Ehab Allam",
+      "primary_role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+      "organization": "Allamhouse Limited",
+      "nationality": "British-Egyptian",
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Goodwood-linked collector and family-enterprise operator; potential ADGM family-office and Yas",
+      "quick_bio": "Ehab Allam is linked to Allamhouse/Allam Marine, former Hull City vice-chairman, and a probable serial Goodwood attendee with a Benetton B191 private entrant/owner note.",
+      "purpose_of_meeting": "Create rapport through historic F1, then test whether ADGM governance or Yas collector programming is relevant to his next chapter.",
+      "source_of_wealth": "Allam family business interests around Allam Marine; Hull City ownership history is context, not verified personal wealth.",
+      "career_highlights": [
+        "Hull City vice-chairman from 2010 to 2022: sports-asset operating experience gives the Chairman a credible ownership-governance conversation.",
+        "Allamhouse / Allam Marine role: family-enterprise operating base makes ADGM structuring relevant if international assets or succession are live.",
+        "Benetton B191 and repeated Goodwood presence: a specific collector hook for moving from courtesy meeting to Yas-linked motorsport programming."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE activity is evidenced; avoid assuming regional familiarity in the opening.",
+        "Motorsport bridge is event-led: Goodwood attendance and B191 note map naturally to Yas Marina’s GP ecosystem.",
+        "Location evidence points to East Riding/Hull; British-Egyptian nationality is stated only in the supplied Wikipedia extract."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Benetton B191/Goodwood collector profile -> test a Yas classic-F1 owner showcase around Abu Dhabi GP week.",
+        "Wealth & Family Offices: Allam family enterprise and sports ownership history -> introduce ADGM family-office governance if active asset structuring is confirmed.",
+        "Luxury Tourism & Hospitality: probable serial Goodwood attendance -> convert collector interest into curated Yas Island GP hospitality and high-value visitor programming."
+      ],
+      "icebreakers": "Yas angle: “What would make Yas feel as personal for historic F1 owners as Goodwood?” -> test a collector-led GP concept; Paddock angle: “The Benetton B191 is a specific choice - what drew you to it?” -> unlock collector network; Second-act angle: “After Hull City, are you focused on operating businesses or passion assets?” -> calibrate ADGM relevance",
+      "red_flags": "No sanctions/PEP result supplied; no adverse media/litigation/register clearance in input. Identity match B and Kruncher 404 require confirmation before sensitive asks.",
+      "footnote_1": "Identity and role from supplied CSV/enriched profile; Kruncher returned person-not-found.",
+      "footnote_2": "Wealth is workbook family proxy only; no verified personal public estimate supplied.",
+      "footnote_3": "UAE bridge relies on Yas/F1 evidence; no direct Ehab-Abu Dhabi link supplied."
+    },
+    "data_quality_flags": [
+      "Kruncher returned HTTP 404/person not found; treat identity enrichment as incomplete.",
+      "Identity match is graded B in the supplied CSV, so confirm the attendee is the same Ehab Allam.",
+      "LinkedIn directory snippet is ambiguous and lists multiple Ehab Allam profiles; do not rely on it for UAE linkage.",
+      "Financial metric is explicitly a family wealth proxy from the workbook, not verified personal net worth.",
+      "No direct Abu Dhabi, UAE or ADGM link for Ehab Allam is evidenced in the supplied sources."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Ehab Allam",
+    "generated_at": "2026-07-06T18:42:35.661116+00:00",
+    "source_fanout": {
+      "query_person_name": "Ehab Allam",
+      "query_company_name": "Allamhouse Limited",
+      "query_person_type": "employee"
+    },
+    "csv_profile": {
+      "overall_rank": "23",
+      "final_selection": "SELECT",
+      "name": "Ehab Allam",
+      "clean_name": "Ehab Allam",
+      "firm": "Allamhouse Limited / Allam Marine",
+      "clean_company": "Allamhouse Limited",
+      "role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+      "category": "Executive/Attendee",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://en.wikipedia.org/wiki/Assem_Allam",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Assem_Allam"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Assem_Allam"
+      ],
+      "notes": "Car: Benetton B191. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Ehab Allam",
+        "companyName": "Allamhouse Limited",
+        "type": "employee"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Ehab Allam",
+            "companyName": "Allamhouse Limited",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Ehab Allam",
+      "organization": "Allamhouse Limited",
+      "role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+      "category": "Executive/Attendee",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Assem_Allam"
+      ],
+      "verified_metric_source_urls": [
+        "https://en.wikipedia.org/wiki/Assem_Allam"
+      ],
+      "notes": "Car: Benetton B191. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "23",
+      "Final Selection": "SELECT",
+      "Name": "Ehab Allam",
+      "Clean Name": "Ehab Allam",
+      "Firm": "Allamhouse Limited / Allam Marine",
+      "Clean Company": "Allamhouse Limited",
+      "Role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+      "Category": "Executive/Attendee",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "20",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://en.wikipedia.org/wiki/Assem_Allam",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+      "Notes": "Car: Benetton B191. private entrant/owner",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://en.wikipedia.org/wiki/Assem_Allam",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Ehab Allam\" \"Allamhouse Limited\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Ehab Allam\" \"Allamhouse Limited\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Allamhouse Limited\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Ehab Allam\" \"Allamhouse Limited\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ehab Allam - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ehab_Allam",
+        "snippet": "**Ehab Allam** (born July 1971) is a British-Egyptian business executive who was the vice-chairman of association football club Hull City from 2010 to 2022. He is the son of Assem Allam. Allam was born in Kingston upon Hull, England, in July 1971. His father, Assem, was a businessman, who had moved to the city to escape the regime of Gamal Abdel Nasser in his home country of Egypt just three years earlier. On 16 December 2010, Allam's father became chairman of Hull City, having completed a takeover of the Championship side amidst a financial crisis. Manager Steve Bruce, who had been appointed by the Allams in 2012 and engineered an strong friendship with the father-and-son duo, steered the club back to the top-flight at the end of the season. The next week, Ehab Allam released a message to the club's fans thanking them for their support throughout his family's 11 years in charge.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "50+ \"Ehab Allam\" profiles - LinkedIn",
+        "url": "https://www.linkedin.com/pub/dir/Ehab/Allam",
+        "snippet": "Ehab Allam. Chairman at ALLAMHOUSE LIMITED. East Riding Of Yorkshire ... United Arab Emirates. al meherbi group. Ehab Allam. Engineer. United",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "ADNOC Extends Partnership for the Formula 1 Etihad Airways Abu Dhabi Grand Prix - ADNOC",
+        "url": "https://www.adnoc.ae/en/news-and-media/press-releases/2025/adnoc-extends-partnership-for-the-formula-1-etihad-airways-abu-dhabi-grand-prix",
+        "snippet": "###### Our Story. ###### Our Strategy. ###### Our Partners. We adopt a proactive and adaptive marketing model and are developing new trading capabilities to better meet the growing demand for oil, gas and refined products around the world. ###### Our Projects. ###### Unconventional Gas. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. ###### AI Lab. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. As an Official Founding Partner since 2019, ADNOC will introduce The Race Within, its new F1 campaign that highlights the UAE’s spirit of performance, ambition and national pride. Omar Al Suwaidi, Director, The Executive Office, ADNOC, said: “We are delighted to extend our partnership with the Abu Dhabi Grand Prix, an iconic event that exemplifies the energy and ambition of the UAE.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Yas Island Abu Dhabi unveils Grand Prix Package for F1 Fans",
+        "url": "https://www.tradearabia.com/News/463489/Yas-Island-Abu-Dhabi-unveils-Grand-Prix-Package-for-F1-Fans",
+        "snippet": "Yas Island Abu Dhabi has announced the return of its Grand Prix Package for 2026, offering motorsport fans the opportunity to enjoy four",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Ehab Allam - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ehab_Allam",
+        "intent": "direct_abu_dhabi_link",
+        "text": "**Ehab Allam** (born July 1971) is a British-Egyptian business executive who was the vice-chairman of association football club Hull City from 2010 to 2022. He is the son of Assem Allam. Allam was born in Kingston upon Hull, England, in July 1971. His father, Assem, was a businessman, who had moved to the city to escape the regime of Gamal Abdel Nasser in his home country of Egypt just three years earlier. On 16 December 2010, Allam's father became chairman of Hull City, having completed a takeover of the Championship side amidst a financial crisis. Manager Steve Bruce, who had been appointed by the Allams in 2012 and engineered an strong friendship with the father-and-son duo, steered the club back to the top-flight at the end of the season. The next week, Ehab Allam released a message to the club's fans thanking them for their support throughout his family's 11 years in charge."
+      },
+      {
+        "title": "50+ \"Ehab Allam\" profiles - LinkedIn",
+        "url": "https://www.linkedin.com/pub/dir/Ehab/Allam",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Ehab Allam. Chairman at ALLAMHOUSE LIMITED. East Riding Of Yorkshire ... United Arab Emirates. al meherbi group. Ehab Allam. Engineer. United"
+      },
+      {
+        "title": "ADNOC Extends Partnership for the Formula 1 Etihad Airways Abu Dhabi Grand Prix - ADNOC",
+        "url": "https://www.adnoc.ae/en/news-and-media/press-releases/2025/adnoc-extends-partnership-for-the-formula-1-etihad-airways-abu-dhabi-grand-prix",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "###### Our Story. ###### Our Strategy. ###### Our Partners. We adopt a proactive and adaptive marketing model and are developing new trading capabilities to better meet the growing demand for oil, gas and refined products around the world. ###### Our Projects. ###### Unconventional Gas. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. ###### AI Lab. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. This US$ 600 million (AED 2.2 BN) project will revolutionize power and water generation at our General Utilities Plant in Ruwais. As an Official Founding Partner since 2019, ADNOC will introduce The Race Within, its new F1 campaign that highlights the UAE’s spirit of performance, ambition and national pride. Omar Al Suwaidi, Director, The Executive Office, ADNOC, said: “We are delighted to extend our partnership with the Abu Dhabi Grand Prix, an iconic event that exemplifies the energy and ambition of the UAE."
+      },
+      {
+        "title": "Yas Island Abu Dhabi unveils Grand Prix Package for F1 Fans",
+        "url": "https://www.tradearabia.com/News/463489/Yas-Island-Abu-Dhabi-unveils-Grand-Prix-Package-for-F1-Fans",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Yas Island Abu Dhabi has announced the return of its Grand Prix Package for 2026, offering motorsport fans the opportunity to enjoy four"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "23",
+    "Final Selection": "SELECT",
+    "Name": "Ehab Allam",
+    "Clean Name": "Ehab Allam",
+    "Firm": "Allamhouse Limited / Allam Marine",
+    "Clean Company": "Allamhouse Limited",
+    "Role": "Managing Director, Allamhouse Ltd (Allam Marine)",
+    "Category": "Executive/Attendee",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "20",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Notes": "Car: Benetton B191. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI (Allam family — Allam Marine, Hull City FC owners)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Assem_Allam",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "generated_for": "Henry Maxey",
+  "generated_at": "2026-07-06T18:43:39.046644+00:00",
+  "source_fanout": {
+    "query_person_name": "Henry Maxey",
+    "query_company_name": "Ruffer LLP",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "47",
+    "final_selection": "SELECT",
+    "name": "Henry Maxey",
+    "clean_name": "Henry Maxey",
+    "firm": "Ruffer LLP",
+    "clean_company": "Ruffer LLP",
+    "role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "41",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.ruffer.co.uk/en/about/whos-who",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.ruffer.co.uk/en/about/whos-who"
+    ],
+    "source_urls": [
+      "https://www.ruffer.co.uk/en/about/whos-who",
+      "https://www.advratings.com/company/ruffer",
+      "https://www.linkedin.com/company/ruffer-llp",
+      "https://www.ruffer.co.uk"
+    ],
+    "notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Henry Maxey",
+      "companyName": "Ruffer LLP",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Henry Maxey",
+          "companyName": "Ruffer LLP",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Henry Maxey",
+          "companyName": "Ruffer LLP",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Henry Maxey",
+    "organization": "Ruffer LLP",
+    "role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://www.ruffer.co.uk/en/about/whos-who",
+      "https://www.advratings.com/company/ruffer",
+      "https://www.linkedin.com/company/ruffer-llp",
+      "https://www.ruffer.co.uk"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.ruffer.co.uk/en/about/whos-who"
+    ],
+    "notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "47",
+    "Final Selection": "SELECT",
+    "Name": "Henry Maxey",
+    "Clean Name": "Henry Maxey",
+    "Firm": "Ruffer LLP",
+    "Clean Company": "Ruffer LLP",
+    "Role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Associated Org Match": "Ruffer LLP",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.ruffer.co.uk/en/about/whos-who | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+    "Notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "18,800,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "23,876,000,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "18800000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "23876000000",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

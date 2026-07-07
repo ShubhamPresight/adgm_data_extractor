@@ -1,0 +1,117 @@
+{
+  "generated_for": "Charles Dunstone",
+  "generated_at": "2026-07-06T18:42:28.878168+00:00",
+  "source_fanout": {
+    "query_person_name": "Charles Dunstone",
+    "query_company_name": "Freston Ventures",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "20",
+    "final_selection": "SELECT",
+    "name": "Sir Charles Dunstone",
+    "clean_name": "Charles Dunstone",
+    "firm": "Freston Ventures / Carphone Warehouse / TalkTalk (co-founder)",
+    "clean_company": "Freston Ventures",
+    "role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "A",
+    "selection_score": "47",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/T...",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [],
+    "source_urls": [],
+    "notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+    "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Charles Dunstone",
+      "companyName": "Freston Ventures",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Charles Dunstone",
+          "companyName": "Freston Ventures",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Charles Dunstone",
+          "companyName": "Freston Ventures",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Charles Dunstone",
+    "organization": "Freston Ventures",
+    "role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [],
+    "verified_metric_source_urls": [],
+    "notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+    "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "20",
+    "Final Selection": "SELECT",
+    "Name": "Sir Charles Dunstone",
+    "Clean Name": "Charles Dunstone",
+    "Firm": "Freston Ventures / Carphone Warehouse / TalkTalk (co-founder)",
+    "Clean Company": "Freston Ventures",
+    "Role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "47",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+    "Financial Basis": "AUM / finance metric from input",
+    "Goodwood Evidence #": "5",
+    "Notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+    "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/T...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

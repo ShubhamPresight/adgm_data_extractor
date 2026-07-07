@@ -1,0 +1,137 @@
+{
+  "generated_for": "Quirina Louwman",
+  "generated_at": "2026-07-06T18:43:02.190232+00:00",
+  "source_fanout": {
+    "query_person_name": "Quirina Louwman",
+    "query_company_name": "Louwman Group",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "34",
+    "final_selection": "SELECT",
+    "name": "Quirina Louwman",
+    "clean_name": "Quirina Louwman",
+    "firm": "Louwman Group / Louwman Museum (family)",
+    "clean_company": "Louwman Group",
+    "role": "Louwman family (Louwman Group/Museum); owner-entrant",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "44",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthie...",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Louwman_Museum"
+    ],
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "https://www.linkedin.com/company/wates/",
+      "https://www.wates.co.uk/"
+    ],
+    "notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Quirina Louwman",
+      "companyName": "Louwman Group",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Quirina Louwman",
+          "companyName": "Louwman Group",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Quirina Louwman",
+          "companyName": "Louwman Group",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Quirina Louwman",
+    "organization": "Louwman Group",
+    "role": "Louwman family (Louwman Group/Museum); owner-entrant",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Louwman_Museum",
+      "https://www.linkedin.com/company/wates/",
+      "https://www.wates.co.uk/"
+    ],
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Louwman_Museum"
+    ],
+    "notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "34",
+    "Final Selection": "SELECT",
+    "Name": "Quirina Louwman",
+    "Clean Name": "Quirina Louwman",
+    "Firm": "Louwman Group / Louwman Museum (family)",
+    "Clean Company": "Louwman Group",
+    "Role": "Louwman family (Louwman Group/Museum); owner-entrant",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "12",
+    "Selection Score": "44",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthiest automotive families)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+    "Org Type": "holding",
+    "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+    "Notes": "Car: Alfa Romeo 8C 2900B Spyder 'The Whale'. entrant+driver",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI — Louwman family (Louwman Group owners; one of the Netherlands' wealthie...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Louwman_Museum",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

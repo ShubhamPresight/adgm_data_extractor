@@ -1,0 +1,145 @@
+{
+  "generated_for": "Brian Souter",
+  "generated_at": "2026-07-06T18:42:59.744646+00:00",
+  "source_fanout": {
+    "query_person_name": "Brian Souter",
+    "query_company_name": "Souter Investments Limited",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "33",
+    "final_selection": "SELECT",
+    "name": "Sir Brian Souter",
+    "clean_name": "Brian Souter",
+    "firm": "Souter Investments Limited",
+    "clean_company": "Souter Investments Limited",
+    "role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "45",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Souter Investments has invested £800m+ across 100+ private-equity deals since...",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b..."
+    ],
+    "source_urls": [
+      "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk",
+      "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+      "https://uk.linkedin.com/company/souter-investments-limited",
+      "https://www.souterinvestments.com/"
+    ],
+    "notes": "Stagecoach co-founder; principal of the Souter family office.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Brian Souter",
+      "companyName": "Souter Investments Limited",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Brian Souter",
+          "companyName": "Souter Investments Limited",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Brian Souter",
+          "companyName": "Souter Investments Limited",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Brian Souter",
+    "organization": "Souter Investments Limited",
+    "role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk",
+      "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+      "https://uk.linkedin.com/company/souter-investments-limited",
+      "https://www.souterinvestments.com/"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b..."
+    ],
+    "notes": "Stagecoach co-founder; principal of the Souter family office.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "33",
+    "Final Selection": "SELECT",
+    "Name": "Sir Brian Souter",
+    "Clean Name": "Brian Souter",
+    "Firm": "Souter Investments Limited",
+    "Clean Company": "Souter Investments Limited",
+    "Role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "19",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+    "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Sir Brian Souter",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk | https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+    "Notes": "Stagecoach co-founder; principal of the Souter family office.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "800,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "1,016,000,000",
+    "Financial Scale Display": "Souter Investments has invested £800m+ across 100+ private-equity deals since...",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "800000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "1016000000",
+    "Verified Metric Source URLs": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

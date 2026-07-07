@@ -1,0 +1,127 @@
+{
+  "generated_for": "Roy E. Carroll",
+  "generated_at": "2026-07-06T18:44:10.327111+00:00",
+  "source_fanout": {
+    "query_person_name": "Roy E. Carroll",
+    "query_company_name": "The Carroll Companies",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "50",
+    "final_selection": "SELECT",
+    "name": "Roy E. Carroll",
+    "clean_name": "Roy E. Carroll",
+    "firm": "The Carroll Companies",
+    "clean_company": "The Carroll Companies",
+    "role": "Owner, The Carroll Companies (real estate)",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 1 - confirmed / near-certain",
+    "identity_match": "A",
+    "selection_score": "40",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "The Carroll Companies — real-estate development/management portfolio",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "The Carroll Companies — real-estate development/management portfolio",
+    "verified_metric_type": "Net worth / private real estate scale",
+    "verified_metric_source_urls": [
+      "https://www.forbes.com/profile/roy-carroll/",
+      "https://www.thecarrollcompanies.com/"
+    ],
+    "source_urls": [],
+    "notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+    "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Source identified; current value requires direct verification",
+    "verification_notes": "Private real estate wealth proxy, not AUM."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Roy E. Carroll",
+      "companyName": "The Carroll Companies",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Roy E. Carroll",
+          "companyName": "The Carroll Companies",
+          "type": "founder"
+        },
+        "warning": "Kruncher person research failed: ReadTimeout",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Roy E. Carroll",
+          "companyName": "The Carroll Companies",
+          "type": "employee"
+        },
+        "warning": "Kruncher person research failed: ReadTimeout",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher person research failed: ReadTimeout",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Roy E. Carroll",
+    "organization": "The Carroll Companies",
+    "role": "Owner, The Carroll Companies (real estate)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "The Carroll Companies — real-estate development/management portfolio",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "Net worth / private real estate scale",
+    "source_urls": [],
+    "verified_metric_source_urls": [
+      "https://www.forbes.com/profile/roy-carroll/",
+      "https://www.thecarrollcompanies.com/"
+    ],
+    "notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+    "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher person research failed: ReadTimeout"
+  },
+  "csv_source_table": {
+    "Overall Rank": "50",
+    "Final Selection": "SELECT",
+    "Name": "Roy E. Carroll",
+    "Clean Name": "Roy E. Carroll",
+    "Firm": "The Carroll Companies",
+    "Clean Company": "The Carroll Companies",
+    "Role": "Owner, The Carroll Companies (real estate)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "6",
+    "Selection Score": "40",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "The Carroll Companies — real-estate development/management portfolio",
+    "Financial Basis": "AUM / finance metric from input",
+    "Goodwood Evidence #": "5",
+    "Notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+    "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "The Carroll Companies — real-estate development/management portfolio",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Verification Pass Status": "Source identified; current value requires direct verification",
+    "Verified Metric Type": "Net worth / private real estate scale",
+    "Verified Net Worth Currency": "USD",
+    "Verified Assets / Portfolio / Revenue Detail": "Forbes profile identified in earlier workflow; company is private real-estate platform. Exact current net worth/company assets require direct Forbes/company verification.",
+    "Verified Metric As-of Date": "Needs verification",
+    "Verified Metric Source URLs": "https://www.forbes.com/profile/roy-carroll/ | https://www.thecarrollcompanies.com/",
+    "Verification Notes": "Private real estate wealth proxy, not AUM."
+  }
+}

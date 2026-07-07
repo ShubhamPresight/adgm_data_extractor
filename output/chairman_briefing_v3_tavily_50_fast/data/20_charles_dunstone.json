@@ -1,0 +1,245 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Charles Dunstone"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Founder-to-investor scale-up playbook",
+        "Consumer technology and challenger-brand growth",
+        "Sailing, classic yachts and luxury-maritime access"
+      ],
+      "chairman_hook": "Open with Freston’s own origin line: from selling mobile phones from a car boot to Carphone Warehouse, TalkTalk and Best Buy Mobile; ask what Abu Dhabi should learn about scaling challengers.",
+      "business_opportunity": "Position ADGM as the MENA structuring and landing platform for Freston-backed UK consumer and technology scale-ups; ask which portfolio companies need GCC capital, regulation or market-entry support.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE link is evidenced in the provided searches; strongest bridge is ADGM for scale-up expansion plus Abu Dhabi luxury-maritime hospitality around his sailing/yacht profile.",
+      "latest_or_historical_signal": "Most useful signal is Freston’s self-description: Dunstone and Roger Taylor now back promising brands with funding, strategy and lifecycle support, rooted in the Carphone/TalkTalk founder journey.",
+      "research_gaps_that_matter": [
+        "Confirm any direct Abu Dhabi, UAE or ADGM touchpoints before using a regional familiarity angle.",
+        "Verify current Freston role, portfolio focus and decision authority so the Chairman can ask for a concrete portfolio entry point.",
+        "Verify any personal net-worth estimate from a primary public source; workbook figure is an unverified proxy.",
+        "Run sanctions, adverse media, litigation and register checks; no reliable clearance evidence is provided."
+      ]
+    },
+    "bio_information": {
+      "name": "Charles Dunstone",
+      "primary_role": "Co-founder Carphone Warehouse/TalkTalk",
+      "organization": "Freston Ventures",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Founder-investor: consumer-scale operator",
+      "quick_bio": "Founder-investor whose Freston story links Carphone Warehouse, TalkTalk and Best Buy Mobile to backing disruptive British scale-ups with funding, strategy and growth expertise.",
+      "purpose_of_meeting": "Use his founder-scaler perspective to test ADGM as a MENA base for Freston-backed consumer and technology challengers.",
+      "source_of_wealth": "Founder wealth from Carphone Warehouse/TalkTalk; Freston Ventures is an investment vehicle, not a verified personal net-worth source.",
+      "career_highlights": [
+        "Freston’s origin story is highly usable: mobile phones from a car boot became Carphone Warehouse, TalkTalk and Best Buy Mobile; ask what Abu Dhabi should copy.",
+        "Freston Ventures says it backs challenger brands with funding, strategy and lifecycle support; useful entry point is one portfolio company needing MENA scale.",
+        "Workbook notes a strong sailing profile: Shemara, Blitzen/Enigma, Solent racing and Cowes/Round-the-Island; bridge to luxury hospitality, not nationality."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced in provided searches; confirm before implying Yas, ADGM or regional familiarity.",
+        "Strong UK maritime signal: Shemara 64.6m, Solent racing, Cowes/Round-the-Island; bridge to Abu Dhabi luxury-maritime agenda.",
+        "Regional history not evidenced; use founder-to-founder and scale-up investor lens, not nationality or regional-affinity angle."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: mobile-phone retail and consumer-scale experience -> test Abu Dhabi connectivity, fan-experience or mobility ventures for MENA expansion.",
+        "Wealth & Family Offices: Freston backs disruptors with funding, strategy and lifecycle support -> position ADGM as MENA structuring base for UK growth companies.",
+        "Luxury Tourism & Hospitality: Shemara plus Cowes/Round-the-Island racing link -> curate Abu Dhabi classic-yacht and sailing hospitality for HNWI visitors."
+      ],
+      "icebreakers": "Founder angle: “Your story starts with phones from a car boot -> connect this to an ADGM next step; Paddock angle: which constraint made the company?” -> founder-to-founder discussion on scale-ups; Freston angle: “You back challengers through the whole lifecycle -> connect this to an ADGM next step; Collector angle: where does MENA expansion break?” -> position ADGM as landing platform",
+      "red_flags": "No sanctions/PEP/adverse media/litigation/register checks evidenced in input; absence of OpenSanctions-style match would not be clearance.",
+      "footnote_1": "Freston website: founders Dunstone/Taylor; Carphone Warehouse, TalkTalk, Best Buy Mobile origin story.",
+      "footnote_2": "Workbook notes: Shemara, Blitzen/Enigma, Solent racing, Cowes/Round-the-Island; source-level verification still needed.",
+      "footnote_3": "Provided web searches surfaced no Abu Dhabi/UAE/Freston regional link beyond Freston website."
+    },
+    "data_quality_flags": [
+      "Direct Abu Dhabi/UAE link not evidenced; confirm before using Yas, ownership or regional familiarity angle.",
+      "Net-worth figure in workbook is an unverified proxy; show as not publicly disclosed.",
+      "Kruncher returned 404; no portrait or LinkedIn from that source.",
+      "No sanctions, adverse media, litigation or register source result provided."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Charles Dunstone",
+    "generated_at": "2026-07-06T18:42:28.878168+00:00",
+    "source_fanout": {
+      "query_person_name": "Charles Dunstone",
+      "query_company_name": "Freston Ventures",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "20",
+      "final_selection": "SELECT",
+      "name": "Sir Charles Dunstone",
+      "clean_name": "Charles Dunstone",
+      "firm": "Freston Ventures / Carphone Warehouse / TalkTalk (co-founder)",
+      "clean_company": "Freston Ventures",
+      "role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "47",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/T...",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+      "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Charles Dunstone",
+        "companyName": "Freston Ventures",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Charles Dunstone",
+            "companyName": "Freston Ventures",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Charles Dunstone",
+            "companyName": "Freston Ventures",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Charles Dunstone",
+      "organization": "Freston Ventures",
+      "role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+      "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "20",
+      "Final Selection": "SELECT",
+      "Name": "Sir Charles Dunstone",
+      "Clean Name": "Charles Dunstone",
+      "Firm": "Freston Ventures / Carphone Warehouse / TalkTalk (co-founder)",
+      "Clean Company": "Freston Ventures",
+      "Role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "19",
+      "Selection Score": "47",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+      "Financial Basis": "AUM / finance metric from input",
+      "Goodwood Evidence #": "5",
+      "Notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+      "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/T...",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Charles Dunstone\" \"Freston Ventures\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Charles Dunstone\" \"Freston Ventures\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Freston Ventures\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Freston Ventures | The Family",
+        "url": "https://frestonventures.com/about.php",
+        "snippet": "From selling mobile phones from the boot of a car to turning it into the success story of Carphone Warehouse, TalkTalk and Best Buy Mobile, Freston Ventures was born from the entrepreneurial spirit of our founders, Sir Charles Dunstone and Roger Taylor. Today, it's our mission to invest in the promising brands that could be the next big household name or industry disruptor – supporting them with the funding, strategy and expertise that they need to help them grow. We love to work with entrepreneurs that are ready to challenge convention and carve their own path. Throughout all of our ventures, we apply a firm set of values to our vision: to create the next generation of British entrepreneurs. ### We're ready. We apply our support and expertise to help businesses scale strategically. From launch to achieving scale, we are a partner through the entire lifecycle, helping to grow your business and achieve the most from it. We're ready to partner with you.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Freston Ventures | The Family",
+        "url": "https://frestonventures.com/about.php",
+        "intent": "direct_abu_dhabi_link",
+        "text": "From selling mobile phones from the boot of a car to turning it into the success story of Carphone Warehouse, TalkTalk and Best Buy Mobile, Freston Ventures was born from the entrepreneurial spirit of our founders, Sir Charles Dunstone and Roger Taylor. Today, it's our mission to invest in the promising brands that could be the next big household name or industry disruptor – supporting them with the funding, strategy and expertise that they need to help them grow. We love to work with entrepreneurs that are ready to challenge convention and carve their own path. Throughout all of our ventures, we apply a firm set of values to our vision: to create the next generation of British entrepreneurs. ### We're ready. We apply our support and expertise to help businesses scale strategically. From launch to achieving scale, we are a partner through the entire lifecycle, helping to grow your business and achieve the most from it. We're ready to partner with you."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "20",
+    "Final Selection": "SELECT",
+    "Name": "Sir Charles Dunstone",
+    "Clean Name": "Charles Dunstone",
+    "Firm": "Freston Ventures / Carphone Warehouse / TalkTalk (co-founder)",
+    "Clean Company": "Freston Ventures",
+    "Role": "Co-founder Carphone Warehouse/TalkTalk; investor (Freston Ventures)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "47",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/TalkTalk",
+    "Financial Basis": "AUM / finance metric from input",
+    "Goodwood Evidence #": "5",
+    "Notes": "yacht: Shemara (64.6m/210ft classic motor yacht) + racing yachts Blitzen / Enigma; Carphone Warehouse/TalkTalk co-founder (~£830m+). Strong catchment tie: avid Solent racer, competes in Cowes Week/Round the Island; Shemara built at Southampton and rebuilt at Portsmouth. Confirmed sailing HNWI; catchment link direct.",
+    "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "Freston Ventures investment vehicle; founder wealth from Carphone Warehouse/T...",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

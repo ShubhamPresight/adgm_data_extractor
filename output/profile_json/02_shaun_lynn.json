@@ -1,0 +1,134 @@
+{
+  "generated_for": "Shaun Lynn",
+  "generated_at": "2026-07-06T18:41:17.061178+00:00",
+  "source_fanout": {
+    "query_person_name": "Shaun Lynn",
+    "query_company_name": "BGC Partners",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "2",
+    "final_selection": "SELECT",
+    "name": "Shaun Lynn",
+    "clean_name": "Shaun Lynn",
+    "firm": "BGC Partners (BGC Group)",
+    "clean_company": "BGC Partners",
+    "role": "President / Vice Chairman, BGC Partners",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "68",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Senior principal / President of BGC Partners — global interdealer broker (mul...",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role"
+    ],
+    "source_urls": [
+      "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+      "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "https://uk.linkedin.com/in/shaun-lynn-36b25a167"
+    ],
+    "notes": "Car: Audi R10 TDI. entrant+driver",
+    "research_gaps": "Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Shaun Lynn",
+      "companyName": "BGC Partners",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Shaun Lynn",
+          "companyName": "BGC Partners",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Shaun Lynn",
+          "companyName": "BGC Partners",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Shaun Lynn",
+    "organization": "BGC Partners",
+    "role": "President / Vice Chairman, BGC Partners",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+      "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "https://uk.linkedin.com/in/shaun-lynn-36b25a167"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role"
+    ],
+    "notes": "Car: Audi R10 TDI. entrant+driver",
+    "research_gaps": "Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "2",
+    "Final Selection": "SELECT",
+    "Name": "Shaun Lynn",
+    "Clean Name": "Shaun Lynn",
+    "Firm": "BGC Partners (BGC Group)",
+    "Clean Company": "BGC Partners",
+    "Role": "President / Vice Chairman, BGC Partners",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "28",
+    "Selection Score": "68",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn | https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role | https://uk.linkedin.com/in/shaun-lynn-36b25a167",
+    "Notes": "Car: Audi R10 TDI. entrant+driver",
+    "Research Gaps": "Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Senior principal / President of BGC Partners — global interdealer broker (mul...",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

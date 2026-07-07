@@ -1,0 +1,282 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Lukas Hüni"
+    },
+    "angle_discovery": {
+      "profile_archetype": "luxury collector",
+      "most_relevant_themes": [
+        "Historic motorsport and concours-grade curation",
+        "Collector-car wealth, custody and family-office adjacency",
+        "Yas/F1-week luxury tourism bridge"
+      ],
+      "chairman_hook": "Chairman can open on Hüni being listed as a serial Goodwood FoS entrant and Aston Martin DB3S driver/entrant, then ask how Abu Dhabi could add an authentic historic-car layer around Yas.",
+      "business_opportunity": "Create an invitation-only Abu Dhabi historic-car showcase around F1/Yas, using Hüni’s collector network and collection-management experience to bring serious families into ADGM wealth, holding and governance conversations.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE/ADGM link is evidenced in supplied sources. Strongest bridge is the event model: Goodwood participation plus Rétromobile-style curation maps cleanly to Yas-week heritage motoring.",
+      "latest_or_historical_signal": "The most useful signal is serial Goodwood FoS presence from 2021–2025 with an Aston Martin DB3S note; it gives the Chairman a credible, car-specific opening.",
+      "research_gaps_that_matter": [
+        "Confirm any McLaren/Yas/Abu Dhabi touchpoints before using an ownership or regional relationship angle.",
+        "Confirm current company website, LinkedIn and role because Kruncher returned 404 and the workbook flags missing web sources.",
+        "Confirm sanctions, adverse media, litigation and company-register context before any diligence-led or capital-introduction discussion.",
+        "Net worth, AUM and primary financial source are not evidenced; avoid wealth-sizing language beyond collector-market relevance."
+      ]
+    },
+    "bio_information": {
+      "name": "Lukas Hüni",
+      "primary_role": "Owner/Principal",
+      "organization": "Lukas Hüni AG",
+      "nationality": null,
+      "net_worth_label": "CHF 25-75m",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range CHF 25-75m",
+      "meeting_reason": "Serial Goodwood FoS entrant and upper-tier historic-car specialist; useful lens",
+      "quick_bio": "Zurich-based owner/principal of Lukas Hüni AG, evidenced as a 45+ year specialist in buying, selling and caring for upper-tier historic motorcars and private collections worldwide.",
+      "purpose_of_meeting": "Test appetite for Abu Dhabi collector-car showcase, custody/collection services, or ADGM-adjacent family-office introductions around historic-motoring assets.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Goodwood FoS 2021 - 2025 probable serial entrant; Aston Martin DB3S driver/entrant gives Chairman an immediate Yas and heritage-racing opening.",
+        "Rétromobile evidence cites 45+ years in upper-tier collector cars; credibility is relationship-led, not mass-market dealership.",
+        "2020 Rétromobile Alfa Romeo presentation reportedly outshone factory display; shows ability to curate concours-grade narratives Abu Dhabi could replicate."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in provided sources; do not imply prior Yas or ADGM relationship.",
+        "Strong bridge is event model: Goodwood serial entrant plus Rétromobile curation maps to Yas-week heritage showcase.",
+        "Zurich base evidenced; nationality is not confirmed, so avoid Swiss-national framing unless verified."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood entrant/DB3S driver plus Rétromobile curation -> Falcon Economy can add a Yas-week historic paddock/concours activation.",
+        "Wealth & Family Offices: private-collection management worldwide -> Falcon Economy can position ADGM as governance/custody hub for collectible-car assets.",
+        "Luxury Tourism & Hospitality: upper-tier collector network and show cars -> Falcon Economy can create invitation-only F1-week experiences across museums and hotels."
+      ],
+      "icebreakers": "Yas angle: “Your DB3S at Goodwood is exactly the heritage layer Yas could add to race week” -> test curated paddock; Paddock angle: “Your Rétromobile Alfa display seems to beat factory storytelling” -> ask what Abu Dhabi should curate first; Second-act angle: “You manage collections globally -> connect this to an ADGM next step; Collector angle: ADGM is building serious wealth infrastructure” -> explore collector-family introductions",
+      "red_flags": "No sanctions/PEP or adverse media/litigation findings supplied; Kruncher 404/register absence is not clearance - confirm before diligence-led discussion.",
+      "footnote_1": "Goodwood serial attendance and Aston Martin DB3S note come from uploaded CSV.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Web extractor found no direct Abu Dhabi/UAE/ADGM link in supplied sources."
+    },
+    "data_quality_flags": [
+      "Identity match is B; avoid unsupported personal claims beyond the uploaded profile.",
+      "Kruncher returned 404; absence from external sources is not verification or clearance.",
+      "No verified personal net worth, AUM or primary financial source is supplied.",
+      "No direct Abu Dhabi/UAE/ADGM link is evidenced by the supplied web extractor.",
+      "LinkedIn and company website are missing in the source package; confirm current role and services.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Lukas Hüni",
+    "generated_at": "2026-07-06T18:42:53.890774+00:00",
+    "source_fanout": {
+      "query_person_name": "Lukas Hüni",
+      "query_company_name": "Lukas Hüni AG",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "30",
+      "final_selection": "SELECT",
+      "name": "Lukas Hüni",
+      "clean_name": "Lukas Hüni",
+      "firm": "Lukas Hüni AG",
+      "clean_company": "Lukas Hüni AG",
+      "role": "Owner/Principal, Lukas Hüni AG",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "45",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: Aston Martin DB3S. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Lukas Hüni",
+        "companyName": "Lukas Hüni AG",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Lukas Hüni",
+            "companyName": "Lukas Hüni AG",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Lukas Hüni",
+            "companyName": "Lukas Hüni AG",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Lukas Hüni",
+      "organization": "Lukas Hüni AG",
+      "role": "Owner/Principal, Lukas Hüni AG",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Aston Martin DB3S. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "30",
+      "Final Selection": "SELECT",
+      "Name": "Lukas Hüni",
+      "Clean Name": "Lukas Hüni",
+      "Firm": "Lukas Hüni AG",
+      "Clean Company": "Lukas Hüni AG",
+      "Role": "Owner/Principal, Lukas Hüni AG",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "19",
+      "Selection Score": "45",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Notes": "Car: Aston Martin DB3S. entrant+driver",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Lukas Hüni\" \"Lukas Hüni AG\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Lukas Hüni\" \"Lukas Hüni AG\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Lukas Hüni AG\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Lukas Hüni\" \"Lukas Hüni AG\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/p/DXcLPmgDaQe",
+        "snippet": "Sign up for Instagram to stay in the loop. Photo by Rétromobile New York on April 22, 2026. May be an image of poster and magazine. With over 45 years of experience, Lukas Hüni handles every aspect of collecting historic automobiles with excellence and a passion for detail, specializing in the upper tier of the collector car market. Their services include the buying and selling of historic motorcars—both on their own account and on behalf of clients—as well as managing and caring for private collections around the world. Video by Rétromobile New York on January 26, 2026. Photo by Rétromobile New York on June 13, 2026. May be a graphic of car, magazine, poster and text that says 'RETRO MOBILE NEW YORK THE COLLECTOR CAR SHOW 19 19-22 NOV. Video by Rétromobile New York on June 07, 2026. May be an image of car, roadster, convertible and text. May be an image of text. Photo by Gooding Christie’s on June 26, 2026.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "undefined - Classic Driver",
+        "url": "https://www.classicdriver.com/en/dealer/lukas-huni-ag",
+        "snippet": "LUKAS HÜNI AG from 8008 Zürich, Switzerland currently has 0 listings on Classic Driver.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Lukas Huni - L'émotion automobile - V12 GT",
+        "url": "https://www.v12-gt.com/guide_des_professionels-de-l-automobile-de-collection/adresses-des-negociants-de-GT-et-de-Classic-en-France-et-en-Europe/Lukas-Huni",
+        "snippet": "Contact : Lukas Huni ; Tél. : 41 13 84 84 00 ; Fax. : 41 13 80 74 11 ; Email : cars@lukashuniag.ch ; Site : Lukas Huni vends et restaure de très belles classic des",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Lukas Hüni honoured the 110th anniversary of Alfa Romeo at ...",
+        "url": "https://egzostive.com/retromobile2020-lukas-huni-110th-anniversary-alfaromeo",
+        "snippet": "Home Brands Alfa Romeo Lukas Hüni honoured the 110th anniversary of Alfa Romeo at Rétromobile. # Lukas Hüni honoured the 110th anniversary of Alfa Romeo at Rétromobile. The stage of Swiss car broker Lukas Hüni is one of the main attractions of Rétromobile. Just for this show, their own stock is supplemented by external contributions to be showcased. In 2018, they gathered an incredible set of Ferrari 250s, each could be the star of any classic car stage, they had at least half a dozen. Last year, they stole the show from FCA with a selection of Lancias that excelled in style and numbers. Arguably the most important car anniversary of 2020 is the 110th birthday of the Alfa Romeo brand. At this year’s Rétromobile, Lukas Hüni honoured Alfa Romeo, and their stage outshone the factory’s own. A Silver Ghost from 1912, and another Silver Ghost from 1911 that was an experimental London-Edinburgh and Brooklands Record Car. The vast majority of the Lukas Hüni stage was occupied by Alfa Romeo models, and here are my favourites from their show.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/p/DXcLPmgDaQe",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Sign up for Instagram to stay in the loop. Photo by Rétromobile New York on April 22, 2026. May be an image of poster and magazine. With over 45 years of experience, Lukas Hüni handles every aspect of collecting historic automobiles with excellence and a passion for detail, specializing in the upper tier of the collector car market. Their services include the buying and selling of historic motorcars—both on their own account and on behalf of clients—as well as managing and caring for private collections around the world. Video by Rétromobile New York on January 26, 2026. Photo by Rétromobile New York on June 13, 2026. May be a graphic of car, magazine, poster and text that says 'RETRO MOBILE NEW YORK THE COLLECTOR CAR SHOW 19 19-22 NOV. Video by Rétromobile New York on June 07, 2026. May be an image of car, roadster, convertible and text. May be an image of text. Photo by Gooding Christie’s on June 26, 2026."
+      },
+      {
+        "title": "undefined - Classic Driver",
+        "url": "https://www.classicdriver.com/en/dealer/lukas-huni-ag",
+        "intent": "direct_abu_dhabi_link",
+        "text": "LUKAS HÜNI AG from 8008 Zürich, Switzerland currently has 0 listings on Classic Driver."
+      },
+      {
+        "title": "Lukas Huni - L'émotion automobile - V12 GT",
+        "url": "https://www.v12-gt.com/guide_des_professionels-de-l-automobile-de-collection/adresses-des-negociants-de-GT-et-de-Classic-en-France-et-en-Europe/Lukas-Huni",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Contact : Lukas Huni ; Tél. : 41 13 84 84 00 ; Fax. : 41 13 80 74 11 ; Email : cars@lukashuniag.ch ; Site : Lukas Huni vends et restaure de très belles classic des"
+      },
+      {
+        "title": "Lukas Hüni honoured the 110th anniversary of Alfa Romeo at ...",
+        "url": "https://egzostive.com/retromobile2020-lukas-huni-110th-anniversary-alfaromeo",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Home Brands Alfa Romeo Lukas Hüni honoured the 110th anniversary of Alfa Romeo at Rétromobile. # Lukas Hüni honoured the 110th anniversary of Alfa Romeo at Rétromobile. The stage of Swiss car broker Lukas Hüni is one of the main attractions of Rétromobile. Just for this show, their own stock is supplemented by external contributions to be showcased. In 2018, they gathered an incredible set of Ferrari 250s, each could be the star of any classic car stage, they had at least half a dozen. Last year, they stole the show from FCA with a selection of Lancias that excelled in style and numbers. Arguably the most important car anniversary of 2020 is the 110th birthday of the Alfa Romeo brand. At this year’s Rétromobile, Lukas Hüni honoured Alfa Romeo, and their stage outshone the factory’s own. A Silver Ghost from 1912, and another Silver Ghost from 1911 that was an experimental London-Edinburgh and Brooklands Record Car. The vast majority of the Lukas Hüni stage was occupied by Alfa Romeo models, and here are my favourites from their show."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "30",
+    "Final Selection": "SELECT",
+    "Name": "Lukas Hüni",
+    "Clean Name": "Lukas Hüni",
+    "Firm": "Lukas Hüni AG",
+    "Clean Company": "Lukas Hüni AG",
+    "Role": "Owner/Principal, Lukas Hüni AG",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "19",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Notes": "Car: Aston Martin DB3S. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

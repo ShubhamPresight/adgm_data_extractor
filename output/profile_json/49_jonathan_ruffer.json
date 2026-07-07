@@ -1,0 +1,149 @@
+{
+  "generated_for": "Jonathan Ruffer",
+  "generated_at": "2026-07-06T18:43:45.394396+00:00",
+  "source_fanout": {
+    "query_person_name": "Jonathan Ruffer",
+    "query_company_name": "Ruffer LLP",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "49",
+    "final_selection": "SELECT",
+    "name": "Jonathan Ruffer",
+    "clean_name": "Jonathan Ruffer",
+    "firm": "Ruffer LLP",
+    "clean_company": "Ruffer LLP",
+    "role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "41",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump"
+    ],
+    "source_urls": [
+      "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796",
+      "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "https://www.advratings.com/company/ruffer",
+      "https://www.linkedin.com/company/ruffer-llp",
+      "https://www.ruffer.co.uk"
+    ],
+    "notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Jonathan Ruffer",
+      "companyName": "Ruffer LLP",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Jonathan Ruffer",
+          "companyName": "Ruffer LLP",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Jonathan Ruffer",
+          "companyName": "Ruffer LLP",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Jonathan Ruffer",
+    "organization": "Ruffer LLP",
+    "role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796",
+      "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "https://www.advratings.com/company/ruffer",
+      "https://www.linkedin.com/company/ruffer-llp",
+      "https://www.ruffer.co.uk"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump"
+    ],
+    "notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "49",
+    "Final Selection": "SELECT",
+    "Name": "Jonathan Ruffer",
+    "Clean Name": "Jonathan Ruffer",
+    "Firm": "Ruffer LLP",
+    "Clean Company": "Ruffer LLP",
+    "Role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Associated Org Match": "Ruffer LLP",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796 | https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+    "Notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "25,100,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "31,877,000,000",
+    "Financial As-of / Date": "2023",
+    "Financial Scale Display": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "25100000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "31877000000",
+    "Verified Metric As-of Date": "2023",
+    "Verified Metric Source URLs": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

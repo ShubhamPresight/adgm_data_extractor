@@ -1,0 +1,397 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Adam Wethered"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "UK multi-family-office pioneer with Lord North Street and Wren",
+        "Cross-border family-office platform via UK, US and Spain alliance",
+        "ADGM opportunity is jurisdictional governance for international families, not personal wealth"
+      ],
+      "chairman_hook": "“You helped build one of the UK’s earliest multi-family offices; what do families still find hardest when choosing a jurisdiction for governance and succession?”",
+      "business_opportunity": "Use Wethered as a market-sensing adviser and referral node for ADGM family-office structuring, outsourced-CIO governance, philanthropy/endowment oversight and cross-border family capital.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the provided sources; strongest bridge is his JP Morgan EMEA private-bank background and Wren’s UK-US-Spain family-office alliance.",
+      "latest_or_historical_signal": "His 2020 move to chair Wren is the useful signal: a veteran family-office builder joining an alliance-backed London platform serving wealthy UK and international families.",
+      "research_gaps_that_matter": [
+        "Confirm whether Wren or Wethered has UAE clients or ADGM structures; this determines whether to use a direct bridge or a market-entry conversation.",
+        "Confirm current FCA-approved status because the 2020 Wren appointment was described as subject to FCA approval.",
+        "Verify Lord North Street’s reported £1bn client assets at the 2014 Sandaire sale; it is AUM, not personal net worth."
+      ]
+    },
+    "bio_information": {
+      "name": "Adam Wethered",
+      "primary_role": "Chairman; multi-family-office founder and adviser",
+      "organization": "Wren Investment Office",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: Lord North Street managed ~£1bn client assets)",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png\" alt=\"Adam Wethered headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Speculative attendee; valuable if present because he can explain how",
+      "quick_bio": "Family-office operator who helped pioneer the UK multi-family-office model, moved from JP Morgan EMEA private banking to Lord North Street, Owl Private Office and now Wren’s international-alliance platform.",
+      "purpose_of_meeting": "Test how international families choose jurisdictions, governance providers and investment-office partners - and where ADGM can remove friction.",
+      "source_of_wealth": "Professional wealth-management career; no personal fortune disclosed; firm AUM belongs to clients, not him.",
+      "career_highlights": [
+        "Ran JP Morgan’s Private Bank and Institutional Client business in EMEA after 24 years at the bank, giving him a long-view family-capital lens.",
+        "Co-founded Lord North Street in 2000, described as one of the UK’s earliest multi-family offices; useful benchmark for ADGM family-office positioning.",
+        "Joined Wren in 2020 to chair a London firm linked with WE Family Offices in the US and MdF Family Partners in Spain."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced; do not open with regional relationship claims.",
+        "Strongest bridge: JP Morgan EMEA private-bank leadership and Wren’s UK-US-Spain alliance serving international families.",
+        "Confirm whether Wren clients use ADGM structures; it changes the ask from market insight to concrete onboarding."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: no motorsport assets evidenced -> use Yas/Abu Dhabi as soft hospitality only if he signals client appetite.",
+        "Wealth & Family Offices: Wren advises UK and international families through an alliance platform -> position ADGM as a governance hub for cross-border family capital.",
+        "Luxury Tourism & Hospitality: UHNW family-advisory access via Wren’s network -> test curated Abu Dhabi family retreats around culture, Yas and philanthropy."
+      ],
+      "icebreakers": "ADGM angle: “You have built family-office models on both sides of the Atlantic -> connect this to an ADGM next step; Paddock angle: where do families still feel friction in governance?” -> map ADGM pain points; Wren alliance angle: “Could Abu Dhabi solve the next cross-border need for your UK-US-Spain platform?” -> test hub role; Second-act angle: “What would you build differently after Lord North Street?” -> uncover product gaps",
+      "red_flags": "Sanctions/PEP input no match; adverse media/litigation not evidenced in provided sources; FCA approval was conditional in 2020, confirm current register status.",
+      "footnote_1": "Wren/MdF release: joined summer 2020; chair role subject to FCA approval.",
+      "footnote_2": "Wren alliance described as UK, WE Family Offices US and MdF Family Partners Spain.",
+      "footnote_3": "£1bn relates to Lord North Street client assets at 2014 sale; not personal net worth."
+    },
+    "data_quality_flags": [
+      "Identity match is marked B in the input; confirm the attendee is this Adam Wethered.",
+      "Attendance probability is Tier 4 - speculative; prepare as optional conversation, not core agenda.",
+      "No direct Abu Dhabi/UAE/ADGM link was found in provided evidence.",
+      "Lord North Street AUM metric is retained from workbook and needs source-level verification."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Adam Wethered",
+    "generated_at": "2026-07-06T18:43:35.635869+00:00",
+    "source_fanout": {
+      "query_person_name": "Adam Wethered",
+      "query_company_name": "Wren Investment Office",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "45",
+      "final_selection": "SELECT",
+      "name": "Adam Wethered",
+      "clean_name": "Adam Wethered",
+      "firm": "Wren Investment Office (Chairman); co-founder Lord North Street (2000, sold to Sandaire 2014)",
+      "clean_company": "Wren Investment Office",
+      "role": "Chairman, Wren Investment Office; co-founder Lord North Street; qualified barrister; ex-JP Morgan (24 yrs)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.wreninvestmentoffice.com/our-team",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.wreninvestmentoffice.com/our-team"
+      ],
+      "source_urls": [
+        "https://www.wreninvestmentoffice.com/our-team",
+        "https://uk.linkedin.com/in/adam-wethered-92ab123",
+        "candidate editorial (unverified)",
+        "https://uk.linkedin.com/company/wren-investment-office",
+        "https://www.wreninvestmentoffice.com/"
+      ],
+      "notes": "Barrister; co-founded Lord North Street in 2000.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Adam Wethered",
+        "companyName": "Wren Investment Office",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Adam Wethered",
+            "companyName": "Wren Investment Office",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Adam Wethered",
+        "employeeType": "board",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png",
+        "linkedinUrl": "https://www.linkedin.com/in/adam-wethered-92ab123",
+        "tags": "[{\"key\":\"part_time\",\"label\":\"Part-time\",\"colour\":\"yellow\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Part-time role detected\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":null},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Owl Private Office . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_working\",\"label\":\"50 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "country": "United Kingdom",
+        "city": "Greater London",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "board",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png",
+          "fullName": "Adam Wethered",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"part_time\",\"label\":\"Part-time\",\"colour\":\"yellow\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Part-time role detected\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":null},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Owl Private Office . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"years_working\",\"label\":\"50 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/adam-wethered-92ab123\",\"linkedinPermalink\":\"adam-wethered-92ab123\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/adam-wethered-92ab123\"}]",
+          "highlights": "[\"Chairman at Wren Investment Office with deep financial expertise.\",\"18 years in startups.\",\"Co-founded Lord North Street and successfully sold it to Sandaire in 2014.\",\"Served as a Managing Director at J.P. Morgan for over two decades.\"]",
+          "pastExperience": "[{\"role\":\"Chairman\",\"name\":\"Wren Investment Office . Part-time\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/wren_investment_office___part-time_logo_linkedinapi_png\",\"website_url\":null,\"startDate\":\"06/2020\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"15193759\",\"isCurrent\":false},{\"role\":\"Partner and Co-Founder\",\"name\":\"Owl Private Office . undefined\",\"logo\":null,\"website_url\":\"https://owlprivate.co.uk\",\"startDate\":\"02/2016\",\"endDate\":\"03/2020\",\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false},{\"role\":\"Partner and Co-Founder\",\"name\":\"Owl Private Office\",\"logo\":null,\"website_url\":\"https://owlprivate.co.uk\",\"startDate\":\"02/2016\",\"endDate\":\"03/2020\",\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false}]",
+          "education": "[{\"logo\":null,\"universityName\":\"University of Cambridge\",\"degree\":\"BA; LL.B, Law\",\"person_degree_level\":null,\"startDate\":\"06/1971\",\"completionDate\":\"06/1974\",\"date\":\"06/1974\",\"schoolDomain\":null}]",
+          "shortBio": "Chairman at Wren Investment Office, co-founder of Lord North Street and Owl Private Office, with extensive experience in private wealth management.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Greater London",
+          "addressWithoutCountry": "Greater London",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"18 Years\",\"row_number\":18},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":\"24 Years\",\"row_number\":24},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":10,\"row_number\":10},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"60 Months\",\"row_number\":60.10677618069815},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"J.P. Morgan & Co. . undefined, Managing Director, 24 Years 5 Months\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Finance\",\"list_of_skills\":\"Private wealth management, investment strategy, asset management, financial advisory\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Chairman, board governance, co-founding investment firms, executive management\"},{\"label\":\"Banking\",\"list_of_skills\":\"Investment banking, institutional client relations, financial services\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":\"6 more\",\"list\":[\"**Wren Investment Office . Part-time, Chairman** • (Jun 2020 - Present) • 6 Years 1 Month\",\"**Owl Private Office . undefined, Partner and Co-Founder** • (Feb 2016 - Mar 2020) • 4 Years 1 Month\",\"**Owl Private Office, Partner and Co-Founder** • (Feb 2016 - Mar 2020) • 4 Years 1 Month\",\"**Sandaire Investment Office, Senior Adviser** • (Jul 2015 - Jul 2016) • 1 Year\",\"**Sandaire Investment Office, Vice-Chairman** • (Apr 2014 - Jun 2015) • 1 Year 2 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[\"**University of Cambridge, BA; LL.B, Law** • 1974\"]}",
+          "salaryEstimated": "{\"value\":18750,\"label\":\"$18,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 597,
+          "yearOfBirth": "1954",
+          "startupFullTime": false,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Adam",
+          "surname": "Wethered",
+          "linkedinUrl": "https://www.linkedin.com/in/adam-wethered-92ab123",
+          "description": "Chairman",
+          "source": "person_research_api",
+          "key": "person_research_api_adam_wethered",
+          "isCurrentEmployee": true,
+          "isPartTime": true,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Adam Wethered",
+      "organization": "Wren Investment Office",
+      "role": "Chairman, Wren Investment Office; co-founder Lord North Street; qualified barrister; ex-JP Morgan (24 yrs)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/adam-wethered-92ab123_logo_coresignal_png",
+      "linkedin_url": "https://www.linkedin.com/in/adam-wethered-92ab123",
+      "kruncher_full_name": "Adam Wethered",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "board",
+      "events": "",
+      "financial_metric": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.wreninvestmentoffice.com/our-team",
+        "https://uk.linkedin.com/in/adam-wethered-92ab123",
+        "candidate editorial (unverified)",
+        "https://uk.linkedin.com/company/wren-investment-office",
+        "https://www.wreninvestmentoffice.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.wreninvestmentoffice.com/our-team"
+      ],
+      "notes": "Barrister; co-founded Lord North Street in 2000.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "45",
+      "Final Selection": "SELECT",
+      "Name": "Adam Wethered",
+      "Clean Name": "Adam Wethered",
+      "Firm": "Wren Investment Office (Chairman); co-founder Lord North Street (2000, sold to Sandaire 2014)",
+      "Clean Company": "Wren Investment Office",
+      "Role": "Chairman, Wren Investment Office; co-founder Lord North Street; qualified barrister; ex-JP Morgan (24 yrs)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.wreninvestmentoffice.com/our-team",
+      "Associated Org Match": "Ren Investment Office",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "Multi-family office (no single owner); backed by WE Family Offices (US) and MdF Family Partners",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.wreninvestmentoffice.com/our-team | https://uk.linkedin.com/in/adam-wethered-92ab123 | candidate editorial (unverified) | https://uk.linkedin.com/company/wren-investment-office | https://www.wreninvestmentoffice.com/",
+      "Notes": "Barrister; co-founded Lord North Street in 2000.",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "1,000,000,000",
+      "AUM Currency": "GBP",
+      "AUM USD Approx": "1,270,000,000",
+      "Financial As-of / Date": "2014",
+      "Financial Scale Display": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.wreninvestmentoffice.com/our-team",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "1000000000",
+      "Verified AUM / AUA Currency": "GBP",
+      "Verified AUM / AUA USD Approx": "1270000000",
+      "Verified Metric As-of Date": "2014",
+      "Verified Metric Source URLs": "https://www.wreninvestmentoffice.com/our-team",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Adam Wethered\" \"Wren Investment Office\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Adam Wethered\" \"Wren Investment Office\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Wren Investment Office\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Adam Wethered\" \"Wren Investment Office\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "[PDF] ADAM WETHERED JOINS WREN INVESTMENT OFFICE",
+        "url": "https://www.mdffp.com/en/wp-content/uploads/2020/09/Adam-Wethered-joins-Wren-Investment-Office-FINAL.pdf",
+        "snippet": "Wren Investment Office (Wren), the multi-family office in London, announces that Adam Wethered is joining the company and, subject to FCA approval, will become Executive Chairman. Wren provides strategic wealth advice, investment management and family office services to wealthy UK and international families, their family offices, endowments and charities. When Wren was established in 2016 it became the third arm of a closely cooperating international alliance consisting of Wren in the UK, WE Family Offices in the United States and MdF Family Partners in Spain. Adam Wethered’s career spans three decades in the family office and wealth management business, formerly a barrister and later running JP Morgan’s Private Bank and Institutional Client business in EMEA having been 24 years with the bank. He subsequently co-founded Lord North Street in 2000, one of the earliest multi-family offices in the UK. Following its sale to Sandaire in 2014, he co-founded a strategic advisory business, Owl Private Office, which has recently demerged into separate businesses.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "MdF Family Partners   » Alliance with WREN Investment Office",
+        "url": "https://www.mdffp.com/en/alliances/alianza-con-wren-investment-office",
+        "snippet": "# Alliance with WREN Investment Office. Since September 2016, the alliance of MdF Family Offices and WE Family Offices has been strengthened with the launch of the independent investment firm **WREN Investment Office**. This new entity (which has MdF and WE in its shareholding and with the resources that both firms can contribute) is based in London and will serve high wealth families, helping them to treat and manage their wealth as they would do with a business. Adam Wethered, WREN Investment Office. Adam Wethered joined Wren in the summer of 2020 and is Chairman of Wren Investment Office, succeeding Christopher Kemball, who remains a non-executive Director. Michael Parsons is Chief Executive Officer of Wren Investment Office and is responsible for overseeing the strategy, business development and day to day management of the firm. Drew McNeil is Head of Client Relationships at Wren Investment Office. Eirian Jones is Chief Investment Officer at Wren Investment Office.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Wren Investment Office Marks Fifth Year, Appoints New CIO",
+        "url": "https://www.wealthbriefing.com/html/article.php/wren-investment-office-marks-fifth-year%2C-appoints-new-cio",
+        "snippet": "# Wren Investment Office Marks Fifth Year, Appoints New CIO. Wren Investment Office Marks Fifth Year, Appoints New CIO.jpg). Part of an international alliance, the HNW/UHNW investment management business has more than doubled its head count as it marks its fifth year of offering to wealthy clients. London-based multi-family office Wren Investment Management has appointed Eirian Jones *(pictured)*as chief investment officer and made other senior and executive hires as it expands in its fifth year. A family office veteran, he co-founded, with Adam Wethered, chairman of Wren, Lord North Street, the private investment office, in 2000, building the business up to and through its merger with SandAire in 2014. Also a family office veteran, Mason has worked alongside Wethered and Drake extensively, advising families on private equity investment. It has the following business lines: wealth advice, investment management and family office services to wealthy UK and international families, their family offices, endowments and charities.",
+        "intent": "capital_adgm_bridge"
+      },
+      {
+        "title": "International Platform | MdF Family Partners | Multi-Family Office",
+        "url": "https://www.wefamilyoffices.com/international-platform-mdf-family-partners",
+        "snippet": "WE Family Offices has established a global alliance with two international firms – Wren Investment Office in London and MdF Family Partners in Madrid.",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "Wren Investment Office | Wealth Management and Family Office",
+        "url": "https://www.wreninvestmentoffice.com",
+        "snippet": "# A private investment office providing wealthy families and foundations with strategic advice and support. ## Our Services. We tailor our services to meet the unique requirements of each client. Our role may encompass serving as a fully outsourced Chief Investment Officer, providing investment support to an existing family office infrastructure, or providing oversight and coordination across a family's network of professional advisers. We believe the best family offices and foundations should operate like well-run businesses: robustly and cohesively managed internally, yet able to anticipate and react with agility to external change. We help our clients achieve this by understanding, organising, protecting and maximising the desired impact, human and financial, of their assets and investments. ## “I have been active in the investment field for more than *forty years* and have dealt with various wealth managers and financial advisors from America and Europe and found Wren to be the best on either side of the Atlantic.”. #### PRIVATE CLIENT.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "[PDF] ADAM WETHERED JOINS WREN INVESTMENT OFFICE",
+        "url": "https://www.mdffp.com/en/wp-content/uploads/2020/09/Adam-Wethered-joins-Wren-Investment-Office-FINAL.pdf",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Wren Investment Office (Wren), the multi-family office in London, announces that Adam Wethered is joining the company and, subject to FCA approval, will become Executive Chairman. Wren provides strategic wealth advice, investment management and family office services to wealthy UK and international families, their family offices, endowments and charities. When Wren was established in 2016 it became the third arm of a closely cooperating international alliance consisting of Wren in the UK, WE Family Offices in the United States and MdF Family Partners in Spain. Adam Wethered’s career spans three decades in the family office and wealth management business, formerly a barrister and later running JP Morgan’s Private Bank and Institutional Client business in EMEA having been 24 years with the bank. He subsequently co-founded Lord North Street in 2000, one of the earliest multi-family offices in the UK. Following its sale to Sandaire in 2014, he co-founded a strategic advisory business, Owl Private Office, which has recently demerged into separate businesses."
+      },
+      {
+        "title": "MdF Family Partners   » Alliance with WREN Investment Office",
+        "url": "https://www.mdffp.com/en/alliances/alianza-con-wren-investment-office",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Alliance with WREN Investment Office. Since September 2016, the alliance of MdF Family Offices and WE Family Offices has been strengthened with the launch of the independent investment firm **WREN Investment Office**. This new entity (which has MdF and WE in its shareholding and with the resources that both firms can contribute) is based in London and will serve high wealth families, helping them to treat and manage their wealth as they would do with a business. Adam Wethered, WREN Investment Office. Adam Wethered joined Wren in the summer of 2020 and is Chairman of Wren Investment Office, succeeding Christopher Kemball, who remains a non-executive Director. Michael Parsons is Chief Executive Officer of Wren Investment Office and is responsible for overseeing the strategy, business development and day to day management of the firm. Drew McNeil is Head of Client Relationships at Wren Investment Office. Eirian Jones is Chief Investment Officer at Wren Investment Office."
+      },
+      {
+        "title": "Wren Investment Office Marks Fifth Year, Appoints New CIO",
+        "url": "https://www.wealthbriefing.com/html/article.php/wren-investment-office-marks-fifth-year%2C-appoints-new-cio",
+        "intent": "capital_adgm_bridge",
+        "text": "# Wren Investment Office Marks Fifth Year, Appoints New CIO. Wren Investment Office Marks Fifth Year, Appoints New CIO.jpg). Part of an international alliance, the HNW/UHNW investment management business has more than doubled its head count as it marks its fifth year of offering to wealthy clients. London-based multi-family office Wren Investment Management has appointed Eirian Jones *(pictured)*as chief investment officer and made other senior and executive hires as it expands in its fifth year. A family office veteran, he co-founded, with Adam Wethered, chairman of Wren, Lord North Street, the private investment office, in 2000, building the business up to and through its merger with SandAire in 2014. Also a family office veteran, Mason has worked alongside Wethered and Drake extensively, advising families on private equity investment. It has the following business lines: wealth advice, investment management and family office services to wealthy UK and international families, their family offices, endowments and charities."
+      },
+      {
+        "title": "International Platform | MdF Family Partners | Multi-Family Office",
+        "url": "https://www.wefamilyoffices.com/international-platform-mdf-family-partners",
+        "intent": "regional_precedent",
+        "text": "WE Family Offices has established a global alliance with two international firms – Wren Investment Office in London and MdF Family Partners in Madrid."
+      },
+      {
+        "title": "Wren Investment Office | Wealth Management and Family Office",
+        "url": "https://www.wreninvestmentoffice.com",
+        "intent": "regional_precedent",
+        "text": "# A private investment office providing wealthy families and foundations with strategic advice and support. ## Our Services. We tailor our services to meet the unique requirements of each client. Our role may encompass serving as a fully outsourced Chief Investment Officer, providing investment support to an existing family office infrastructure, or providing oversight and coordination across a family's network of professional advisers. We believe the best family offices and foundations should operate like well-run businesses: robustly and cohesively managed internally, yet able to anticipate and react with agility to external change. We help our clients achieve this by understanding, organising, protecting and maximising the desired impact, human and financial, of their assets and investments. ## “I have been active in the investment field for more than *forty years* and have dealt with various wealth managers and financial advisors from America and Europe and found Wren to be the best on either side of the Atlantic.”. #### PRIVATE CLIENT."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "45",
+    "Final Selection": "SELECT",
+    "Name": "Adam Wethered",
+    "Clean Name": "Adam Wethered",
+    "Firm": "Wren Investment Office (Chairman); co-founder Lord North Street (2000, sold to Sandaire 2014)",
+    "Clean Company": "Wren Investment Office",
+    "Role": "Chairman, Wren Investment Office; co-founder Lord North Street; qualified barrister; ex-JP Morgan (24 yrs)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.wreninvestmentoffice.com/our-team",
+    "Associated Org Match": "Ren Investment Office",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Multi-family office (no single owner); backed by WE Family Offices (US) and MdF Family Partners",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.wreninvestmentoffice.com/our-team | https://uk.linkedin.com/in/adam-wethered-92ab123 | candidate editorial (unverified) | https://uk.linkedin.com/company/wren-investment-office | https://www.wreninvestmentoffice.com/",
+    "Notes": "Barrister; co-founded Lord North Street in 2000.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "1,000,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "1,270,000,000",
+    "Financial As-of / Date": "2014",
+    "Financial Scale Display": "Lord North Street managed ~£1bn client assets at 2014 Sandaire sale; now chairs multi-family office Wren Investment Office",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.wreninvestmentoffice.com/our-team",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "1000000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "1270000000",
+    "Verified Metric As-of Date": "2014",
+    "Verified Metric Source URLs": "https://www.wreninvestmentoffice.com/our-team",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "generated_for": "Jim Marsden",
+  "generated_at": "2026-07-06T18:42:09.920558+00:00",
+  "source_fanout": {
+    "query_person_name": "Jim Marsden",
+    "query_company_name": "Gigglepin 4x4 Ltd",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "13",
+    "final_selection": "SELECT",
+    "name": "Jim Marsden",
+    "clean_name": "Jim Marsden",
+    "firm": "Gigglepin 4x4 Ltd",
+    "clean_company": "Gigglepin 4x4 Ltd",
+    "role": "Founder / Owner, Gigglepin 4x4 Ltd",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "51",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [
+      "https://uk.linkedin.com/in/jim-marsden-2203b6156"
+    ],
+    "notes": "Car: Gigglepin Defender. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Jim Marsden",
+      "companyName": "Gigglepin 4x4 Ltd",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Jim Marsden",
+          "companyName": "Gigglepin 4x4 Ltd",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Jim Marsden",
+          "companyName": "Gigglepin 4x4 Ltd",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Jim Marsden",
+    "organization": "Gigglepin 4x4 Ltd",
+    "role": "Founder / Owner, Gigglepin 4x4 Ltd",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [
+      "https://uk.linkedin.com/in/jim-marsden-2203b6156"
+    ],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Gigglepin Defender. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "13",
+    "Final Selection": "SELECT",
+    "Name": "Jim Marsden",
+    "Clean Name": "Jim Marsden",
+    "Firm": "Gigglepin 4x4 Ltd",
+    "Clean Company": "Gigglepin 4x4 Ltd",
+    "Role": "Founder / Owner, Gigglepin 4x4 Ltd",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "51",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://uk.linkedin.com/in/jim-marsden-2203b6156",
+    "Notes": "Car: Gigglepin Defender. entrant+driver",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Henrik Lindberg"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Founder-led luxury design brand with reported UAE presence",
+        "Historic-car collector and probable serial Goodwood FoS entrant",
+        "Evidence gaps around Abu Dhabi, ADGM, ownership and wealth"
+      ],
+      "chairman_hook": "Open on LINDBERG being profiled by Gulf Business as the “Apple of the eyewear business,” then pivot to his Elva-Buick 160 GT and Goodwood attendance.",
+      "business_opportunity": "Position Abu Dhabi as a private-client luxury and heritage-motorsport platform; if relevant, ADGM can support family-owned brand structuring, IP holding or regional expansion governance.",
+      "uae_abu_dhabi_bridge": "UAE bridge evidenced only at country level: Gulf Business says LINDBERG has UAE presence. No supplied evidence of Abu Dhabi, Yas Marina or ADGM activity.",
+      "latest_or_historical_signal": "Most useful signal is the Gulf Business luxury-founder profile plus CSV-listed Goodwood FoS 2022, 2023 and 2025 probable attendance, not newer weak search results.",
+      "research_gaps_that_matter": [
+        "Confirm whether LINDBERG’s UAE presence includes Abu Dhabi; it determines whether to use a local-market or wider-GCC angle.",
+        "Confirm current ownership and CEO status; source list says CEO/owner but no primary company source is supplied.",
+        "Confirm Goodwood 2025 attendance and Elva-Buick entrant identity before using paddock specifics.",
+        "No verified personal net worth, AUM or primary financial metric; avoid wealth framing.",
+        "No sanctions, adverse media, litigation or register checks supplied; do not imply clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Henrik Lindberg",
+      "primary_role": "CEO/owner; historic-car collector",
+      "organization": "LINDBERG eyewear",
+      "nationality": null,
+      "net_worth_label": "DKK 1.3-2.0bn (~USD 190-290m)",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range DKK 1.3-2.0bn (~USD 190-290m)",
+      "meeting_reason": "Tier A Goodwood target: luxury founder and probable serial historic-racing",
+      "quick_bio": "Henrik Lindberg leads/owns LINDBERG eyewear, a Danish family-owned luxury brand profiled by Gulf Business; source list also places him in historic racing via Goodwood and an Elva-Buick 160 GT.",
+      "purpose_of_meeting": "Build rapport around luxury design and historic motorsport; test whether Abu Dhabi can support LINDBERG’s regional private-client or collector network.",
+      "source_of_wealth": "Override basis: estimated wealth/AUM range",
+      "career_highlights": [
+        "Led LINDBERG, profiled by Gulf Business as the “Apple of the eyewear business”; useful hook for Abu Dhabi’s design-led luxury economy.1.",
+        "CSV lists Goodwood FoS 2022, 2023 and 2025 attendance as Tier 2 probable; positions him as a repeat historic-motorsport contact.2.",
+        "Source notes identify his car as an Elva-Buick 160 GT; gives the Chairman a precise collector-level paddock opener."
+      ],
+      "personal_life": [
+        "UAE bridge: Gulf Business reports LINDBERG has UAE presence; confirm Abu Dhabi versus wider UAE before localizing.",
+        "Motorsport bridge: probable Goodwood entrant/driver; use Yas heritage-racing conversation if identity is confirmed.",
+        "Gap: no supplied evidence of ADGM, Abu Dhabi GP, Yas Marina or regional investment activity."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: probable Goodwood historic-car entrant with Elva-Buick 160 GT -> candidate voice for Yas-linked heritage motoring formats.",
+        "Wealth & Family Offices: owner/leader of family-owned luxury eyewear brand -> test ADGM relevance for regional structuring, IP and succession governance.",
+        "Luxury Tourism & Hospitality: LINDBERG’s reported UAE presence and private-client design positioning -> replicate Goodwood-style luxury access around Abu Dhabi events."
+      ],
+      "icebreakers": "Yas angle: “I saw LINDBERG has a UAE presence -> connect this to an ADGM next step; Paddock angle: where does Abu Dhabi fit?” -> qualify local route; Paddock angle: “The Elva-Buick is a wonderfully specific choice - what makes it special?” -> open collector dialogue; Second-act angle: “Founder-led luxury brands age differently -> connect this to an ADGM next step",
+      "red_flags": "No supplied sanctions/PEP hit, adverse media, litigation or register status; Kruncher no-match is not clearance; confirm identity and current ownership before reliance.",
+      "footnote_1": "Gulf Business snippet: LINDBERG led by Henrik, Danish family-owned, UAE presence; fetched text truncated.",
+      "footnote_2": "Override: estimated wealth/AUM range; verify before external use",
+      "footnote_3": "Kruncher 404; no LinkedIn, verified financial metric, sanctions or register result supplied."
+    },
+    "data_quality_flags": [
+      "Identity match is B, not definitive; verify selected Henrik Lindberg before meeting-specific claims.",
+      "Web evidence is thin and partly truncated; Gulf Business UAE presence should be confirmed from a fuller source.",
+      "VisionHunters search result appears likely to concern a different Henrik Lindberg and is excluded.",
+      "No portrait image supplied by uploaded profile or Kruncher.",
+      "No verified personal net worth, AUM, company revenue, funding or primary financial source supplied.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Henrik Lindberg",
+    "generated_at": "2026-07-06T18:42:38.732294+00:00",
+    "source_fanout": {
+      "query_person_name": "Henrik Lindberg",
+      "query_company_name": "LINDBERG",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "24",
+      "final_selection": "SELECT",
+      "name": "Henrik Lindberg",
+      "clean_name": "Henrik Lindberg",
+      "firm": "LINDBERG (eyewear)",
+      "clean_company": "LINDBERG",
+      "role": "CEO/owner, LINDBERG eyewear; historic-car collector",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: Elva-Buick 160 GT. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Henrik Lindberg",
+        "companyName": "LINDBERG",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Henrik Lindberg",
+            "companyName": "LINDBERG",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Henrik Lindberg",
+            "companyName": "LINDBERG",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Henrik Lindberg",
+      "organization": "LINDBERG",
+      "role": "CEO/owner, LINDBERG eyewear; historic-car collector",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Elva-Buick 160 GT. entrant+driver",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "24",
+      "Final Selection": "SELECT",
+      "Name": "Henrik Lindberg",
+      "Clean Name": "Henrik Lindberg",
+      "Firm": "LINDBERG (eyewear)",
+      "Clean Company": "LINDBERG",
+      "Role": "CEO/owner, LINDBERG eyewear; historic-car collector",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Notes": "Car: Elva-Buick 160 GT. entrant+driver",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Henrik Lindberg\" \"LINDBERG\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Henrik Lindberg\" \"LINDBERG\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"LINDBERG\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Henrik Lindberg\" \"LINDBERG\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "How Henrik Lindberg built an eyewear empire",
+        "url": "https://gulfbusiness.com/en/2021/lifestyle/how-henrik-lindberg-built-an-eyewear-empire",
+        "snippet": "Danish family-owned Lindberg, led by Henrik Lindberg, is often referred to as the “Apple of the eyewear business”. In the UAE, Lindberg has",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Henrik Lindberg, Consultant",
+        "url": "https://visionhunters.com/henrik-lindberg-consultant",
+        "snippet": "Henrik Lindberg, a new consultant at Vision Hunters, brings a strong background in process engineering and strategic analysis to enhance service offerings.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Read Business from Best selling Magazines and Newspaper - Magzter",
+        "url": "https://www.magzter.com/sv/stories/Business/978/Gulf-Business-Magazine?page=3",
+        "snippet": "... Lindberg, led by Henrik Lindberg, is often referred to as the “Apple of the eyewear business”. Here's why. 5 min |. December 2020 · Gulf Business",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Henrik Lindberg • 50+ reels on Instagram",
+        "url": "https://www.instagram.com/popular/henrik-lindberg",
+        "snippet": "Watch short videos about henrik lindberg from people around the world. 's Ferrari F2002. winning 15/17 races. Watch the full video on my YouTube channel! ⚖️",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "How Henrik Lindberg built an eyewear empire",
+        "url": "https://gulfbusiness.com/en/2021/lifestyle/how-henrik-lindberg-built-an-eyewear-empire",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Danish family-owned Lindberg, led by Henrik Lindberg, is often referred to as the “Apple of the eyewear business”. In the UAE, Lindberg has"
+      },
+      {
+        "title": "Henrik Lindberg, Consultant",
+        "url": "https://visionhunters.com/henrik-lindberg-consultant",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Henrik Lindberg, a new consultant at Vision Hunters, brings a strong background in process engineering and strategic analysis to enhance service offerings."
+      },
+      {
+        "title": "Read Business from Best selling Magazines and Newspaper - Magzter",
+        "url": "https://www.magzter.com/sv/stories/Business/978/Gulf-Business-Magazine?page=3",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "... Lindberg, led by Henrik Lindberg, is often referred to as the “Apple of the eyewear business”. Here's why. 5 min |. December 2020 · Gulf Business"
+      },
+      {
+        "title": "Henrik Lindberg • 50+ reels on Instagram",
+        "url": "https://www.instagram.com/popular/henrik-lindberg",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Watch short videos about henrik lindberg from people around the world. 's Ferrari F2002. winning 15/17 races. Watch the full video on my YouTube channel! ⚖️"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "24",
+    "Final Selection": "SELECT",
+    "Name": "Henrik Lindberg",
+    "Clean Name": "Henrik Lindberg",
+    "Firm": "LINDBERG (eyewear)",
+    "Clean Company": "LINDBERG",
+    "Role": "CEO/owner, LINDBERG eyewear; historic-car collector",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Notes": "Car: Elva-Buick 160 GT. entrant+driver",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

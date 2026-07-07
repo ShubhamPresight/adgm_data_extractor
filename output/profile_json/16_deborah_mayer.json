@@ -1,0 +1,130 @@
+{
+  "generated_for": "Deborah Mayer",
+  "generated_at": "2026-07-06T18:42:18.239714+00:00",
+  "source_fanout": {
+    "query_person_name": "Deborah Mayer",
+    "query_company_name": "Iron Dames",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "16",
+    "final_selection": "SELECT",
+    "name": "Deborah Mayer",
+    "clean_name": "Deborah Mayer",
+    "firm": "Iron Dames / Iron Lynx",
+    "clean_company": "Iron Dames",
+    "role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2022, Goodwood FoS 2023",
+    "attendance_probability": "Tier 3 - plausible / propensity",
+    "identity_match": "B",
+    "selection_score": "49",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "reported billionaire (single-source)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "reported billionaire (single-source)",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202..."
+    ],
+    "source_urls": [
+      "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php"
+    ],
+    "notes": "Car: Ferrari 333SP. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Deborah Mayer",
+      "companyName": "Iron Dames",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Deborah Mayer",
+          "companyName": "Iron Dames",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Deborah Mayer",
+          "companyName": "Iron Dames",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Deborah Mayer",
+    "organization": "Iron Dames",
+    "role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2022, Goodwood FoS 2023",
+    "financial_metric": "reported billionaire (single-source)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php"
+    ],
+    "verified_metric_source_urls": [
+      "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202..."
+    ],
+    "notes": "Car: Ferrari 333SP. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "16",
+    "Final Selection": "SELECT",
+    "Name": "Deborah Mayer",
+    "Clean Name": "Deborah Mayer",
+    "Firm": "Iron Dames / Iron Lynx",
+    "Clean Company": "Iron Dames",
+    "Role": "Entrepreneur; founder, Iron Dames; President, FIA Women in Motorsport",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2022, Goodwood FoS 2023",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "25",
+    "Selection Score": "49",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "reported billionaire (single-source)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+    "Goodwood Evidence #": "6",
+    "Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-09142025.php",
+    "Notes": "Car: Ferrari 333SP. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "reported billionaire (single-source)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://luxurylaunches.com/auctions/single-owner-selling-42-hypercars-0914202...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

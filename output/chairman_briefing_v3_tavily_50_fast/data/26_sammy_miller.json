@@ -1,0 +1,280 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Sammy Miller"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "Motorcycle heritage and collector curation",
+        "Goodwood Festival of Speed repeat presence",
+        "Yas Marina heritage activation bridge"
+      ],
+      "chairman_hook": "Acknowledge the BMW Rennsport / Goodwood Festival of Speed appearances and ask how Abu Dhabi could make motorcycle heritage feel as alive as modern racing at Yas.",
+      "business_opportunity": "Position Abu Dhabi as a heritage-motorsport convening platform: museum-grade motorcycle displays, collector programming, and ADGM-adjacent family-office hospitality around major race weeks.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the provided data; strongest bridge is his Goodwood FoS repeat presence and museum collection model, transferable to Yas-style motorsport hospitality.",
+      "latest_or_historical_signal": "His museum is described as holding one of the finest restored motorcycle collections, including factory racers and prototypes; that is the actionable signal for curated Abu Dhabi collector activation.",
+      "research_gaps_that_matter": [
+        "Confirm any prior Yas Marina, UAE collector, or regional museum/event links before using a direct Abu Dhabi relationship angle.",
+        "Confirm current museum ownership/governance because evidence says the museum is now held in trust while CSV labels him founder/owner.",
+        "No verified personal net worth, AUM, LinkedIn, website, sanctions, litigation, or register evidence was provided."
+      ]
+    },
+    "bio_information": {
+      "name": "Sammy Miller",
+      "primary_role": "Founder/Owner",
+      "organization": "Sammy Miller Motorcycle Museum",
+      "nationality": "Northern Irish",
+      "net_worth_label": "GBP 2-8m personal (collection GBP 15-35m held in trust)",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated wealth range GBP 2-8m personal (collection GBP 15-35m held",
+      "meeting_reason": "Goodwood FoS repeat attendee and named BMW Rennsport driver; relevant",
+      "quick_bio": "Northern Irish motorcycle racer, trials champion, designer and founder of the Sammy Miller Motorcycle Museum, now associated with a major restored motorcycle collection and heritage storytelling.",
+      "purpose_of_meeting": "Test whether his collection, curation know-how, or Goodwood network can inform a Yas-linked heritage motorcycle activation.",
+      "source_of_wealth": "Override basis: estimated personal wealth range plus trust-held collection range",
+      "career_highlights": [
+        "Won over 1,300 trials and nine ISDT gold medals -> credibility with serious riders, not only collectors.",
+        "Founded a motorcycle parts business in 1964 that seeded the museum -> practical operator behind the heritage brand.",
+        "Goodwood FoS 2021 - 2023 probable/serial presence, named with BMW Rennsport -> live access to the premium motorsport audience."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced; do not imply prior Yas or ADGM relationship.",
+        "Regional bridge: Goodwood-style heritage display can translate into Yas race-week collector hospitality.",
+        "Confirm current museum governance; evidence notes the museum is now held in trust."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: restored factory racers and prototypes -> create a Yas heritage-motorcycle concours or demonstration weekend tied to race tourism.",
+        "Wealth & Family Offices: Goodwood collector access and museum-grade assets -> ADGM can host invite-only collector/family-office salons around tangible passion assets.",
+        "Luxury Tourism & Hospitality: New Forest museum destination model -> replicate a curated temporary exhibition for Abu Dhabi race-week visitors."
+      ],
+      "icebreakers": "Yas angle: “Your Goodwood presence shows heritage can energise modern racing - what would make it work at Yas?” -> test activation fit; Paddock angle: “Which motorcycles stop serious collectors in their tracks?” -> identify display anchors; Second-act angle: “You turned a parts business into a museum story.” -> connect craft, legacy and Abu Dhabi cultural tourism",
+      "red_flags": "Sanctions/PEP not evidenced in provided data; adverse media, litigation and register status not independently evidenced - confirm before any reputational reliance.",
+      "footnote_1": "Goodwood attendance and BMW Rennsport note come from uploaded CSV profile.",
+      "footnote_2": "Override: estimated personal wealth range plus trust-held collection range; verify before external use",
+      "footnote_3": "UAE/Abu Dhabi link searches provided no direct evidence."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404; no external person profile found in provided data.",
+      "No verified net worth, AUM, company financial metric, LinkedIn, portrait, or primary financial source provided.",
+      "Direct Abu Dhabi/UAE/ADGM link not evidenced; meeting angle should use Goodwood/Yas heritage-event bridge.",
+      "Current ownership requires confirmation because CSV says founder/owner while web extract says museum is now held in trust.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Sammy Miller",
+    "generated_at": "2026-07-06T18:42:43.724000+00:00",
+    "source_fanout": {
+      "query_person_name": "Sammy Miller",
+      "query_company_name": "Sammy Miller Motorcycle Museum",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "26",
+      "final_selection": "SELECT",
+      "name": "Sammy Miller",
+      "clean_name": "Sammy Miller",
+      "firm": "Sammy Miller Motorcycle Museum",
+      "clean_company": "Sammy Miller Motorcycle Museum",
+      "role": "Founder/Owner, Sammy Miller Motorcycle Museum",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [],
+      "notes": "Car: BMW Rennsport. named driver at FoS",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Sammy Miller",
+        "companyName": "Sammy Miller Motorcycle Museum",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Sammy Miller",
+            "companyName": "Sammy Miller Motorcycle Museum",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Sammy Miller",
+            "companyName": "Sammy Miller Motorcycle Museum",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Sammy Miller",
+      "organization": "Sammy Miller Motorcycle Museum",
+      "role": "Founder/Owner, Sammy Miller Motorcycle Museum",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [],
+      "verified_metric_source_urls": [],
+      "notes": "Car: BMW Rennsport. named driver at FoS",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "26",
+      "Final Selection": "SELECT",
+      "Name": "Sammy Miller",
+      "Clean Name": "Sammy Miller",
+      "Firm": "Sammy Miller Motorcycle Museum",
+      "Clean Company": "Sammy Miller Motorcycle Museum",
+      "Role": "Founder/Owner, Sammy Miller Motorcycle Museum",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "6",
+      "Notes": "Car: BMW Rennsport. named driver at FoS",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Sammy Miller\" \"Sammy Miller Motorcycle Museum\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Sammy Miller\" \"Sammy Miller Motorcycle Museum\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Sammy Miller Motorcycle Museum\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Sammy Miller\" \"Sammy Miller Motorcycle Museum\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sammy Miller Motorcycle Museum - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attraction_Review-g503837-d1808464-Reviews-Sammy_Miller_Motorcycle_Museum-New_Milton_New_Forest_National_Park_Hampshire_Hamp.html",
+        "snippet": "The Museum houses one of the finest collections of fully restored motorcycles in the world, including factory racers and exotic prototypes.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Sammy Miller Motorcycle Museum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sammy_Miller_Motorcycle_Museum",
+        "snippet": "The museum is now held in trust, houses some 300 machines including motorcycles and 3-wheeled vehicles and is affiliated to the British Motorcycle Charitable",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Sammy Miller - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sammy_Miller",
+        "snippet": "# Sammy Miller. For other people with the same name, see Sammy Miller (rugby league) \"Sammy Miller (rugby league)\") and Sammy Miller (engineer) \"Sammy Miller (engineer)\"). **Samuel Hamilton Miller** MBE (born 11 November 1933) is a Northern Irish championship winning motorcycle racer, in both road racing and trials. He was appointed a Member of the Order of the British Empire (MBE) in the 2009 New Year Honours for services to motorcycle heritage. In his continuing career, Miller is a winner of over 1,300 trials, nine gold medals and the International Six Days Trial, as well as coming 3rd in the 1957 250cc Grand Prix in championship. Miller rode mainly Ariel Motorcycles, including both trials events and the Isle of Man TT races. In his later professional racing career, Miller was involved with Honda. He set up his own motorcycle parts business in 1964 in New Milton, Hampshire, and put a few of his old racing motorcycles in the corner, later to become the Sammy Miller Motorcycle Museum.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Sammy Miller - AMA Motorcycle Hall of Fame & Museum",
+        "url": "http://hof.motorcyclemuseum.org/halloffame/detail.aspx?RacerID=394",
+        "snippet": "| Nine-time ISDT gold medal winner; British trials champion 11 consecutive years; designer of trials motorcycles; founder of Sammy Miller Motorcycle Museum | |. As a trials competitor, motorcycle designer, and motorcycling historian, Sammy Miller has won international renown. During his career, Miller rode his way to nine gold medals in the International Six Days Trials. He was the British Observed Trials Champion for 11 consecutive years. As founder of The Sammy Miller Motorcycle Museum in Southern England, Miller continued to promote and preserve the history of motorcycle competition worldwide. As a boy, Miller attended the famous Ulster Grand Prix and cheered for the great Irish road racers of that era such as Stanley Woods, Artie Bell, Ernie Lyons and the McCandless brothers, Cromie and Rex. Young Sammy kept a racing scrapbook with articles and photos of his heroes. One day, Miller went to Art Bell and Rex McCandless’ motorcycle shop with a couple of his friends to seek autographs of the star racers for his scrapbook.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Sammy Miller Motorcycle Museum - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attraction_Review-g503837-d1808464-Reviews-Sammy_Miller_Motorcycle_Museum-New_Milton_New_Forest_National_Park_Hampshire_Hamp.html",
+        "intent": "direct_abu_dhabi_link",
+        "text": "The Museum houses one of the finest collections of fully restored motorcycles in the world, including factory racers and exotic prototypes."
+      },
+      {
+        "title": "Sammy Miller Motorcycle Museum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sammy_Miller_Motorcycle_Museum",
+        "intent": "direct_abu_dhabi_link",
+        "text": "The museum is now held in trust, houses some 300 machines including motorcycles and 3-wheeled vehicles and is affiliated to the British Motorcycle Charitable"
+      },
+      {
+        "title": "Sammy Miller - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sammy_Miller",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "# Sammy Miller. For other people with the same name, see Sammy Miller (rugby league) \"Sammy Miller (rugby league)\") and Sammy Miller (engineer) \"Sammy Miller (engineer)\"). **Samuel Hamilton Miller** MBE (born 11 November 1933) is a Northern Irish championship winning motorcycle racer, in both road racing and trials. He was appointed a Member of the Order of the British Empire (MBE) in the 2009 New Year Honours for services to motorcycle heritage. In his continuing career, Miller is a winner of over 1,300 trials, nine gold medals and the International Six Days Trial, as well as coming 3rd in the 1957 250cc Grand Prix in championship. Miller rode mainly Ariel Motorcycles, including both trials events and the Isle of Man TT races. In his later professional racing career, Miller was involved with Honda. He set up his own motorcycle parts business in 1964 in New Milton, Hampshire, and put a few of his old racing motorcycles in the corner, later to become the Sammy Miller Motorcycle Museum."
+      },
+      {
+        "title": "Sammy Miller - AMA Motorcycle Hall of Fame & Museum",
+        "url": "http://hof.motorcyclemuseum.org/halloffame/detail.aspx?RacerID=394",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "| Nine-time ISDT gold medal winner; British trials champion 11 consecutive years; designer of trials motorcycles; founder of Sammy Miller Motorcycle Museum | |. As a trials competitor, motorcycle designer, and motorcycling historian, Sammy Miller has won international renown. During his career, Miller rode his way to nine gold medals in the International Six Days Trials. He was the British Observed Trials Champion for 11 consecutive years. As founder of The Sammy Miller Motorcycle Museum in Southern England, Miller continued to promote and preserve the history of motorcycle competition worldwide. As a boy, Miller attended the famous Ulster Grand Prix and cheered for the great Irish road racers of that era such as Stanley Woods, Artie Bell, Ernie Lyons and the McCandless brothers, Cromie and Rex. Young Sammy kept a racing scrapbook with articles and photos of his heroes. One day, Miller went to Art Bell and Rex McCandless’ motorcycle shop with a couple of his friends to seek autographs of the star racers for his scrapbook."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "26",
+    "Final Selection": "SELECT",
+    "Name": "Sammy Miller",
+    "Clean Name": "Sammy Miller",
+    "Firm": "Sammy Miller Motorcycle Museum",
+    "Clean Company": "Sammy Miller Motorcycle Museum",
+    "Role": "Founder/Owner, Sammy Miller Motorcycle Museum",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "6",
+    "Notes": "Car: BMW Rennsport. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

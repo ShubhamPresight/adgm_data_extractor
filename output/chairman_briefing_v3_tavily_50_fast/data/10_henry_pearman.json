@@ -1,0 +1,264 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Henry Pearman"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Founder/owner of Eagle E-Types; selected as Tier A target from Goodwood evidence",
+        "Major private car collector with road and racing cars, including Group C Porsches and Jaguars",
+        "No direct Abu Dhabi/UAE link evidenced; best bridge is collector-motorsport programming around Yas/Goodwood-style formats"
+      ],
+      "chairman_hook": "“Henry, the collection angle is what stands out: not just ownership, but the way serious collectors can turn heritage cars into live experiences. How do you decide what deserves to be shown, driven, or sold?”",
+      "business_opportunity": "Use Pearman as a specialist collector-founder lens on an Abu Dhabi classic/performance-car weekend: curated collector runs, restoration showcases, provenance services, and HNWI hospitality around Yas/Falcon Economy programming.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi activity evidenced in the supplied sources. Strongest bridge is his repeat Goodwood profile and collector network relevance to a Yas-style premium motoring/collector event model.",
+      "latest_or_historical_signal": "The useful signal is his serial Goodwood Festival of Speed evidence across 2021, 2022, 2023 and 2025, suggesting probable presence in elite UK motoring circles rather than a one-off appearance.",
+      "research_gaps_that_matter": [
+        "Confirm any prior UAE/Yas Marina/Abu Dhabi participation before using a direct regional relationship angle.",
+        "Verify Eagle E-Types website/current company details; source data says website missing despite a YouTube snippet linking eaglegb.com.",
+        "Confirm sanctions, adverse media, litigation and company-register status; input contains no definitive screening result.",
+        "Verify whether the EVO article supports current collection scale and ownership details before referencing wealth-adjacent positioning."
+      ]
+    },
+    "bio_information": {
+      "name": "Henry Pearman",
+      "primary_role": "Founder, Eagle E-Types",
+      "organization": "Eagle E-Types",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier A Goodwood-selected founder/collector; useful for a focused conversation on",
+      "quick_bio": "Founder of Eagle E-Types and car collector; supplied evidence places him repeatedly around Goodwood and highlights a significant road-and-racing collection rather than a disclosed financial profile.",
+      "purpose_of_meeting": "Test appetite for Abu Dhabi collector-motoring formats, provenance-led hospitality, and introductions into serious classic/performance-car circles.",
+      "source_of_wealth": "Eagle E-Types founder/owner; wealth proxy is business ownership plus major private car collection, not verified personal net worth.",
+      "career_highlights": [
+        "Founded Eagle E-Types; gives Chairman a craft-founder entry point, not a generic investor conversation.",
+        "Goodwood FoS evidence across 2021, 2022, 2023 and 2025; indicates repeat access to high-end motoring circles.",
+        "Collection showcased by Supercar Driver as road and racing cars, including Group C Porsches and Jaguars; relevant to curated Abu Dhabi collector experiences."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced; avoid implying prior regional relationship until confirmed.",
+        "Strongest bridge is Goodwood repeat presence, transferable to Yas-style collector hospitality and motoring content.",
+        "Nationality not confirmed in supplied evidence; use UK/Goodwood context only as event geography, not nationality."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood-linked collector/founder with racing-car collection -> shape a Yas classic-performance weekend with credible private collectors.",
+        "Wealth & Family Offices: HNWI-adjacent collector network, not verified net worth -> target provenance-led introductions, storage, insurance and advisory conversations.",
+        "Luxury Tourism & Hospitality: rare-car storytelling and live demonstrations -> package collector dinners, paddock access and heritage drives around Abu Dhabi events."
+      ],
+      "icebreakers": "Yas angle: “Goodwood creates intimacy around machinery -> connect this to an ADGM next step; Paddock angle: what would make a Yas collector format credible?” -> define event ingredients; Paddock angle: “Which cars should be driven, not just displayed?” -> anchor live programming; Second-act angle: “You have sold cars to fund the habit - what stays forever?” -> open provenance and collector values",
+      "red_flags": "No sanctions result provided; no adverse media, litigation or register clearance evidenced. Kruncher 404 is data absence, not a negative finding.",
+      "footnote_1": "Goodwood attendance and Tier A selection come from supplied CSV profile.",
+      "footnote_2": "Collection details come from Supercar Driver YouTube snippet in extracted evidence.",
+      "footnote_3": "No verified public personal net-worth estimate appears in supplied evidence."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404/person not found; treat as coverage gap, not disproof of identity.",
+      "LinkedIn and website marked missing in source table; Eagle website link appears only in YouTube snippet and needs verification.",
+      "Financial metric is a wealth proxy only; do not present as personal net worth.",
+      "No direct Abu Dhabi/UAE/ADGM link found in supplied web evidence.",
+      "Sanctions/adverse media/litigation/register screening not evidenced in the input."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Henry Pearman",
+    "generated_at": "2026-07-06T18:41:58.050129+00:00",
+    "source_fanout": {
+      "query_person_name": "Henry Pearman",
+      "query_company_name": "Eagle E-Types",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "10",
+      "final_selection": "SELECT",
+      "name": "Henry Pearman",
+      "clean_name": "Henry Pearman",
+      "firm": "Eagle E-Types (Eagle GB Ltd)",
+      "clean_company": "Eagle E-Types",
+      "role": "Founder, Eagle E-Types",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "54",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "HNWI-adjacent (business owner + major private car collection)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "HNWI-adjacent (business owner + major private car collection)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type..."
+      ],
+      "source_urls": [
+        "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector"
+      ],
+      "notes": "Car: Ducati 916. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Henry Pearman",
+        "companyName": "Eagle E-Types",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Henry Pearman",
+            "companyName": "Eagle E-Types",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Henry Pearman",
+            "companyName": "Eagle E-Types",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Henry Pearman",
+      "organization": "Eagle E-Types",
+      "role": "Founder, Eagle E-Types",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "HNWI-adjacent (business owner + major private car collection)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type..."
+      ],
+      "notes": "Car: Ducati 916. entrant+driver",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "10",
+      "Final Selection": "SELECT",
+      "Name": "Henry Pearman",
+      "Clean Name": "Henry Pearman",
+      "Firm": "Eagle E-Types (Eagle GB Ltd)",
+      "Clean Company": "Eagle E-Types",
+      "Role": "Founder, Eagle E-Types",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "54",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "HNWI-adjacent (business owner + major private car collection)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+      "Notes": "Car: Ducati 916. entrant+driver",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Financial Scale Display": "HNWI-adjacent (business owner + major private car collection)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Metric Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Henry Pearman\" \"Eagle E-Types\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Henry Pearman\" \"Eagle E-Types\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Eagle E-Types\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Most Amazing Collection You've Never Heard Of! | SCD Member Rides",
+        "url": "https://www.youtube.com/watch?v=sdwv9hew-6I",
+        "snippet": "The Most Amazing Collection You've Never Heard Of! | SCD Member Rides\nSupercar Driver\n232000 subscribers\n2044 likes\n115001 views\n21 Mar 2020\nWe will never forget the first time we laid eyes on this incredible collection a few years back - the sheer variety of road and racing cars, particularly legendary Group C Porsches and Jaguars is quite frankly staggering! \n\nThankfully we persuaded Henry Pearman, owner of Eagle E-Types to let us showcase some of the collection and touch on where his passion for cars began. https://www.eaglegb.com/\n\nHe has recently started selling some of the cars to fund his habit or illness as he calls it!  Check out the Historic Classics website: https://www.historicclassics.com/\n\nPart 2 will follow in due course where Henry goes into more detail on three of the cars from the collection... Enjoy! \n\nNot a member yet? See more info here: https://www.supercar-driver.com/membership/\n\nSubscribe for more awesome videos: https://www.youtube.com/channel/UCBN8Yz1IFMt0zn8k_fikzfQ?view_as=subscriber\n\nhttps://www.instagram.com/supercardriver/\nhttps://www.supercar-driver.com/\n\n#SupercarDriver #SecretCollection #SCDMemberRides\n172 comments\n",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "The Most Amazing Collection You've Never Heard Of! | SCD Member Rides",
+        "url": "https://www.youtube.com/watch?v=sdwv9hew-6I",
+        "intent": "direct_abu_dhabi_link",
+        "text": "The Most Amazing Collection You've Never Heard Of! | SCD Member Rides\nSupercar Driver\n232000 subscribers\n2044 likes\n115001 views\n21 Mar 2020\nWe will never forget the first time we laid eyes on this incredible collection a few years back - the sheer variety of road and racing cars, particularly legendary Group C Porsches and Jaguars is quite frankly staggering! \n\nThankfully we persuaded Henry Pearman, owner of Eagle E-Types to let us showcase some of the collection and touch on where his passion for cars began. https://www.eaglegb.com/\n\nHe has recently started selling some of the cars to fund his habit or illness as he calls it!  Check out the Historic Classics website: https://www.historicclassics.com/\n\nPart 2 will follow in due course where Henry goes into more detail on three of the cars from the collection... Enjoy! \n\nNot a member yet? See more info here: https://www.supercar-driver.com/membership/\n\nSubscribe for more awesome videos: https://www.youtube.com/channel/UCBN8Yz1IFMt0zn8k_fikzfQ?view_as=subscriber\n\nhttps://www.instagram.com/supercardriver/\nhttps://www.supercar-driver.com/\n\n#SupercarDriver #SecretCollection #SCDMemberRides\n172 comments\n"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "10",
+    "Final Selection": "SELECT",
+    "Name": "Henry Pearman",
+    "Clean Name": "Henry Pearman",
+    "Firm": "Eagle E-Types (Eagle GB Ltd)",
+    "Clean Company": "Eagle E-Types",
+    "Role": "Founder, Eagle E-Types",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "54",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI-adjacent (business owner + major private car collection)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+    "Notes": "Car: Ducati 916. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI-adjacent (business owner + major private car collection)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

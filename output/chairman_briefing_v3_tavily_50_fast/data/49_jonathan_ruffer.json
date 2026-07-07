@@ -1,0 +1,335 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Jonathan Ruffer"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "succession and institutional continuity",
+        "defensive wealth stewardship through market cycles",
+        "legacy-building through culture and philanthropy"
+      ],
+      "chairman_hook": "“I understand you are closing a 15-year succession plan at Ruffer; Abu Dhabi is also focused on building financial institutions that endure beyond cycles.”",
+      "business_opportunity": "Test whether Ruffer would consider ADGM as a MENA platform for defensive multi-asset wealth stewardship, UAE family-office access and regional capital-preservation mandates.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE link is evidenced in the provided search. Strongest bridge is ADGM’s relevance to global asset managers serving UAE sovereign, institutional and family-office capital.",
+      "latest_or_historical_signal": "Retiring as chairman end-Dec 2025 after a stated 15-year succession plan; this makes legacy, continuity and institutional platforming more relevant than a standard fundraising pitch.",
+      "research_gaps_that_matter": [
+        "Confirm any Ruffer LLP ADGM/UAE client, registration, distribution or investor relationships before implying a regional footprint.",
+        "Verify current AUM and FY2025 decline from source-level reporting; AUM is firm scale, not personal wealth.",
+        "Confirm current regulatory/register status and any adverse media or litigation checks beyond the input’s sanctions/PEP no-match note.",
+        "Kruncher returned no person match and LinkedIn is missing; identity confidence should be handled cautiously."
+      ]
+    },
+    "bio_information": {
+      "name": "Jonathan Ruffer",
+      "primary_role": "Founder/Chairman, retiring end-Dec 2025",
+      "organization": "Ruffer LLP",
+      "nationality": "British",
+      "net_worth_label": "Not publicly disclosed (public scale: £25.1bn AUM (FY to Mar 2023); AUM)",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Retirement transition; defensive capital; no evidenced UAE link - lead",
+      "quick_bio": "Founder/chairman of Ruffer LLP, built from 1994 after Rathbone CIO role; entering retirement transition at end-2025, making legacy, succession and Abu Dhabi platform relevance the meeting angles.",
+      "purpose_of_meeting": "Position ADGM as a MENA continuity platform for defensive wealth stewardship, family-office access and legacy capital conversations.",
+      "source_of_wealth": "Investment management ownership/partnership economics from founding Ruffer LLP; AUM is firm scale, not personal wealth.",
+      "career_highlights": [
+        "Established Ruffer Investment Management in 1994 after serving as Rathbone Bros CIO -> frame ADGM as an institutional platform, not a product pitch.",
+        "Ruffer reported £25.1bn AUM for FY Mar 2023; later double-digit AUM fall noted -> discuss resilience, trust and client behaviour through cycles.",
+        "Retiring end-Dec 2025 after a stated 15-year succession plan -> meeting should centre on legacy, continuity and what he wants preserved."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced in provided search; confirm before using any regional relationship angle.",
+        "Closest bridge: Ruffer’s capital-preservation lens fits UAE family-office and sovereign conversations in volatile markets.",
+        "Cultural-philanthropy hook: Auckland Castle restoration suggests legacy language may resonate better than pure fund distribution."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: no evidenced motorsport asset; defensive allocator mindset -> test mobility/EV infrastructure as risk-managed long-duration capital theme.",
+        "Wealth & Family Offices: Ruffer’s £25.1bn AUM firm-scale precedent -> ADGM can offer MENA family-office access for capital-preservation mandates.",
+        "Luxury Tourism & Hospitality: Auckland Castle restoration philanthropy -> replicate legacy-led cultural destination thinking for Abu Dhabi heritage and visitor economy."
+      ],
+      "icebreakers": "Yas angle: “We host global capital and global sport -> connect this to an ADGM next step; Paddock angle: how do you think about protecting wealth around cyclical excitement?” -> open risk-stewardship discussion; Paddock angle: “Ruffer is known for caution when markets are euphoric.” -> invite market-cycle view; Second-act angle: “Your succession took 15 years.” -> ask what enduring institutions get right",
+      "red_flags": "Input notes sanctions/PEP no match; no adverse media, litigation or register findings evidenced here, but this is not definitive clearance.",
+      "footnote_1": "Ruffer site: Rathbone CIO; established Ruffer Investment Management in 1994.",
+      "footnote_2": "InvestmentWeek/workbook: £25.1bn AUM FY Mar 2023; FY2025 decline noted.",
+      "footnote_3": "Workbook: chairman retirement end-Dec 2025 after 15-year succession plan."
+    },
+    "data_quality_flags": [
+      "No direct Abu Dhabi, UAE or ADGM link found in provided web evidence.",
+      "AUM is a firm metric and must not be treated as personal net worth.",
+      "Financial metric retained from workbook and flagged as needing source-level verification.",
+      "Kruncher returned 404 person not found; LinkedIn profile missing.",
+      "Sanctions/PEP no-match is not definitive clearance."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Jonathan Ruffer",
+    "generated_at": "2026-07-06T18:43:45.394396+00:00",
+    "source_fanout": {
+      "query_person_name": "Jonathan Ruffer",
+      "query_company_name": "Ruffer LLP",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "49",
+      "final_selection": "SELECT",
+      "name": "Jonathan Ruffer",
+      "clean_name": "Jonathan Ruffer",
+      "firm": "Ruffer LLP",
+      "clean_company": "Ruffer LLP",
+      "role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump"
+      ],
+      "source_urls": [
+        "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796",
+        "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+        "https://www.advratings.com/company/ruffer",
+        "https://www.linkedin.com/company/ruffer-llp",
+        "https://www.ruffer.co.uk"
+      ],
+      "notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Jonathan Ruffer",
+        "companyName": "Ruffer LLP",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Jonathan Ruffer",
+            "companyName": "Ruffer LLP",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Jonathan Ruffer",
+            "companyName": "Ruffer LLP",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Jonathan Ruffer",
+      "organization": "Ruffer LLP",
+      "role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796",
+        "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+        "https://www.advratings.com/company/ruffer",
+        "https://www.linkedin.com/company/ruffer-llp",
+        "https://www.ruffer.co.uk"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump"
+      ],
+      "notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "49",
+      "Final Selection": "SELECT",
+      "Name": "Jonathan Ruffer",
+      "Clean Name": "Jonathan Ruffer",
+      "Firm": "Ruffer LLP",
+      "Clean Company": "Ruffer LLP",
+      "Role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "Associated Org Match": "Ruffer LLP",
+      "Org Type": "fund",
+      "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796 | https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+      "Notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "25,100,000,000",
+      "AUM Currency": "GBP",
+      "AUM USD Approx": "31,877,000,000",
+      "Financial As-of / Date": "2023",
+      "Financial Scale Display": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "25100000000",
+      "Verified AUM / AUA Currency": "GBP",
+      "Verified AUM / AUA USD Approx": "31877000000",
+      "Verified Metric As-of Date": "2023",
+      "Verified Metric Source URLs": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Jonathan Ruffer\" \"Ruffer LLP\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Ruffer LLP\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Jonathan Ruffer\" \"Ruffer LLP\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Jonathan Ruffer\" \"Ruffer LLP\" history founder ownership investment sponsorship"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Jonathan Ruffer",
+        "url": "https://www.ruffer.co.uk/en/about/whos-who/jonathan-ruffer",
+        "snippet": "Formerly Chief Investment Officer of Rathbone Bros plc. He established Ruffer Investment Management Limited in 1994, which transferred its investment business",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Jonathan Ruffer - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Ruffer",
+        "snippet": "**Jonathan Ruffer** DL (born 17 August 1951) is a British City investor, art collector and philanthropist. Jonathan Ruffer was born on 17 August 1951 in London, England, to Major John Edward Maurice Ruffer (1912–2010) and Dorothy (\"Dodo\") Margaret Willan (1919–1998). He graduated from Sidney Sussex College, a constituent college of the University of Cambridge, in 1972. He was also on the board of directors of one of its subsidiaries, Dunbar Fund Management, from 1981 to 1985. A year later, he donated £15 million to preserve Auckland Castle, the historical palace of the Bishop of Durham, through the Auckland Castle Trust, of which he is the chair. In 2013, Ruffer donated £18 million to restore the Bishop's Palace and create a museum on the history of Christianity and faith in Britain Most of the palace became a visitor attraction, but the Scotland Wing still houses the offices of the Bishop of Durham.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Abu Dhabi and Singapore Strengthen Alliance via SWFs (GlobalSWF)",
+        "url": "https://www.linkedin.com/posts/globalswf_abu-dhabi-and-singapore-strengthen-alliance-activity-7260049690191179776-yjBT",
+        "snippet": "Egypt and Saudi Arabia have officially entered into a modern Bilateral Investment Treaty (BIT), reinforcing legal protections and encouraging",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "M&A in the Middle East: AI, Financial Services and Energy ...",
+        "url": "https://www.jdsupra.com/legalnews/m-a-in-the-middle-east-ai-financial-6281761",
+        "snippet": "# M&A in the Middle East: AI, Financial Services and Energy Transition Lead the New Wave. In the first half of 2025, the Middle East’s M&A deal volumes grew by 19% — a significant growth relative to global M&A — according to analysis by professional services provider PwC. Driving this growth are the region’s sovereign wealth funds (SWFs) and state-owned enterprises (SOEs), which are putting into practice the policy of economic diversification adopted by the six member states of the Gulf Cooperation Council (GCC): Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE). In pursuit of this goal, the GCC has entered into partnerships for the development and financing of renewable energy projects in the region, with the Middle East on track to receive over $75.6 billion in renewable energy projects by 2030, according to a September 2024 report by the trade association Energy Industries Council.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Jonathan Ruffer",
+        "url": "https://www.ruffer.co.uk/en/about/whos-who/jonathan-ruffer",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Formerly Chief Investment Officer of Rathbone Bros plc. He established Ruffer Investment Management Limited in 1994, which transferred its investment business"
+      },
+      {
+        "title": "Jonathan Ruffer - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Ruffer",
+        "intent": "direct_abu_dhabi_link",
+        "text": "**Jonathan Ruffer** DL (born 17 August 1951) is a British City investor, art collector and philanthropist. Jonathan Ruffer was born on 17 August 1951 in London, England, to Major John Edward Maurice Ruffer (1912–2010) and Dorothy (\"Dodo\") Margaret Willan (1919–1998). He graduated from Sidney Sussex College, a constituent college of the University of Cambridge, in 1972. He was also on the board of directors of one of its subsidiaries, Dunbar Fund Management, from 1981 to 1985. A year later, he donated £15 million to preserve Auckland Castle, the historical palace of the Bishop of Durham, through the Auckland Castle Trust, of which he is the chair. In 2013, Ruffer donated £18 million to restore the Bishop's Palace and create a museum on the history of Christianity and faith in Britain Most of the palace became a visitor attraction, but the Scotland Wing still houses the offices of the Bishop of Durham."
+      },
+      {
+        "title": "Abu Dhabi and Singapore Strengthen Alliance via SWFs (GlobalSWF)",
+        "url": "https://www.linkedin.com/posts/globalswf_abu-dhabi-and-singapore-strengthen-alliance-activity-7260049690191179776-yjBT",
+        "intent": "regional_precedent",
+        "text": "Egypt and Saudi Arabia have officially entered into a modern Bilateral Investment Treaty (BIT), reinforcing legal protections and encouraging"
+      },
+      {
+        "title": "M&A in the Middle East: AI, Financial Services and Energy ...",
+        "url": "https://www.jdsupra.com/legalnews/m-a-in-the-middle-east-ai-financial-6281761",
+        "intent": "regional_precedent",
+        "text": "# M&A in the Middle East: AI, Financial Services and Energy Transition Lead the New Wave. In the first half of 2025, the Middle East’s M&A deal volumes grew by 19% — a significant growth relative to global M&A — according to analysis by professional services provider PwC. Driving this growth are the region’s sovereign wealth funds (SWFs) and state-owned enterprises (SOEs), which are putting into practice the policy of economic diversification adopted by the six member states of the Gulf Cooperation Council (GCC): Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE). In pursuit of this goal, the GCC has entered into partnerships for the development and financing of renewable energy projects in the region, with the Middle East on track to receive over $75.6 billion in renewable energy projects by 2030, according to a September 2024 report by the trade association Energy Industries Council."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "49",
+    "Final Selection": "SELECT",
+    "Name": "Jonathan Ruffer",
+    "Clean Name": "Jonathan Ruffer",
+    "Firm": "Ruffer LLP",
+    "Clean Company": "Ruffer LLP",
+    "Role": "Founder/Chairman, Ruffer LLP (retiring end-Dec 2025)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Associated Org Match": "Ruffer LLP",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://citywire.com/new-model-adviser/news/richer-than-royalty-our-pick-of-the-sunday-times-rich-list/a490796 | https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+    "Notes": "Founder; retires as chairman end-Dec 2025, closing a 15-year succession plan.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "25,100,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "31,877,000,000",
+    "Financial As-of / Date": "2023",
+    "Financial Scale Display": "£25.1bn AUM (FY to Mar 2023); AUM fell double-digit in FY to Mar 2025",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "25100000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "31877000000",
+    "Verified Metric As-of Date": "2023",
+    "Verified Metric Source URLs": "https://www.investmentweek.co.uk/news/4163441/ruffer-founder-labels-2023-despite-aum-profits-jump",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

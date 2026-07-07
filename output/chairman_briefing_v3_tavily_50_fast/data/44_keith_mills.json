@@ -1,0 +1,314 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Keith Mills"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "customer loyalty monetization",
+        "sport mega-event commercial architecture",
+        "sailing and high-performance sport networks"
+      ],
+      "chairman_hook": "You built Air Miles and Nectar, then helped convert London 2012 into a civic-commercial platform; Abu Dhabi is asking how major events create repeat visitors, not one-off spectators.",
+      "business_opportunity": "ADGM/Abu Dhabi could test a partner-funded loyalty and rewards platform linking events, hospitality, mobility and retail, using Mills as a practical design sounding board.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE link is evidenced in the provided search. Strongest bridge is his London 2012 and loyalty-program experience applied to Abu Dhabi’s event-led visitor economy.",
+      "latest_or_historical_signal": "Most useful signal is historical: he moved from Air Miles/Nectar into London 2012 bid and organising leadership, showing loyalty-marketing skills can transfer into sport-event commercialization.",
+      "research_gaps_that_matter": [
+        "Confirm any McLaren, Yas Marina, Abu Dhabi or UAE touchpoints before using a regional familiarity angle.",
+        "Confirm current investment vehicle, operating role and decision authority; data only establishes founder/entrepreneur profile.",
+        "Confirm Sunday Times Rich List figure at source level before using wealth language.",
+        "Run sanctions, adverse media, litigation and register screening; no clearance evidence is supplied."
+      ]
+    },
+    "bio_information": {
+      "name": "Keith Mills",
+      "primary_role": "Founder, Air Miles & Nectar; entrepreneur/investor",
+      "organization": "Loyalty Management",
+      "nationality": "British",
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Keith_Mills_in_London_2010-07.jpg/250px-Keith_Mills_in_London_2010-07.jpg\" alt=\"Keith Mills headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Founder/operator for loyalty, events and sport commercialization",
+      "quick_bio": "Founder of Air Miles and Nectar; later moved into sport, serving in London 2012 leadership and backing elite sailing. Useful as a loyalty-commerce and event-economics operator.",
+      "purpose_of_meeting": "Test a founder-led loyalty and event-economy thesis for Abu Dhabi, not a generic capital pitch.",
+      "source_of_wealth": "Entrepreneurial value from Air Miles and Nectar; later sport and investment activity noted.",
+      "career_highlights": [
+        "Air Miles founder: created a travel-rewards model; useful lens for Abu Dhabi visitor loyalty and partner-funded incentives.",
+        "Nectar founder: built coalition loyalty; relevant to linking airlines, retail, hospitality and events around a single rewards currency.",
+        "London 2012 leadership: converted sport into civic-commercial momentum; ask what Abu Dhabi should replicate or avoid."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE activity evidenced; confirm before using a regional familiarity opening.",
+        "UK sailing tie: Cowes Week, Invictus/Viveka, Team Origin and Ben Ainslie Racing/Land Rover BAR.",
+        "Bridge via comparable model: London 2012 commercialization and loyalty mechanics can inform Abu Dhabi event retention."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Air Miles/Nectar loyalty design -> convert Yas visitors into repeat Abu Dhabi trips and mobility spend.",
+        "Wealth & Family Offices: founder/investor profile with sport networks -> access UK entrepreneur-sport capital circles if authority is confirmed.",
+        "Luxury Tourism & Hospitality: Cowes and elite sailing links -> replicate regatta-to-hospitality packaging for Abu Dhabi’s maritime calendar."
+      ],
+      "icebreakers": "Yas angle: “You turned transactions into loyalty with Air Miles and Nectar -> connect this to an ADGM next step; Paddock angle: what makes an event visitor come back twice?” -> shape a rewards pilot; Paddock angle: “London 2012 was bid, brand and delivery machine -> connect this to an ADGM next step; Collector angle: what should Abu Dhabi copy or avoid?” -> stress-test event economics",
+      "red_flags": "No sanctions/adverse media/litigation/register clearance evidenced; Kruncher 404 is not diligence. Run standard screening before mandate discussions.",
+      "footnote_1": "ARU profile: Air Miles/Nectar founder; London 2012 bid leadership.",
+      "footnote_2": "Workbook notes: sailing assets, Cowes Week, Team Origin/BAR ties.",
+      "footnote_3": "Provided financial metric cites Sunday Times; not source-level verified here."
+    },
+    "data_quality_flags": [
+      "No direct UAE/Abu Dhabi/ADGM link found in provided evidence; frame the angle as applicability, not existing relationship.",
+      "Net worth source is not source-level verified in the provided pass; use Not publicly disclosed until confirmed.",
+      "Kruncher returned 404; absence of an external profile is not negative evidence.",
+      "Sanctions, adverse media, litigation and register checks are not supplied; no clearance is implied."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Keith Mills",
+    "generated_at": "2026-07-06T18:43:34.854622+00:00",
+    "source_fanout": {
+      "query_person_name": "Keith Mills",
+      "query_company_name": "Loyalty Management",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "44",
+      "final_selection": "SELECT",
+      "name": "Sir Keith Mills",
+      "clean_name": "Keith Mills",
+      "firm": "Loyalty Management (Air Miles / Nectar founder)",
+      "clean_company": "Loyalty Management",
+      "role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "~£125m (Sunday Times Rich List)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "~£125m (Sunday Times Rich List)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+      ],
+      "source_urls": [
+        "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+      ],
+      "notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Keith Mills",
+        "companyName": "Loyalty Management",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Keith Mills",
+            "companyName": "Loyalty Management",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Keith Mills",
+            "companyName": "Loyalty Management",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Keith Mills",
+      "organization": "Loyalty Management",
+      "role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "~£125m (Sunday Times Rich List)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv"
+      ],
+      "notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "44",
+      "Final Selection": "SELECT",
+      "Name": "Sir Keith Mills",
+      "Clean Name": "Keith Mills",
+      "Firm": "Loyalty Management (Air Miles / Nectar founder)",
+      "Clean Company": "Loyalty Management",
+      "Role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "19",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "~£125m (Sunday Times Rich List)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+      "Goodwood Evidence #": "5",
+      "Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+      "Notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "125,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "158,750,000",
+      "Financial Scale Display": "~£125m (Sunday Times Rich List)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "125000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "158750000",
+      "Verified Metric Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Keith Mills\" \"Loyalty Management\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Keith Mills\" \"Loyalty Management\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Loyalty Management\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Keith Mills\" \"Loyalty Management\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Thrilled to be in Miami, FL to perform and speak ...",
+        "url": "https://www.facebook.com/OfficialMaryMillben/posts/thrilled-to-be-in-miami-fl-to-perform-and-speak-at-the-28th-edition-global-famil/1455953783199942",
+        "snippet": "We will take a deep dive into Abu Dhabi's strategic focus on innovation as it invests in emerging growth sectors. #ADGM #AbuDhabi #UAE",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Sir Keith Mills - ARU",
+        "url": "https://www.aru.ac.uk/graduation-and-alumni/honorary-award-holders2/keith-mills",
+        "snippet": "+ How to apply - postgraduate taught. + How to apply - college courses. + How to apply for a postgraduate research programme. ### Why research at ARU? + Why do a research degree at ARU? + Our research institutes and centres. Sir Keith Mills GBE is a business entrepreneur who founded the Air Miles and Nectar customer loyalty programmes and has established numerous businesses, both in the UK and internationally. In September 2003 Sir Keith was appointed International President and CEO of London 2012, the company that successfully won the bid for the 2012 Olympic and Paralympic Games. \"Vice Chancellor, it is my pleasure to read the citation for Sir Keith Mills for the award of Doctor of Business Administration. Sir Keith Mills is a self-made entrepreneur who has excelled in the marketing business and in more recent years, the business of sport. Vice Chancellor, it is my pleasure to present Sir Keith Mills for the award of Doctor of Business Administration, honoris causa.\".",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Keith Mills - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keith_Mills",
+        "snippet": "# Keith Mills. For the English footballer, see Keith Mills (footballer) \"Keith Mills (footballer)\"). *Find sources:* \"Keith Mills\" – news **·** newspapers **·** books **·** scholar **·** JSTOR *(September 2016)* *(Learn how and when to remove this message)* |  |  | | --- | | This article's **tone or style may not reflect the encyclopedic tone used on Wikipedia**. **Sir Keith Edward Mills** (born 15 May 1950) is an English entrepreneur and was deputy chairman of the London Organising Committee of the Olympic and Paralympic Games. Mills was born in Brentwood. In 2011, Mills was awarded an Honorary Degree (Doctor of Laws) from the University of Bath. Mills is chiefly known for inventing the Air Miles (in 1988) and Nectar Card (in 2002) loyalty card schemes. He was appointed Knight Grand Cross of the Order of the British Empire (GBE) in the 2013 New Years Honours List for services to the London 2012 Olympic and Paralympic Games.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Jazz Shaper: Sir Keith Mills",
+        "url": "https://www.mishcon.com/jazzshapers/sir-keith-mills",
+        "snippet": "Sir Keith Mills GBE DL is a British business entrepreneur who founded the Air Miles and Nectar customer loyalty programmes and has established",
+        "intent": "motorsport_abu_dhabi_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Thrilled to be in Miami, FL to perform and speak ...",
+        "url": "https://www.facebook.com/OfficialMaryMillben/posts/thrilled-to-be-in-miami-fl-to-perform-and-speak-at-the-28th-edition-global-famil/1455953783199942",
+        "intent": "direct_abu_dhabi_link",
+        "text": "We will take a deep dive into Abu Dhabi's strategic focus on innovation as it invests in emerging growth sectors. #ADGM #AbuDhabi #UAE"
+      },
+      {
+        "title": "Sir Keith Mills - ARU",
+        "url": "https://www.aru.ac.uk/graduation-and-alumni/honorary-award-holders2/keith-mills",
+        "intent": "direct_abu_dhabi_link",
+        "text": "+ How to apply - postgraduate taught. + How to apply - college courses. + How to apply for a postgraduate research programme. ### Why research at ARU? + Why do a research degree at ARU? + Our research institutes and centres. Sir Keith Mills GBE is a business entrepreneur who founded the Air Miles and Nectar customer loyalty programmes and has established numerous businesses, both in the UK and internationally. In September 2003 Sir Keith was appointed International President and CEO of London 2012, the company that successfully won the bid for the 2012 Olympic and Paralympic Games. \"Vice Chancellor, it is my pleasure to read the citation for Sir Keith Mills for the award of Doctor of Business Administration. Sir Keith Mills is a self-made entrepreneur who has excelled in the marketing business and in more recent years, the business of sport. Vice Chancellor, it is my pleasure to present Sir Keith Mills for the award of Doctor of Business Administration, honoris causa.\"."
+      },
+      {
+        "title": "Keith Mills - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keith_Mills",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "# Keith Mills. For the English footballer, see Keith Mills (footballer) \"Keith Mills (footballer)\"). *Find sources:* \"Keith Mills\" – news **·** newspapers **·** books **·** scholar **·** JSTOR *(September 2016)* *(Learn how and when to remove this message)* |  |  | | --- | | This article's **tone or style may not reflect the encyclopedic tone used on Wikipedia**. **Sir Keith Edward Mills** (born 15 May 1950) is an English entrepreneur and was deputy chairman of the London Organising Committee of the Olympic and Paralympic Games. Mills was born in Brentwood. In 2011, Mills was awarded an Honorary Degree (Doctor of Laws) from the University of Bath. Mills is chiefly known for inventing the Air Miles (in 1988) and Nectar Card (in 2002) loyalty card schemes. He was appointed Knight Grand Cross of the Order of the British Empire (GBE) in the 2013 New Years Honours List for services to the London 2012 Olympic and Paralympic Games."
+      },
+      {
+        "title": "Jazz Shaper: Sir Keith Mills",
+        "url": "https://www.mishcon.com/jazzshapers/sir-keith-mills",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Sir Keith Mills GBE DL is a British business entrepreneur who founded the Air Miles and Nectar customer loyalty programmes and has established"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "44",
+    "Final Selection": "SELECT",
+    "Name": "Sir Keith Mills",
+    "Clean Name": "Keith Mills",
+    "Firm": "Loyalty Management (Air Miles / Nectar founder)",
+    "Clean Company": "Loyalty Management",
+    "Role": "Founder, Air Miles & Nectar (Loyalty Management); entrepreneur/investor",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~£125m (Sunday Times Rich List)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Goodwood Evidence #": "5",
+    "Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Notes": "yacht: Ker 40 'Invictus' + TP52 / Fast 40 + schooner Viveka (sailing yachts); Air Miles / Nectar (Loyalty Management) founder; finance/marketing HNWI. Strong catchment tie: races at Cowes Week; founder/backer of Team Origin and Ben Ainslie Racing/Land Rover BAR (Portsmouth/Solent base). Owns racing yachts, not a superyacht.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "125,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "158,750,000",
+    "Financial Scale Display": "~£125m (Sunday Times Rich List)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "125000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "158750000",
+    "Verified Metric Source URLs": "https://www.thetimes.com/business/companies-markets/article/fame-fortune-sir-keith-mills-f6xkvlvkgtv",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

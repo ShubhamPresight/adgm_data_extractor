@@ -1,0 +1,145 @@
+{
+  "generated_for": "Alex Scott",
+  "generated_at": "2026-07-06T18:42:32.671589+00:00",
+  "source_fanout": {
+    "query_person_name": "Alex Scott",
+    "query_company_name": "Sandaire Investment Office",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "21",
+    "final_selection": "SELECT",
+    "name": "Alex Scott",
+    "clean_name": "Alex Scott",
+    "firm": "Sandaire Investment Office (acquired by Schroders 2020); Chair, Schroders global family office services",
+    "clean_company": "Sandaire Investment Office",
+    "role": "Founder of Sandaire; Grosvenor Estate trustee; Chair of Schroders family office services",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "47",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Sandaire ~£3bn / ~$4bn AUM (multi-family office, pre-Schroders)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Sandaire ~£3bn / ~$4bn AUM (multi-family office, pre-Schroders)",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Sandaire_Investment_Office"
+    ],
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+      "https://www.investmentweek.co.uk/news/4524258/schroders-hits-825bn-aum-amid-significantly-improved-flows",
+      "https://www.linkedin.com/company/schroders",
+      "https://www.schroders.com"
+    ],
+    "notes": "Founded Sandaire in 1996 to manage Scott family wealth after sale of Provincial Insurance; also a Grosvenor Estate trustee; became chair of Schroders' global family office services after the 2020 sale.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Alex Scott",
+      "companyName": "Sandaire Investment Office",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Alex Scott",
+          "companyName": "Sandaire Investment Office",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Alex Scott",
+          "companyName": "Sandaire Investment Office",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Alex Scott",
+    "organization": "Sandaire Investment Office",
+    "role": "Founder of Sandaire; Grosvenor Estate trustee; Chair of Schroders family office services",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "Sandaire ~£3bn / ~$4bn AUM (multi-family office, pre-Schroders)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+      "https://www.investmentweek.co.uk/news/4524258/schroders-hits-825bn-aum-amid-significantly-improved-flows",
+      "https://www.linkedin.com/company/schroders",
+      "https://www.schroders.com"
+    ],
+    "verified_metric_source_urls": [
+      "https://en.wikipedia.org/wiki/Sandaire_Investment_Office"
+    ],
+    "notes": "Founded Sandaire in 1996 to manage Scott family wealth after sale of Provincial Insurance; also a Grosvenor Estate trustee; became chair of Schroders' global family office services after the 2020 sale.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "21",
+    "Final Selection": "SELECT",
+    "Name": "Alex Scott",
+    "Clean Name": "Alex Scott",
+    "Firm": "Sandaire Investment Office (acquired by Schroders 2020); Chair, Schroders global family office services",
+    "Clean Company": "Sandaire Investment Office",
+    "Role": "Founder of Sandaire; Grosvenor Estate trustee; Chair of Schroders family office services",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "47",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Sandaire ~£3bn / ~$4bn AUM (multi-family office, pre-Schroders)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+    "Associated Org Match": "Schroders",
+    "Org Type": "wealth manager",
+    "Org Beneficial owner / principals": "Publicly listed (LSE: SDR); Schroder family holds significant stake",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://en.wikipedia.org/wiki/Sandaire_Investment_Office | https://www.investmentweek.co.uk/news/4524258/schroders-hits-825bn-aum-amid-significantly-improved-flows | https://www.linkedin.com/company/schroders | https://www.schroders.com",
+    "Notes": "Founded Sandaire in 1996 to manage Scott family wealth after sale of Provincial Insurance; also a Grosvenor Estate trustee; became chair of Schroders' global family office services after the 2020 sale.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "3,000,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "3,810,000,000",
+    "Financial Scale Display": "Sandaire ~£3bn / ~$4bn AUM (multi-family office, pre-Schroders)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "3000000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "3810000000",
+    "Verified Metric Source URLs": "https://en.wikipedia.org/wiki/Sandaire_Investment_Office",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

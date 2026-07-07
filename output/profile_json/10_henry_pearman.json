@@ -1,0 +1,130 @@
+{
+  "generated_for": "Henry Pearman",
+  "generated_at": "2026-07-06T18:41:58.050129+00:00",
+  "source_fanout": {
+    "query_person_name": "Henry Pearman",
+    "query_company_name": "Eagle E-Types",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "10",
+    "final_selection": "SELECT",
+    "name": "Henry Pearman",
+    "clean_name": "Henry Pearman",
+    "firm": "Eagle E-Types (Eagle GB Ltd)",
+    "clean_company": "Eagle E-Types",
+    "role": "Founder, Eagle E-Types",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "54",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "HNWI-adjacent (business owner + major private car collection)",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "HNWI-adjacent (business owner + major private car collection)",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type..."
+    ],
+    "source_urls": [
+      "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector"
+    ],
+    "notes": "Car: Ducati 916. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Henry Pearman",
+      "companyName": "Eagle E-Types",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Henry Pearman",
+          "companyName": "Eagle E-Types",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Henry Pearman",
+          "companyName": "Eagle E-Types",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Henry Pearman",
+    "organization": "Eagle E-Types",
+    "role": "Founder, Eagle E-Types",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "financial_metric": "HNWI-adjacent (business owner + major private car collection)",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector"
+    ],
+    "verified_metric_source_urls": [
+      "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type..."
+    ],
+    "notes": "Car: Ducati 916. entrant+driver",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "10",
+    "Final Selection": "SELECT",
+    "Name": "Henry Pearman",
+    "Clean Name": "Henry Pearman",
+    "Firm": "Eagle E-Types (Eagle GB Ltd)",
+    "Clean Company": "Eagle E-Types",
+    "Role": "Founder, Eagle E-Types",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "54",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "HNWI-adjacent (business owner + major private car collection)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-types-founder-and-car-collector",
+    "Notes": "Car: Ducati 916. entrant+driver",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Financial Scale Display": "HNWI-adjacent (business owner + major private car collection)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Metric Source URLs": "https://www.evo.co.uk/features/205937/my-life-cars-henry-pearman-eagle-e-type...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

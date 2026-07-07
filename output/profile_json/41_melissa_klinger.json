@@ -1,0 +1,148 @@
+{
+  "generated_for": "Melissa Klinger",
+  "generated_at": "2026-07-06T18:43:27.476552+00:00",
+  "source_fanout": {
+    "query_person_name": "Melissa Klinger",
+    "query_company_name": "DIG Ventures",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "41",
+    "final_selection": "SELECT",
+    "name": "Melissa Klinger",
+    "clean_name": "Melissa Klinger",
+    "firm": "DIG Ventures",
+    "clean_company": "DIG Ventures",
+    "role": "Co-founder & General Partner, DIG Ventures (early-stage B2B SaaS/cloud/AI VC); ex-MuleSoft early commercial hire",
+    "category": "Founder/Owner/Principal",
+    "events": "",
+    "attendance_probability": "Tier 4 - speculative",
+    "identity_match": "B",
+    "selection_score": "42",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "DIG Ventures closed its first institutional fund at $100M (2025) for pre-seed/seed European B2B SaaS & cloud infrastructure",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "DIG Ventures closed its first institutional fund at $100M (2025) for pre-seed/seed European B2B SaaS & cloud infrastructure",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund"
+    ],
+    "source_urls": [
+      "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+      "https://uk.linkedin.com/in/melissa-klinger",
+      "https://sifted.eu/articles/dig-ventures-vc-ai-tech-startup-saas",
+      "https://www.linkedin.com/company/dig-ventures/",
+      "https://dig.ventures/"
+    ],
+    "notes": "Co-founded DIG Ventures with Ross Mason.",
+    "research_gaps": "",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Melissa Klinger",
+      "companyName": "DIG Ventures",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Melissa Klinger",
+          "companyName": "DIG Ventures",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Melissa Klinger",
+          "companyName": "DIG Ventures",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Melissa Klinger",
+    "organization": "DIG Ventures",
+    "role": "Co-founder & General Partner, DIG Ventures (early-stage B2B SaaS/cloud/AI VC); ex-MuleSoft early commercial hire",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "",
+    "financial_metric": "DIG Ventures closed its first institutional fund at $100M (2025) for pre-seed/seed European B2B SaaS & cloud infrastructure",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+      "https://uk.linkedin.com/in/melissa-klinger",
+      "https://sifted.eu/articles/dig-ventures-vc-ai-tech-startup-saas",
+      "https://www.linkedin.com/company/dig-ventures/",
+      "https://dig.ventures/"
+    ],
+    "verified_metric_source_urls": [
+      "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund"
+    ],
+    "notes": "Co-founded DIG Ventures with Ross Mason.",
+    "research_gaps": "",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "41",
+    "Final Selection": "SELECT",
+    "Name": "Melissa Klinger",
+    "Clean Name": "Melissa Klinger",
+    "Firm": "DIG Ventures",
+    "Clean Company": "DIG Ventures",
+    "Role": "Co-founder & General Partner, DIG Ventures (early-stage B2B SaaS/cloud/AI VC); ex-MuleSoft early commercial hire",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "42",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "DIG Ventures closed its first institutional fund at $100M (2025) for pre-seed/seed European B2B SaaS & cloud infrastructure",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+    "Associated Org Match": "DIG Ventures",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "Ross Mason (MuleSoft founder)",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund | https://uk.linkedin.com/in/melissa-klinger | https://sifted.eu/articles/dig-ventures-vc-ai-tech-startup-saas | https://www.linkedin.com/company/dig-ventures/ | https://dig.ventures/",
+    "Notes": "Co-founded DIG Ventures with Ross Mason.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "100,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "100,000,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "DIG Ventures closed its first institutional fund at $100M (2025) for pre-seed/seed European B2B SaaS & cloud infrastructure",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "100000000",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "100000000",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://vestbee.com/insights/articles/dig-ventures-raises-100-m-fund",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

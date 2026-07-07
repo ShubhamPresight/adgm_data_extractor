@@ -1,0 +1,385 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Daniel Pinto"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "Mubadala-backed wealth-platform consolidation",
+        "UHNW and family-office advisory",
+        "Founder-led independent asset-management advocacy"
+      ],
+      "chairman_hook": "Congratulate him on taking a founder-built European wealth platform into a Mubadala-backed Corient international build-out; ask how Abu Dhabi can support EMEA family-office growth.",
+      "business_opportunity": "Position ADGM as Corient/Stanhope’s natural Abu Dhabi base for UHNW families seeking global governance, succession, investment access and cross-border structuring.",
+      "uae_abu_dhabi_bridge": "Direct bridge: Reuters-cited 2025 deal says Mubadala-backed Corient will acquire Stonehage Fleming and Stanhope Capital; Daniel Pinto becomes Partner and CEO of international business.",
+      "latest_or_historical_signal": "The useful signal is not his 2004 founding story; it is the 2025 Mubadala-backed consolidation turning Stanhope into part of a much larger international wealth platform.",
+      "research_gaps_that_matter": [
+        "Confirm whether Corient/Stanhope has or plans an ADGM-regulated presence; this determines whether the ask is licensing, introductions or ecosystem positioning.",
+        "Confirm Daniel Pinto’s current decision rights after deal close; this affects whether to pitch Abu Dhabi expansion directly or via Corient leadership.",
+        "Confirm no adverse media, litigation or register issues beyond sanctions no-match; no-match alone is not definitive clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Daniel Pinto",
+      "primary_role": "Founder, Chairman & CEO",
+      "organization": "Stanhope Capital / Corient",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: Stanhope Capital Group oversees >USD 40bn; combined)",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png\" alt=\"Daniel Pinto headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Founder-led wealth platform",
+      "quick_bio": "Founder of Stanhope Capital, built over two decades into a major independent wealth manager; now linked to Corient’s Mubadala-backed international expansion across EMEA.",
+      "purpose_of_meeting": "Open a practical ADGM conversation on family-office structuring, UHNW access and Abu Dhabi as Corient/Stanhope’s regional platform.",
+      "source_of_wealth": "Professional wealth-management entrepreneurship; no verified personal wealth estimate in provided evidence.",
+      "career_highlights": [
+        "Founded Stanhope Capital in 2004 -> founder-to-platform journey gives him authority on what sophisticated families need from a financial centre.",
+        "Reuters-cited 2025 deal: Mubadala-backed Corient to acquire Stanhope/Stonehage Fleming -> direct Abu Dhabi bridge and immediate conversation opener.",
+        "Founded IIMI and authored Capital Wars -> useful regulatory-policy interlocutor, not just a client-assets conversation."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi bridge evidenced through Mubadala-backed Corient acquisition, not through a confirmed ADGM presence.",
+        "Regional operating scope appears EMEA/international under Corient; confirm whether Middle East mandate includes Abu Dhabi build-out.",
+        "Nationality and residence not evidenced in provided sources; avoid nationality-based rapport."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: no motorsport asset evidenced -> use Yas only as hospitality access for UHNW principals, not as a core pitch.",
+        "Wealth & Family Offices: founder-built multi-family-office platform plus Mubadala-backed Corient deal -> ADGM can host regional family governance and cross-border structuring.",
+        "Luxury Tourism & Hospitality: Soparexo/Chateau Margaux directorship cited -> premium culture-and-capital programming can connect European collectors with Abu Dhabi family-office visits."
+      ],
+      "icebreakers": "Abu Dhabi angle: “Congratulations on the Mubadala-backed Corient combination -> connect this to an ADGM next step; Paddock angle: where can Abu Dhabi help international growth?” -> surface ADGM need; Policy angle: “Your IIMI work suggests you care about market design.” -> invite regulatory dialogue; Family-office angle: “What are sophisticated families asking from financial centres now?” -> position ADGM as answer",
+      "red_flags": "Sanctions noted as no match, not clearance; adverse media, litigation and current register status not fully evidenced in provided material.",
+      "footnote_1": "Reuters 2025 source cites Mubadala-backed Corient acquisition and Pinto’s international CEO role.",
+      "footnote_2": "Stanhope profile cites founder role, UBS/CVC background, IIMI and Capital Wars.",
+      "footnote_3": "AUM/client-assets are platform metrics only, not personal net worth."
+    },
+    "data_quality_flags": [
+      "Identity match marked B in source table; confirm selected Daniel Pinto before high-stakes engagement.",
+      "Attendance probability is Tier 4 - speculative; briefing should be used opportunistically.",
+      "No direct ADGM presence evidenced; Abu Dhabi bridge rests on Mubadala-backed Corient acquisition.",
+      "Verified client-asset figures describe Corient/acquired platforms, not Daniel Pinto’s personal wealth."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Daniel Pinto",
+    "generated_at": "2026-07-06T18:43:36.443650+00:00",
+    "source_fanout": {
+      "query_person_name": "Daniel Pinto",
+      "query_company_name": "Stanhope Capital",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "46",
+      "final_selection": "SELECT",
+      "name": "Daniel Pinto",
+      "clean_name": "Daniel Pinto",
+      "firm": "Stanhope Capital (Chairman/CEO/Founding Partner; group being combined into Corient/Stonehage Fleming)",
+      "clean_company": "Stanhope Capital",
+      "role": "Founder, Chairman & CEO, Stanhope Capital Group (founded 2004); Co-Founder S4S Ventures",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+      "verified_metric_type": "Client assets / family-office platform",
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/"
+      ],
+      "source_urls": [
+        "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+        "https://uk.linkedin.com/in/daniel-pinto-520b101a6",
+        "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+        "https://www.linkedin.com/company/stanhope-capital-llp/",
+        "https://www.stanhopecapital.com/"
+      ],
+      "notes": "Founded Stanhope Capital in 2004.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Verified / updated via web search",
+      "verification_notes": "Combined client assets for Corient + acquired firms, not personal AUM nor standalone Stanhope only."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Daniel Pinto",
+        "companyName": "Stanhope Capital",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Daniel Pinto",
+            "companyName": "Stanhope Capital",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Daniel Pinto",
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/daniel-pinto-520b101a6",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Stanhope Capital . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"2 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: Stanhope Capital (acquisition), Stanhope Capital . undefined (acquisition)\"},\"description\":null},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"3K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "null",
+        "city": "null",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "founder",
+          "type": "founder",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png",
+          "fullName": "Daniel Pinto",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"founder_classification\",\"label\":\"Finance Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Finance founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"serial-entrepreneur\",\"label\":\"Serial Entrepreneur\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Previously founded Stanhope Capital . undefined\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Whether the founder has previously started or co-founded other companies before the current venture.\"},{\"key\":\"number_exit\",\"label\":\"2 Exit\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Exits: Stanhope Capital (acquisition), Stanhope Capital . undefined (acquisition)\"},\"description\":null},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"3K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\",\"linkedinPermalink\":\"daniel-pinto-520b101a6\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/daniel-pinto-520b101a6\"}]",
+          "highlights": "[\"CEO of Corient EMEA with deep expertise in wealth management.\",\"22 years in startups, Worked during Exit.\",\"Founded and led Stanhope Capital as a major independent wealth manager.\",\"Founded the Independent Investment Management Initiative to influence financial regulation.\"]",
+          "pastExperience": "[{\"role\":\"Founder IIMI (formerly New City Initiative)\",\"name\":\"Independent Investment Management Initiative\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/independent_investment_management_initiative___undefined_logo_linkedinapi_png\",\"website_url\":\"http://www.theiimi.org\",\"startDate\":\"06/2010\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"5079909\",\"isCurrent\":false},{\"role\":\"Founder IIMI (formerly New City Initiative)\",\"name\":\"Independent Investment Management Initiative . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/independent_investment_management_initiative___undefined_logo_linkedinapi_png\",\"website_url\":\"https://theiimi.org\",\"startDate\":\"01/2010\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"5079909\",\"isCurrent\":false},{\"role\":\"Founder, Chairman & CEO\",\"name\":\"Stanhope Capital\",\"logo\":null,\"website_url\":\"http://www.stanhopecapital.com\",\"startDate\":\"06/2004\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"128668\",\"isCurrent\":false}]",
+          "education": "[{\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/harvardbusinessschool_logo_linkedinapi_png\",\"universityName\":\"Harvard Business School\",\"degree\":\"Master of Business Administration - MBA, null\",\"person_degree_level\":\"master\",\"startDate\":\"01/1993\",\"completionDate\":null,\"date\":\"01/1993\",\"schoolDomain\":\"https://hbs.edu\"},{\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/sciencespo_logo_linkedinapi_png\",\"universityName\":\"Sciences Po\",\"degree\":\"Master's degree, Economics and Finance\",\"person_degree_level\":\"master\",\"startDate\":\"01/1987\",\"completionDate\":null,\"date\":\"01/1987\",\"schoolDomain\":\"https://sciencespo.fr\"},{\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/universiteparisdauphine-psl_logo_linkedinapi_png\",\"universityName\":\"Université Paris Dauphine - PSL\",\"degree\":\"DESS, Finance\",\"person_degree_level\":null,\"startDate\":\"01/1989\",\"completionDate\":null,\"date\":\"01/1989\",\"schoolDomain\":\"https://psl.eu\"}]",
+          "shortBio": "Partner and CEO Corient EMEA, founder of Stanhope Capital, with extensive experience in investment management and corporate finance.",
+          "country": "null",
+          "countryCode": "null",
+          "city": "null",
+          "addressWithoutCountry": "null",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":\"22 Years\",\"row_number\":22},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":\"22 Years\",\"row_number\":22},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":8,\"row_number\":8},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"49 Months\",\"row_number\":49.379876796714576},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Stanhope Capital . undefined, Founder, Chairman & CEO\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Finance\",\"list_of_skills\":\"Investment management, corporate finance, wealth advisory, asset management\"},{\"label\":\"Leadership\",\"list_of_skills\":\"Executive management, strategic planning, business development\"},{\"label\":\"Policy\",\"list_of_skills\":\"Financial regulation, industry advocacy, think tank leadership\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":\"3 more\",\"list\":[\"**Independent Investment Management Initiative, Founder IIMI (formerly New City Initiative)** • (Jun 2010 - Present) • 16 Years 1 Month\",\"**Independent Investment Management Initiative . undefined, Founder IIMI (formerly New City Initiative)** • (Jan 2010 - Present) • 16 Years 6 Months\",\"**Stanhope Capital, Founder, Chairman & CEO** • (Jun 2004 - Present) • 22 Years 1 Month\",\"**Stanhope Capital . undefined, Founder, Chairman & CEO** • (Jan 2004 - Present) • 22 Years 6 Months\",\"**CVC backed venture capital firm, Chief Executive** • (Jun 2000 - Jun 2003) • 3 Years\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[\"**Harvard Business School, Master of Business Administration - MBA, null**\",\"**Université Paris Dauphine - PSL, DESS, Finance**\",\"**Sciences Po, Master's degree, Economics and Finance**\"]}",
+          "salaryEstimated": "{\"value\":18750,\"label\":\"$18,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 3033,
+          "yearOfBirth": "1971",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Daniel",
+          "surname": "Pinto",
+          "linkedinUrl": "https://www.linkedin.com/in/daniel-pinto-520b101a6",
+          "description": "Partner, CEO Corient EMEA",
+          "source": "person_research_api",
+          "key": "person_research_api_daniel_pinto",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Daniel Pinto",
+      "organization": "Stanhope Capital",
+      "role": "Founder, Chairman & CEO, Stanhope Capital Group (founded 2004); Co-Founder S4S Ventures",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/daniel-pinto-520b101a6_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/daniel-pinto-520b101a6",
+      "kruncher_full_name": "Daniel Pinto",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "founder",
+      "events": "",
+      "financial_metric": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Client assets / family-office platform",
+      "source_urls": [
+        "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+        "https://uk.linkedin.com/in/daniel-pinto-520b101a6",
+        "https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/",
+        "https://www.linkedin.com/company/stanhope-capital-llp/",
+        "https://www.stanhopecapital.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/"
+      ],
+      "notes": "Founded Stanhope Capital in 2004.",
+      "research_gaps": "",
+      "sanctions_pep": "no match",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "46",
+      "Final Selection": "SELECT",
+      "Name": "Daniel Pinto",
+      "Clean Name": "Daniel Pinto",
+      "Firm": "Stanhope Capital (Chairman/CEO/Founding Partner; group being combined into Corient/Stonehage Fleming)",
+      "Clean Company": "Stanhope Capital",
+      "Role": "Founder, Chairman & CEO, Stanhope Capital Group (founded 2004); Co-Founder S4S Ventures",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+      "Associated Org Match": "Stanhope Capital",
+      "Org Type": "wealth manager",
+      "Org Beneficial owner / principals": "Founder-led (Daniel Pinto); now branded Corient after FWM/Arche mergers",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal | https://uk.linkedin.com/in/daniel-pinto-520b101a6 | https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/ | https://www.linkedin.com/company/stanhope-capital-llp/ | https://www.stanhopecapital.com/",
+      "Notes": "Founded Stanhope Capital in 2004.",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "40,000,000,000",
+      "AUM Currency": "USD",
+      "AUM USD Approx": "40,000,000,000",
+      "Financial Scale Display": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+      "Verification Pass Status": "Verified / updated via web search",
+      "Verified Metric Type": "Client assets / family-office platform",
+      "Verified AUM / AUA Value": "2.14E+11",
+      "Verified AUM / AUA Currency": "USD",
+      "Verified AUM / AUA USD Approx": "2.14E+11",
+      "Verified Assets / Portfolio / Revenue Detail": "Reuters 2025: Mubadala-backed Corient to acquire Stonehage Fleming and Stanhope Capital in >$214bn client-asset deal; Daniel Pinto to be Partner and CEO of international business.",
+      "Verified Metric As-of Date": "2025 announced, expected close H1 2026",
+      "Verified Metric Source URLs": "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+      "Verification Notes": "Combined client assets for Corient + acquired firms, not personal AUM nor standalone Stanhope only."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Daniel Pinto\" \"Stanhope Capital\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Daniel Pinto\" \"Stanhope Capital\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Stanhope Capital\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Daniel Pinto\" \"Stanhope Capital\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Daniel Pinto (Financier) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Pinto_(financier)",
+        "snippet": "* Edit&action=edit \"Edit this page [e]\"). He is the founder of Stanhope Capital Group which he built over two decades into one of Europe's leading independent wealth management firms. After the acquisition of Stanhope Capital Group by US based Corient in 2026, Daniel Pinto became Partner and Chief Executive Officer of Corient for Europe, the Middle East and Africa, as well as a member of the group's board of directors. [edit&action=edit&section=1 \"Edit section: Early life and education\")]. [edit&action=edit&section=2 \"Edit section: Career\")]. [edit&action=edit&section=3 \"Edit section: Corient / Stanhope Capital Group\")]. As chairman and CEO of the group, he led the company and built it into one of Europe's largest independent wealth management and advisory groups. After joining forces with Corient in 2026, Pinto became Partner and Chief Executive Officer of Corient for Europe, the Middle East and Africa and sits on the group's board of directors. [edit&action=edit&section=4 \"Edit section: Early career\")]. [edit&action=edit&section=5 \"Edit section: Independent Investment Management Initiative (IIMI)\")]. [edit&action=edit&section=7 \"Edit section: Author\")].",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "[PDF] Daniel Pinto - S4Capital",
+        "url": "https://www.s4capital.com/data/production/2023-03/DP%20bio%2022.pdf?VersionId=JYg1kagMcEQS4dIJrGjtC8yDEqmyZ0Bh",
+        "snippet": "S4Capital plc / Directors / Q3 2022 Daniel Pinto Non-Executive Director Daniel Pinto is the Founder, Chairman and CEO of Stanhope Capital, the global investment management and advisory group overseeing approximately US$30 billion of client assets. He has considerable experience in asset management and merchant banking having advised prominent families, entrepreneurs, corporations and governments for over 25 years. Formerly Senior Banker at UBS Warburg in London and Paris concentrating on mergers and acquisitions, he was a member of the firm’s Executive Committee in France. He was also Chief Executive of a private equity fund backed by CVC Capital Partners. Daniel founded the New City Initiative, a think tank comprised of the leading independent UK and European investment management firms. He is the author of Capital Wars (Bloomsbury 2014), a book which won the prestigious Prix Turgot (Prix du Jury) and the HEC/Manpower Foundation prize. Other current appointments: • Director of Soparexo (Holding of Chateau Margaux) • Director of the Independent Investment Management Initiative (IIMI).",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Daniel Pinto - Stanhope Capital",
+        "url": "https://www.stanhopecapital.com/team/daniel-pinto",
+        "snippet": "## Daniel Pinto. Chairman of the Board, Chief Executive, Founding Partner. Daniel Pinto is Chairman of the Board, Chief Executive and Founding Partner of Stanhope Capital. Daniel has considerable experience in investment management and merchant banking having advised prominent families, entrepreneurs, corporations, and governments for over 25 years. Prior to founding Stanhope Capital in 2004, he was a Senior Banker at UBS Warburg in London and Paris concentrating on mergers and acquisitions, and a member of the firm’s executive committee in France. He was also Chief Executive of a private equity fund backed by CVC Capital Partners. He is the author of *Le Choc des capitalismes*, first published in France by Odile Jacob in February 2013 and won the Turgot prize for Economic Book of the Year as well as the HEC/Manpower prize. The English version *Capital Wars* – *the New East West Challenge for Entrepreneurial Leadership and Economic Success* was published by Bloomsbury in the UK in January 2014.",
+        "intent": "capital_adgm_bridge"
+      },
+      {
+        "title": "Stanhope filters out the noise to take long-term approach",
+        "url": "https://www.pwmnet.com/content/07b320b8-f332-54fc-b0e9-4d19b35f474d",
+        "snippet": "Daniel Pinto, founding partner of the Stanhope Capital multi-family office, managing $33bn, is a long-term player. His firm's assets have",
+        "intent": "capital_adgm_bridge"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Daniel Pinto (Financier) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Pinto_(financier)",
+        "intent": "direct_abu_dhabi_link",
+        "text": "* Edit&action=edit \"Edit this page [e]\"). He is the founder of Stanhope Capital Group which he built over two decades into one of Europe's leading independent wealth management firms. After the acquisition of Stanhope Capital Group by US based Corient in 2026, Daniel Pinto became Partner and Chief Executive Officer of Corient for Europe, the Middle East and Africa, as well as a member of the group's board of directors. [edit&action=edit&section=1 \"Edit section: Early life and education\")]. [edit&action=edit&section=2 \"Edit section: Career\")]. [edit&action=edit&section=3 \"Edit section: Corient / Stanhope Capital Group\")]. As chairman and CEO of the group, he led the company and built it into one of Europe's largest independent wealth management and advisory groups. After joining forces with Corient in 2026, Pinto became Partner and Chief Executive Officer of Corient for Europe, the Middle East and Africa and sits on the group's board of directors. [edit&action=edit&section=4 \"Edit section: Early career\")]. [edit&action=edit&section=5 \"Edit section: Independent Investment Management Initiative (IIMI)\")]. [edit&action=edit&section=7 \"Edit section: Author\")]."
+      },
+      {
+        "title": "[PDF] Daniel Pinto - S4Capital",
+        "url": "https://www.s4capital.com/data/production/2023-03/DP%20bio%2022.pdf?VersionId=JYg1kagMcEQS4dIJrGjtC8yDEqmyZ0Bh",
+        "intent": "direct_abu_dhabi_link",
+        "text": "S4Capital plc / Directors / Q3 2022 Daniel Pinto Non-Executive Director Daniel Pinto is the Founder, Chairman and CEO of Stanhope Capital, the global investment management and advisory group overseeing approximately US$30 billion of client assets. He has considerable experience in asset management and merchant banking having advised prominent families, entrepreneurs, corporations and governments for over 25 years. Formerly Senior Banker at UBS Warburg in London and Paris concentrating on mergers and acquisitions, he was a member of the firm’s Executive Committee in France. He was also Chief Executive of a private equity fund backed by CVC Capital Partners. Daniel founded the New City Initiative, a think tank comprised of the leading independent UK and European investment management firms. He is the author of Capital Wars (Bloomsbury 2014), a book which won the prestigious Prix Turgot (Prix du Jury) and the HEC/Manpower Foundation prize. Other current appointments: • Director of Soparexo (Holding of Chateau Margaux) • Director of the Independent Investment Management Initiative (IIMI)."
+      },
+      {
+        "title": "Daniel Pinto - Stanhope Capital",
+        "url": "https://www.stanhopecapital.com/team/daniel-pinto",
+        "intent": "capital_adgm_bridge",
+        "text": "## Daniel Pinto. Chairman of the Board, Chief Executive, Founding Partner. Daniel Pinto is Chairman of the Board, Chief Executive and Founding Partner of Stanhope Capital. Daniel has considerable experience in investment management and merchant banking having advised prominent families, entrepreneurs, corporations, and governments for over 25 years. Prior to founding Stanhope Capital in 2004, he was a Senior Banker at UBS Warburg in London and Paris concentrating on mergers and acquisitions, and a member of the firm’s executive committee in France. He was also Chief Executive of a private equity fund backed by CVC Capital Partners. He is the author of *Le Choc des capitalismes*, first published in France by Odile Jacob in February 2013 and won the Turgot prize for Economic Book of the Year as well as the HEC/Manpower prize. The English version *Capital Wars* – *the New East West Challenge for Entrepreneurial Leadership and Economic Success* was published by Bloomsbury in the UK in January 2014."
+      },
+      {
+        "title": "Stanhope filters out the noise to take long-term approach",
+        "url": "https://www.pwmnet.com/content/07b320b8-f332-54fc-b0e9-4d19b35f474d",
+        "intent": "capital_adgm_bridge",
+        "text": "Daniel Pinto, founding partner of the Stanhope Capital multi-family office, managing $33bn, is a long-term player. His firm's assets have"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "46",
+    "Final Selection": "SELECT",
+    "Name": "Daniel Pinto",
+    "Clean Name": "Daniel Pinto",
+    "Firm": "Stanhope Capital (Chairman/CEO/Founding Partner; group being combined into Corient/Stonehage Fleming)",
+    "Clean Company": "Stanhope Capital",
+    "Role": "Founder, Chairman & CEO, Stanhope Capital Group (founded 2004); Co-Founder S4S Ventures",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+    "Associated Org Match": "Stanhope Capital",
+    "Org Type": "wealth manager",
+    "Org Beneficial owner / principals": "Founder-led (Daniel Pinto); now branded Corient after FWM/Arche mergers",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal | https://uk.linkedin.com/in/daniel-pinto-520b101a6 | https://www.jerseyfinance.com/news/corient-announces-global-expansion-through-addition-of-stonehage-fleming/ | https://www.linkedin.com/company/stanhope-capital-llp/ | https://www.stanhopecapital.com/",
+    "Notes": "Founded Stanhope Capital in 2004.",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "40,000,000,000",
+    "AUM Currency": "USD",
+    "AUM USD Approx": "40,000,000,000",
+    "Financial Scale Display": "Stanhope Capital Group oversees >USD 40bn; combined Corient/Stonehage Fleming entity to manage ~$430bn AUM",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.citywealthmag.com/news/daniel-pinto-stanhope-capital-corient-deal",
+    "Verification Pass Status": "Verified / updated via web search",
+    "Verified Metric Type": "Client assets / family-office platform",
+    "Verified AUM / AUA Value": "2.14E+11",
+    "Verified AUM / AUA Currency": "USD",
+    "Verified AUM / AUA USD Approx": "2.14E+11",
+    "Verified Assets / Portfolio / Revenue Detail": "Reuters 2025: Mubadala-backed Corient to acquire Stonehage Fleming and Stanhope Capital in >$214bn client-asset deal; Daniel Pinto to be Partner and CEO of international business.",
+    "Verified Metric As-of Date": "2025 announced, expected close H1 2026",
+    "Verified Metric Source URLs": "https://www.reuters.com/legal/transactional/mubadala-backed-corient-acquire-two-european-wealth-managers-214-billion-asset-2025-09-02/",
+    "Verification Notes": "Combined client assets for Corient + acquired firms, not personal AUM nor standalone Stanhope only."
+  }
+}

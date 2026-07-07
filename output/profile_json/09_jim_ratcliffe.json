@@ -1,0 +1,144 @@
+{
+  "generated_for": "Jim Ratcliffe",
+  "generated_at": "2026-07-06T18:41:54.112691+00:00",
+  "source_fanout": {
+    "query_person_name": "Jim Ratcliffe",
+    "query_company_name": "INEOS Group",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "9",
+    "final_selection": "SELECT",
+    "name": "Sir Jim Ratcliffe",
+    "clean_name": "Jim Ratcliffe",
+    "firm": "INEOS Group (chairman/CEO); INEOS Automotive",
+    "clean_company": "INEOS Group",
+    "role": "Chairman & CEO, INEOS; co-owner Manchester United",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood Festival of Speed 2021, Goodwood FoS 2021, Goodwood FoS 2023",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "56",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "£17.05 billion",
+    "financial_basis": "Net worth / wealth proxy from input",
+    "financial_source": "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "financial_scale_display": "£17.05 billion",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_source_urls": [
+      "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html"
+    ],
+    "source_urls": [
+      "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+      "https://www.linkedin.com/company/ineos",
+      "https://www.ineos.com"
+    ],
+    "notes": "Founder of INEOS; reputed family-office principal.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "Jim Ratcliffe",
+      "companyName": "INEOS Group",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Jim Ratcliffe",
+          "companyName": "INEOS Group",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "Jim Ratcliffe",
+          "companyName": "INEOS Group",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "Jim Ratcliffe",
+    "organization": "INEOS Group",
+    "role": "Chairman & CEO, INEOS; co-owner Manchester United",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood Festival of Speed 2021, Goodwood FoS 2021, Goodwood FoS 2023",
+    "financial_metric": "£17.05 billion",
+    "financial_metric_type": "Net Worth / Wealth Proxy",
+    "verified_metric_type": "Net Worth / Wealth Proxy",
+    "source_urls": [
+      "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+      "https://www.linkedin.com/company/ineos",
+      "https://www.ineos.com"
+    ],
+    "verified_metric_source_urls": [
+      "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html"
+    ],
+    "notes": "Founder of INEOS; reputed family-office principal.",
+    "research_gaps": "LinkedIn missing",
+    "sanctions_pep": "no match",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "9",
+    "Final Selection": "SELECT",
+    "Name": "Sir Jim Ratcliffe",
+    "Clean Name": "Jim Ratcliffe",
+    "Firm": "INEOS Group (chairman/CEO); INEOS Automotive",
+    "Clean Company": "INEOS Group",
+    "Role": "Chairman & CEO, INEOS; co-owner Manchester United",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood Festival of Speed 2021, Goodwood FoS 2021, Goodwood FoS 2023",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "27",
+    "Selection Score": "56",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£17.05 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+    "Associated Org Match": "INEOS (Sir Jim Ratcliffe)",
+    "Org Type": "holding",
+    "Org Beneficial owner / principals": "Sir Jim Ratcliffe (majority)",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "23",
+    "Source URLs": "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html | https://www.linkedin.com/company/ineos | https://www.ineos.com",
+    "Notes": "Founder of INEOS; reputed family-office principal.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "17,050,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "21,653,500,000",
+    "Financial Scale Display": "£17.05 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "17050000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "21653500000",
+    "Verified Metric Source URLs": "https://finance.yahoo.com/news/sir-jim-ratcliffe-sees-net-101644418.html",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

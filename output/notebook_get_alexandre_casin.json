@@ -1,0 +1,219 @@
+{
+  "id": "476f435b7ed7491fbed548d0744fa53c",
+  "entity": {
+    "name": "Alexandre CASIN",
+    "input_name": "Alexandre Casin",
+    "type": "person",
+    "summary": "Alexandre Casin appears in Companies House officer search results with records matching birth month/year June 1973 and UK address snippets; supplied evidence does not identify the associated companies or roles.",
+    "date_of_birth": {
+      "month": 6,
+      "year": 1973
+    },
+    "known_roles": [
+      {
+        "name_on_record": "Alexandre CASIN",
+        "appointment_count": 1,
+        "address_snippet": "2 Catherine Place, London, United Kingdom, SW1E 6HF"
+      },
+      {
+        "name_on_record": "Alexandre Matthieu Valdemar CASIN",
+        "appointment_count": 3,
+        "address_snippet": "Flat 55 Wetherby Mansions, Earl's Court Square, London, England, SW5 9BH"
+      }
+    ],
+    "affiliated_companies": [
+      "Alexandre CASIN",
+      "Alexandre Matthieu Valdemar CASIN"
+    ],
+    "geography": [
+      {
+        "location": "London, United Kingdom"
+      },
+      {
+        "location": "London, England"
+      }
+    ],
+    "companies_house_officer_matches": [
+      {
+        "title": "Alexandre CASIN",
+        "description": "Total number of appointments 1 - Born June 1973",
+        "address_snippet": "2 Catherine Place, London, United Kingdom, SW1E 6HF",
+        "appointment_count": 1,
+        "date_of_birth": {
+          "month": 6,
+          "year": 1973
+        },
+        "links": {
+          "self": "/officers/2_vdNnATdp-kw84RmKgLF9zPjYo/appointments"
+        }
+      },
+      {
+        "title": "Alexandre Matthieu Valdemar CASIN",
+        "description": "Total number of appointments 3 - Born June 1973",
+        "address_snippet": "Flat 55 Wetherby Mansions, Earl's Court Square, London, England, SW5 9BH",
+        "appointment_count": 3,
+        "date_of_birth": {
+          "month": 6,
+          "year": 1973
+        },
+        "links": {
+          "self": "/officers/Id0iIs9El-r0G_kuCQtVYO_qhco/appointments"
+        }
+      }
+    ],
+    "overall_confidence": 0.44
+  },
+  "profile": {
+    "name": "Alexandre Casin",
+    "type": "person",
+    "headline": "Alexandre Casin appears in Companies House officer search results with records matching birth month/year June 1973 and UK address snippets; supplied evidence does not identify the associated companies or roles.",
+    "profile_background": "{\"name\": \"Alexandre Casin\", \"alternate_name\": \"Alexandre Matthieu Valdemar Casin\", \"date_of_birth\": {\"month\": 6, \"year\": 1973}, \"summary\": \"Companies House officer search evidence shows two officer-result entries: one for 'Alexandre CASIN' with 1 appointment and one for 'Alexandre Matthieu Valdemar CASIN' with 3 appointments. No further biographical background is supplied.\"}",
+    "company_profile": null,
+    "known_roles": [
+      "{\"source\": \"Companies House officer search\", \"name_on_record\": \"Alexandre CASIN\", \"appointment_count\": 1, \"address_snippet\": \"2 Catherine Place, London, United Kingdom, SW1E 6HF\", \"role_details\": null}",
+      "{\"source\": \"Companies House officer search\", \"name_on_record\": \"Alexandre Matthieu Valdemar CASIN\", \"appointment_count\": 3, \"address_snippet\": \"Flat 55 Wetherby Mansions, Earl's Court Square, London, England, SW5 9BH\", \"role_details\": null}"
+    ],
+    "aum": null,
+    "investments": [],
+    "key_entities": [
+      "Alexandre CASIN",
+      "Alexandre Matthieu Valdemar CASIN"
+    ],
+    "geography": [
+      "{\"location\": \"London, United Kingdom\", \"evidence\": \"Address snippet on Companies House officer record: 2 Catherine Place, London, United Kingdom, SW1E 6HF.\"}",
+      "{\"location\": \"London, England\", \"evidence\": \"Address snippet on Companies House officer record: Flat 55 Wetherby Mansions, Earl's Court Square, London, England, SW5 9BH.\"}"
+    ],
+    "kyc_checks": [
+      "companies_house: {'status': 'Officer search results found', 'findings': ['Record for Alexandre CASIN: 1 appointment, born June 1973.', 'Record for Alexandre Matthieu Valdemar CASIN: 3 appointments, born June 1973.']}"
+    ],
+    "meeting_angles": [
+      "Clarify whether the two Companies House officer records refer to the same individual.",
+      "Ask which companies are linked to the 1 and 3 recorded appointments and what the current roles are.",
+      "Confirm preferred legal name and current business address for KYC and onboarding."
+    ],
+    "openers": [
+      "I saw Companies House records under both 'Alexandre CASIN' and 'Alexandre Matthieu Valdemar CASIN' with a June 1973 birth date—should we treat these as the same profile?",
+      "Could you walk me through the companies behind your recorded Companies House appointments?",
+      "Which of your current roles or entities is most relevant to our discussion today?"
+    ],
+    "risks_or_gaps": [
+      "No company names, appointment dates, resignation statuses, or officer role titles were supplied.",
+      "No AUM, investment history, net worth, or commercial track record evidence was supplied.",
+      "No sanctions, PEP, adverse media, litigation, bankruptcy, or insolvency checks were supplied.",
+      "Potential duplicate or name-variant Companies House officer records require confirmation."
+    ],
+    "companies_house": [],
+    "companies_house_officers": [
+      {
+        "title": "Alexandre CASIN",
+        "description": "Total number of appointments 1 - Born June 1973",
+        "address_snippet": "2 Catherine Place, London, United Kingdom, SW1E 6HF",
+        "appointment_count": 1,
+        "date_of_birth": {
+          "month": 6,
+          "year": 1973
+        },
+        "links": {
+          "self": "/officers/2_vdNnATdp-kw84RmKgLF9zPjYo/appointments"
+        }
+      },
+      {
+        "title": "Alexandre Matthieu Valdemar CASIN",
+        "description": "Total number of appointments 3 - Born June 1973",
+        "address_snippet": "Flat 55 Wetherby Mansions, Earl's Court Square, London, England, SW5 9BH",
+        "appointment_count": 3,
+        "date_of_birth": {
+          "month": 6,
+          "year": 1973
+        },
+        "links": {
+          "self": "/officers/Id0iIs9El-r0G_kuCQtVYO_qhco/appointments"
+        }
+      }
+    ],
+    "wikidata": [],
+    "kruncher": null,
+    "kruncher_projects": null
+  },
+  "confidence": {
+    "name": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "type": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "headline": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "profile_background": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "company_profile": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "known_roles": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "aum": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "investments": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "key_entities": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "geography": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "kyc_checks": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "meeting_angles": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "openers": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "risks_or_gaps": {
+      "score": 0.62,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "companies_house": {
+      "score": 0.0,
+      "reason": "Not searched for person subjects."
+    },
+    "companies_house_officers": {
+      "score": 0.78,
+      "reason": "Direct Companies House officer search match."
+    },
+    "wikidata": {
+      "score": 0.0,
+      "reason": "No Wikidata entity match available."
+    },
+    "kruncher": {
+      "score": 0.0,
+      "reason": "No Kruncher research result available."
+    },
+    "kruncher_projects": {
+      "score": 0.0,
+      "reason": "No Kruncher project search result available."
+    }
+  },
+  "overall_confidence": 0.44,
+  "sources": [],
+  "warnings": []
+}

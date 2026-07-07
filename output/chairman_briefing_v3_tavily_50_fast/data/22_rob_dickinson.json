@@ -1,0 +1,311 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Rob Dickinson"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Founder-led luxury automotive craftsmanship",
+        "Goodwood 2026 visibility",
+        "Yas/Abu Dhabi collector activation gap"
+      ],
+      "chairman_hook": "Congratulate Dickinson on Singer’s Goodwood FoS 2026 Central Feature; ask what would make an Abu Dhabi/Yas collector showcase feel authentic rather than promotional.",
+      "business_opportunity": "Use Goodwood momentum to test a Yas-week Singer showcase, with ADGM facilitating family-office introductions, collectible-mobility structures, IP/licensing discussion and regional patronage if Singer wants GCC expansion.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi link is evidenced in the supplied search; strongest bridge is Goodwood’s event model applied to Yas/Abu Dhabi luxury-mobility tourism.",
+      "latest_or_historical_signal": "Singer is noted as Goodwood FoS 2026 Central Feature, with Dickinson quoted and attendance near-certain; this is the strongest timely meeting opener.",
+      "research_gaps_that_matter": [
+        "Confirm any Singer customer, dealer, investor or event activity in UAE before using a regional-relationship angle.",
+        "Confirm Goodwood 2026 final entry/attendance details before framing him as fully locked in.",
+        "Confirm corporate ownership/investor structure if ADGM capital or licensing conversation becomes substantive.",
+        "No verified personal net-worth estimate; avoid wealth framing."
+      ]
+    },
+    "bio_information": {
+      "name": "Rob Dickinson",
+      "primary_role": "Founder & Executive Chairman",
+      "organization": "Singer Vehicle Design",
+      "nationality": null,
+      "net_worth_label": "USD 15-60m",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png\" alt=\"Rob Dickinson headshot\" />",
+      "net_worth_phrase": "estimated wealth range USD 15-60m",
+      "meeting_reason": "Tier A Goodwood FoS 2026 priority; Singer is noted as",
+      "quick_bio": "Founder/Executive Chairman and creative lead of Singer Vehicle Design, known for reimagined Porsche 911 restorations; former Catherine Wheel singer who converted cult creative credibility into a high-end automotive design business.",
+      "purpose_of_meeting": "Use Goodwood 2026 momentum to test Abu Dhabi/Yas collector activation and whether Singer wants UAE family-office, licensing or showcase introductions.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Founded Singer in 2009 after a music career; the second-act narrative is distinctive and opens a warmer conversation than valuation or ownership.",
+        "Singer reimagines client Porsche 911s through restoration/modification; this is a tangible bridge to Abu Dhabi collectors, design tourism and Yas-week programming.",
+        "Goodwood FoS 2026 Central Feature with Dickinson quoted in announcement; Chairman can congratulate him and ask what an authentic Middle East analogue needs."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE touchpoint evidenced in supplied search; confirm before implying prior regional relationship.",
+        "Los Angeles-based profile; useful bridge is collector-car culture travelling between Goodwood, Yas and GCC luxury circuits.",
+        "Former Catherine Wheel frontman; creative second-act story gives Chairman a non-transactional opening."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Singer’s Porsche 911 restorations and Goodwood 2026 feature -> create a Yas-week concours/design showcase around craftsmanship, heritage and performance.",
+        "Wealth & Family Offices: founder-led luxury automotive brand with investors; personal wealth undisclosed -> convene ADGM family offices around collectible mobility/IP rather than net-worth pitch.",
+        "Luxury Tourism & Hospitality: Goodwood-style Central Feature storytelling -> replicate as Abu Dhabi luxury visitor programming around Yas, collectors and design-led hospitality."
+      ],
+      "icebreakers": "Yas angle: “Goodwood is giving Singer the Central Feature in 2026 -> connect this to an ADGM next step; Paddock angle: what would make Yas feel authentic for your collectors?” -> test Abu Dhabi activation; Paddock angle: “Singer has made the 911 a design language, not just a restoration.” -> connect to mobility heritage; Second-act angle: “From Catherine Wheel to Singer, you have built two cult audiences.” -> ask how creative communities scale without losing soul",
+      "red_flags": "No sanctions/PEP result provided; adverse media, litigation and corporate-register status not evidenced in input - confirm before reputational reliance.",
+      "footnote_1": "CSV identifies Founder & Executive Chairman; Kruncher lists current Creative Director role.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Web search supplied no direct Abu Dhabi/UAE evidence; only general public biography surfaced."
+    },
+    "data_quality_flags": [
+      "Kruncher profile includes yearOfBirth 1986, inconsistent with 1990s Catherine Wheel career; not used.",
+      "Direct Abu Dhabi/UAE links are not evidenced; bridge is a proposed Goodwood-to-Yas event model.",
+      "Financial metric/net worth not found in workbook or supplied sources; do not imply personal wealth.",
+      "Nationality is not used because supplied evidence provides location, not explicit nationality.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Rob Dickinson",
+    "generated_at": "2026-07-06T18:42:33.458956+00:00",
+    "source_fanout": {
+      "query_person_name": "Rob Dickinson",
+      "query_company_name": "Singer Vehicle Design",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "22",
+      "final_selection": "SELECT",
+      "name": "Rob Dickinson",
+      "clean_name": "Rob Dickinson",
+      "firm": "Singer Vehicle Design",
+      "clean_company": "Singer Vehicle Design",
+      "role": "Founder & Executive Chairman, Singer Vehicle Design",
+      "category": "Founder/Owner/Principal",
+      "events": "2026, Goodwood FoS 2026",
+      "attendance_probability": "Tier 1 - confirmed / near-certain",
+      "identity_match": "A",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [
+        "https://www.linkedin.com/company/singer-vehicle-design",
+        "https://www.singervehicledesign.com"
+      ],
+      "notes": "Car: Porsche 911 Reimagined by Singer. Founder/Executive Chairman/Creative Director of Singer, 2026 Central Feature marque; quoted in Goodwood announcement; confirmed via GRR Central Feature 2026 preview; full entry list pending",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Rob Dickinson",
+        "companyName": "Singer Vehicle Design",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Rob Dickinson",
+            "companyName": "Singer Vehicle Design",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "kruncherEntityPersonId": "5b7f394d-a65b-4c40-8d0f-8b8f1e9bad07",
+        "fullName": "Rob Dickinson",
+        "roleInCompany": "Creative Director",
+        "employeeType": "employee",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png",
+        "linkedinUrl": "https://www.linkedin.com/in/rob-dickinson-64b8bb1a",
+        "tags": "[{\"key\":\"years_same_industry\",\"label\":\"18 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 3 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"18 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"1K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "United States",
+        "city": "Los Angeles",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": "5b7f394d-a65b-4c40-8d0f-8b8f1e9bad07",
+          "employeeType": "employee",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png",
+          "fullName": "Rob Dickinson",
+          "roleInCompany": "Creative Director",
+          "tags": "[{\"key\":\"years_same_industry\",\"label\":\"18 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 3 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"18 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"1K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\",\"linkedinPermalink\":\"rob-dickinson-64b8bb1a\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/rob-dickinson-64b8bb1a\"}]",
+          "highlights": "[\"Creative Director specializing in product design and brand development.\",\"Led creative direction for high-end automotive design at Singer Vehicle Design.\",\"Professional background in music and band performance.\"]",
+          "pastExperience": "[{\"role\":\"Creative Director\",\"name\":\"Singer Vehicle Design\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/singer_vehicle_design_logo_linkedinapi_png\",\"website_url\":\"https://singervehicledesign.com\",\"startDate\":\"06/2008\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"18284799\",\"isCurrent\":true},{\"role\":\"Singer\",\"name\":\"Singer Vehicle Design\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/singer_vehicle_design_logo_linkedinapi_png\",\"website_url\":\"https://singervehicledesign.com\",\"startDate\":\"06/2008\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"18284799\",\"isCurrent\":false}]",
+          "education": "[{\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/coventryuniversity_logo_linkedinapi_png\",\"universityName\":\"Coventry University\",\"degree\":\"null, null\",\"person_degree_level\":null,\"startDate\":null,\"completionDate\":null,\"date\":\"\",\"schoolDomain\":null}]",
+          "shortBio": "Creative Director at Singer Vehicle Design with expertise in product design, brand development, and strategic planning.",
+          "country": "United States",
+          "countryCode": "US",
+          "city": "Los Angeles",
+          "addressWithoutCountry": "Los Angeles",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"18 Years\",\"row_number\":18,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"18 Years 1 Month\",\"row_number\":217,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"18 Years\",\"row_number\":18,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":1,\"row_number\":1},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"217 Months\",\"row_number\":217.1006160164271},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Singer Vehicle Design, Creative Director\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Design\",\"list_of_skills\":\"Product Design, Graphic Design, Creative Direction, Web Design\"},{\"label\":\"Marketing\",\"list_of_skills\":\"Social Media Marketing, Brand Development, Advertising, Marketing Strategy\"},{\"label\":\"Business\",\"list_of_skills\":\"Strategic Planning, New Business Development, Negotiation, Management\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**Singer Vehicle Design, Singer** • (Jun 2008 - Present) • 18 Years 1 Month\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[\"**Coventry University, null, null**\"]}",
+          "salaryEstimated": "{\"value\":15416,\"label\":\"$15,400 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 1260,
+          "yearOfBirth": "1986",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Rob",
+          "surname": "Dickinson",
+          "linkedinUrl": "https://www.linkedin.com/in/rob-dickinson-64b8bb1a",
+          "description": "Singer at Singer Vehicle Design",
+          "source": "person_research_api",
+          "key": "person_research_api_rob_dickinson",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "{\"role\":\"Creative Director\",\"name\":\"Singer Vehicle Design\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/singer_vehicle_design_logo_linkedinapi_png\",\"website_url\":\"https://singervehicledesign.com\",\"startDate\":\"06/2008\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":\"18284799\"}"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Rob Dickinson",
+      "organization": "Singer Vehicle Design",
+      "role": "Creative Director",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/rob-dickinson-64b8bb1a_logo_coresignal_png",
+      "linkedin_url": "https://www.linkedin.com/in/rob-dickinson-64b8bb1a",
+      "kruncher_full_name": "Rob Dickinson",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "employee",
+      "events": "2026, Goodwood FoS 2026",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [
+        "https://www.linkedin.com/company/singer-vehicle-design",
+        "https://www.singervehicledesign.com"
+      ],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Porsche 911 Reimagined by Singer. Founder/Executive Chairman/Creative Director of Singer, 2026 Central Feature marque; quoted in Goodwood announcement; confirmed via GRR Central Feature 2026 preview; full entry list pending",
+      "research_gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "22",
+      "Final Selection": "SELECT",
+      "Name": "Rob Dickinson",
+      "Clean Name": "Rob Dickinson",
+      "Firm": "Singer Vehicle Design",
+      "Clean Company": "Singer Vehicle Design",
+      "Role": "Founder & Executive Chairman, Singer Vehicle Design",
+      "Category": "Founder/Owner/Principal",
+      "Events": "2026, Goodwood FoS 2026",
+      "Attendance probability": "Tier 1 - confirmed / near-certain",
+      "Identity match": "A",
+      "Base Score": "19",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Associated Org Match": "Singer Vehicle Design",
+      "Org Type": "dealer/broker",
+      "Org Beneficial owner / principals": "Rob Dickinson (Founder) and investors",
+      "Goodwood Evidence #": "6",
+      "Source URLs": "https://www.linkedin.com/company/singer-vehicle-design | https://www.singervehicledesign.com",
+      "Notes": "Car: Porsche 911 Reimagined by Singer. Founder/Executive Chairman/Creative Director of Singer, 2026 Central Feature marque; quoted in Goodwood announcement; confirmed via GRR Central Feature 2026 preview; full entry list pending",
+      "Research Gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Rob Dickinson\" \"Singer Vehicle Design\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Rob Dickinson\" \"Singer Vehicle Design\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Singer Vehicle Design\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rob Dickinson - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rob_Dickinson",
+        "snippet": "# Rob Dickinson. He came to prominence as the singer for English alternative rock group Catherine Wheel \"Catherine Wheel (band)\"), active 1990 to 2000. He is now a solo artist and in 2009 founded Singer Vehicle Design, which performs restoration and modification of client vehicles. While a member of Catherine Wheel from 1990 to 2000, Dickinson co-wrote and sang lead vocals on several hit singles. Dickinson contributed vocals to two tracks on*Life Begins Again*, a 2005 album by The Jimmy Chamberlin Complex. The album includes tracks written by Dickinson while a member of Catherine Wheel, as well as newer material. On 10 June 2008, *Fresh Wine for the Horses* was re-released by Universal/Fontana with the new song \"The End of the World\" and a bonus disc, \"Nude\", which features Dickinson's re-workings of six Catherine Wheel songs including \"Black Metallic\" and \"Crank\". Rob Dickinson (on the right) with a 911 restored by Singer Vehicle Design.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Rob Dickinson - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rob_Dickinson",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Rob Dickinson. He came to prominence as the singer for English alternative rock group Catherine Wheel \"Catherine Wheel (band)\"), active 1990 to 2000. He is now a solo artist and in 2009 founded Singer Vehicle Design, which performs restoration and modification of client vehicles. While a member of Catherine Wheel from 1990 to 2000, Dickinson co-wrote and sang lead vocals on several hit singles. Dickinson contributed vocals to two tracks on*Life Begins Again*, a 2005 album by The Jimmy Chamberlin Complex. The album includes tracks written by Dickinson while a member of Catherine Wheel, as well as newer material. On 10 June 2008, *Fresh Wine for the Horses* was re-released by Universal/Fontana with the new song \"The End of the World\" and a bonus disc, \"Nude\", which features Dickinson's re-workings of six Catherine Wheel songs including \"Black Metallic\" and \"Crank\". Rob Dickinson (on the right) with a 911 restored by Singer Vehicle Design."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "22",
+    "Final Selection": "SELECT",
+    "Name": "Rob Dickinson",
+    "Clean Name": "Rob Dickinson",
+    "Firm": "Singer Vehicle Design",
+    "Clean Company": "Singer Vehicle Design",
+    "Role": "Founder & Executive Chairman, Singer Vehicle Design",
+    "Category": "Founder/Owner/Principal",
+    "Events": "2026, Goodwood FoS 2026",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "19",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Associated Org Match": "Singer Vehicle Design",
+    "Org Type": "dealer/broker",
+    "Org Beneficial owner / principals": "Rob Dickinson (Founder) and investors",
+    "Goodwood Evidence #": "6",
+    "Source URLs": "https://www.linkedin.com/company/singer-vehicle-design | https://www.singervehicledesign.com",
+    "Notes": "Car: Porsche 911 Reimagined by Singer. Founder/Executive Chairman/Creative Director of Singer, 2026 Central Feature marque; quoted in Goodwood announcement; confirmed via GRR Central Feature 2026 preview; full entry list pending",
+    "Research Gaps": "LinkedIn missing; AUM/net worth not found; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

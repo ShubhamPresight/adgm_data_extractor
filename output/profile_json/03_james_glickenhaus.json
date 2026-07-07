@@ -1,0 +1,134 @@
+{
+  "generated_for": "James Glickenhaus",
+  "generated_at": "2026-07-06T18:41:22.136981+00:00",
+  "source_fanout": {
+    "query_person_name": "James Glickenhaus",
+    "query_company_name": "Scuderia Cameron Glickenhaus",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "3",
+    "final_selection": "SELECT",
+    "name": "James Glickenhaus",
+    "clean_name": "James Glickenhaus",
+    "firm": "Scuderia Cameron Glickenhaus (SCG)",
+    "clean_company": "Scuderia Cameron Glickenhaus",
+    "role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "66",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "financial_basis": "AUM / finance metric from input",
+    "financial_source": "the-lowdown.com",
+    "financial_metric_type": "AUM",
+    "financial_scale_display": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "verified_metric_type": "AUM",
+    "verified_metric_source_urls": [
+      "the-lowdown.com"
+    ],
+    "source_urls": [
+      "the-lowdown.com",
+      "Hagerty",
+      "the-lowdown.com"
+    ],
+    "notes": "Car: SCG 004C. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+    "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+  },
+  "kruncher": {
+    "status": "warning",
+    "request": {
+      "fullName": "James Glickenhaus",
+      "companyName": "Scuderia Cameron Glickenhaus",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "James Glickenhaus",
+          "companyName": "Scuderia Cameron Glickenhaus",
+          "type": "founder"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      },
+      {
+        "request": {
+          "fullName": "James Glickenhaus",
+          "companyName": "Scuderia Cameron Glickenhaus",
+          "type": "employee"
+        },
+        "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+        "success": false
+      }
+    ],
+    "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+    "summary": {},
+    "raw": null
+  },
+  "combined_profile": {
+    "name": "James Glickenhaus",
+    "organization": "Scuderia Cameron Glickenhaus",
+    "role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+    "category": "Founder/Owner/Principal",
+    "profile_image": null,
+    "linkedin_url": null,
+    "kruncher_full_name": null,
+    "kruncher_company_name": null,
+    "kruncher_employee_type": null,
+    "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "financial_metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "financial_metric_type": "AUM",
+    "verified_metric_type": "AUM",
+    "source_urls": [
+      "the-lowdown.com",
+      "Hagerty",
+      "the-lowdown.com"
+    ],
+    "verified_metric_source_urls": [
+      "the-lowdown.com"
+    ],
+    "notes": "Car: SCG 004C. private entrant/owner",
+    "research_gaps": "LinkedIn missing; Website missing",
+    "sanctions_pep": "",
+    "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+  },
+  "csv_source_table": {
+    "Overall Rank": "3",
+    "Final Selection": "SELECT",
+    "Name": "James Glickenhaus",
+    "Clean Name": "James Glickenhaus",
+    "Firm": "Scuderia Cameron Glickenhaus (SCG)",
+    "Clean Company": "Scuderia Cameron Glickenhaus",
+    "Role": "Founder/Owner, Scuderia Cameron Glickenhaus; former financier (Glickenhaus & Co)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "29",
+    "Selection Score": "66",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "the-lowdown.com",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "the-lowdown.com; Hagerty | the-lowdown.com",
+    "Notes": "Car: SCG 004C. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Ran Glickenhaus & Co (family investment/brokerage firm, New York)",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "the-lowdown.com",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "the-lowdown.com",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

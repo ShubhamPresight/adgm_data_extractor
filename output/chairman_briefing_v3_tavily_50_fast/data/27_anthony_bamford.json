@@ -1,0 +1,312 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Anthony Bamford"
+    },
+    "bio_information": {
+      "name": "Anthony Bamford",
+      "primary_role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+      "organization": "J.C. Bamford Excavators Ltd",
+      "nationality": null,
+      "net_worth_label": "GBP 9.45bn",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "estimated net worth GBP 9.45bn",
+      "meeting_reason": "Chairman opportunity brief",
+      "quick_bio": "Chairman, JCB (J.C. Bamford Excavators Ltd) at J.C. Bamford Excavators Ltd; use this brief to identify the strongest ADGM-relevant hook, not a generic biography.",
+      "purpose_of_meeting": "Identify one specific connection point and one ADGM opportunity worth testing in conversation.",
+      "source_of_wealth": "Personal/family basis: Needs source-level verification from web/PitchBook before final report.",
+      "career_highlights": [
+        "Known for Chairman, JCB (J.C. Bamford Excavators Ltd) at J.C. Bamford Excavators Ltd; use decision authority and operating style as the first Chairman connection, before pitching structures.",
+        "Goodwood and track-side signal: Goodwood FoS 2024, Goodwood FoS 2025; use it as a personal access hook that can convert into Abu Dhabi engagement.",
+        "Scale marker: Net Worth / Wealth Proxy; treat this as institutional scope, not personal wealth, when framing any ADGM proposition."
+      ],
+      "personal_life": [
+        "Direct UAE or Abu Dhabi link not yet evidenced; use this as a confirmation point.",
+        "Car: Lancia-Ferrari D50A. private entrant/owner."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Test whether Goodwood activity can anchor Abu Dhabi introductions -> Falcon relevance to be confirmed.",
+        "Wealth & Family Offices: Separate personal wealth from entity scale before pitching ADGM -> Falcon relevance to be confirmed.",
+        "Luxury Tourism & Hospitality: Use collector or event interests to open a differentiated conversation -> Falcon relevance to be confirmed."
+      ],
+      "icebreakers": "Connection: Which Goodwood or capital angle would make Abu Dhabi most relevant now? -> connect this to an ADGM next step; Opportunity: Which activity elsewhere could be adapted through ADGM? -> connect this to an ADGM next step; Second-act angle: question -> connect this to an ADGM next step",
+      "red_flags": "No sanctions match returned; adverse media, litigation, and register review still required.",
+      "footnote_1": "Meeting purpose derived from CSV role, firm, and ADGM context.",
+      "footnote_2": "Net worth shown only when the workbook gives a personal estimate.",
+      "footnote_3": "Screening language is preliminary and requires analyst review."
+    },
+    "data_quality_flags": [
+      "Normalizer timed out after 80 seconds."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Anthony Bamford",
+    "generated_at": "2026-07-06T18:42:47.029076+00:00",
+    "source_fanout": {
+      "query_person_name": "Anthony Bamford",
+      "query_company_name": "J.C. Bamford Excavators Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "27",
+      "final_selection": "SELECT",
+      "name": "Anthony Lord Bamford",
+      "clean_name": "Anthony Bamford",
+      "firm": "J.C. Bamford Excavators Ltd (JCB)",
+      "clean_company": "J.C. Bamford Excavators Ltd",
+      "role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 3 - plausible / propensity",
+      "identity_match": "B",
+      "selection_score": "46",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re..."
+      ],
+      "source_urls": [
+        "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love",
+        "https://www.superyachtfan.com/yacht/virginian/owner"
+      ],
+      "notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Anthony Bamford",
+        "companyName": "J.C. Bamford Excavators Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Anthony Bamford",
+            "companyName": "J.C. Bamford Excavators Ltd",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Anthony Bamford",
+            "companyName": "J.C. Bamford Excavators Ltd",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Anthony Bamford",
+      "organization": "J.C. Bamford Excavators Ltd",
+      "role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love",
+        "https://www.superyachtfan.com/yacht/virginian/owner"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re..."
+      ],
+      "notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "27",
+      "Final Selection": "SELECT",
+      "Name": "Anthony Lord Bamford",
+      "Clean Name": "Anthony Bamford",
+      "Firm": "J.C. Bamford Excavators Ltd (JCB)",
+      "Clean Company": "J.C. Bamford Excavators Ltd",
+      "Role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 3 - plausible / propensity",
+      "Identity match": "B",
+      "Base Score": "22",
+      "Selection Score": "46",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+      "Notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "9,450,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "12,001,500,000",
+      "Financial As-of / Date": "2025",
+      "Financial Scale Display": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "9450000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "12001500000",
+      "Verified Metric As-of Date": "2025",
+      "Verified Metric Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Anthony Bamford\" \"J.C. Bamford Excavators Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Anthony Bamford\" \"J.C. Bamford Excavators Ltd\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"J.C. Bamford Excavators Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Anthony Bamford\" \"J.C. Bamford Excavators Ltd\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Anthony Bamford - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Bamford",
+        "snippet": "| Member of the House of Lords | |. **Anthony Paul Bamford, Baron Bamford** (born 23 October 1945), is a British billionaire businessman who is the chairman of J.C. Bamford Excavators Limited \"JCB (heavy equipment manufacturer)\") (JCB). He succeeded his father, Joseph Cyril Bamford, as chairman and managing director of the company in 1975, at the age of 30. Bamford was born on 23 October 1945 to Joseph Bamford and Marjorie Bamford (née Griffin). Outside of business, Bamford is a well-known collector of early vintage Ferraris, and is the only individual to own two Ferrari 250 GTOs. He was once the owner of a 1954 Mercedes-Benz W196 Grand Prix car raced by the five-time world champion Juan Manuel Fangio of Argentina, and in August 2006, he expressed an interest in purchasing Jaguar Cars but backed out when he was told the sale would also involve Land Rover, which he did not wish to buy.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "J C Bamford Excavators Ltd | Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/j-c-bamford-excavators-ltd",
+        "snippet": "(JCB) is one of the world's largest manufacturers of construction, industrial, and agricultural equipment and ranks as Europe's biggest maker of construction equipment. JCB has also developed its own fuel-efficient diesel engine, which powers more than half of the product line and is produced at a company plant in Foston, Derbyshire. The company's acronym, JCB, is so famous in its home country of the United Kingdom that it has become a generic term there for a backhoe loader (often called a \"digger\"), and it appears as such in the *Oxford English Dictionary,* just as *Kleenex* is often included in U.S. dictionaries as a generic term for facial tissue. It operates 17 plants on four continents—ten in the United Kingdom, three in India, and one each in the United States (Savannah, Georgia), Brazil, China, and Germany—and sells its equipment in more than 150 countries around the world. Approximately one-quarter of JCB's sales are generated at home, about 40 percent in continental Europe, and one-fifth in the United States.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "JCB logically continues its sponsorship contract with Aston Martin",
+        "url": "https://www.motorsinside.com/en/f1/news/32886-jcb-logically-continues-sponsorship-contract-aston-martin",
+        "snippet": "Lord Anthony Bamford, owner of JCB (J.C. Bamford Excavators), has been an investor in the team since Lawrence Stroll's acquisition. We are delighted to",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "JCB (heavy equipment manufacturer)",
+        "url": "https://en.wikipedia.org/wiki/JCB_(heavy_equipment_manufacturer)",
+        "snippet": "# JCB (heavy equipment manufacturer). * Edit&action=edit \"Edit this page [e]\"). **J.C. Bamford Excavators Limited**, commonly known as **JCB**, is a British multinational manufacturer of equipment for construction, agriculture, waste handling, and demolition. It was founded in 1945 and is based in Rocester, Staffordshire, England. The word \"JCB\" is also often used colloquially as a generic description for mechanical diggers and excavators, and the word appears in the *Oxford English Dictionary*, although it is still held as a trademark. [edit&action=edit&section=1 \"Edit section: History\")]. In it, using a welding set which he bought second-hand for £1 from English Electric, he made his first vehicle, a tipping trailer from war-surplus materials. In 1948, six people were working for the company, and it made the first hydraulic tipping trailer in Europe. In 1975, Anthony Bamford, Bamford's son, was made Chairman of the company, at the age of 30. [edit&action=edit&section=3 \"Edit section: JCB Dieselmax\")].",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "JCB eyes 'booming' Saudi Arabian market",
+        "url": "https://www.tradearabia.com/News/143133/JCB-eyes-'booming'-Saudi-Arabian-market",
+        "snippet": "JC Bamford Excavators, a UK-based construction machinery firm, sees a \"vast potential\" for growth in the GCC region, especially in Saudi",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Anthony Bamford - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Bamford",
+        "intent": "direct_abu_dhabi_link",
+        "text": "| Member of the House of Lords | |. **Anthony Paul Bamford, Baron Bamford** (born 23 October 1945), is a British billionaire businessman who is the chairman of J.C. Bamford Excavators Limited \"JCB (heavy equipment manufacturer)\") (JCB). He succeeded his father, Joseph Cyril Bamford, as chairman and managing director of the company in 1975, at the age of 30. Bamford was born on 23 October 1945 to Joseph Bamford and Marjorie Bamford (née Griffin). Outside of business, Bamford is a well-known collector of early vintage Ferraris, and is the only individual to own two Ferrari 250 GTOs. He was once the owner of a 1954 Mercedes-Benz W196 Grand Prix car raced by the five-time world champion Juan Manuel Fangio of Argentina, and in August 2006, he expressed an interest in purchasing Jaguar Cars but backed out when he was told the sale would also involve Land Rover, which he did not wish to buy."
+      },
+      {
+        "title": "J C Bamford Excavators Ltd | Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/j-c-bamford-excavators-ltd",
+        "intent": "direct_abu_dhabi_link",
+        "text": "(JCB) is one of the world's largest manufacturers of construction, industrial, and agricultural equipment and ranks as Europe's biggest maker of construction equipment. JCB has also developed its own fuel-efficient diesel engine, which powers more than half of the product line and is produced at a company plant in Foston, Derbyshire. The company's acronym, JCB, is so famous in its home country of the United Kingdom that it has become a generic term there for a backhoe loader (often called a \"digger\"), and it appears as such in the *Oxford English Dictionary,* just as *Kleenex* is often included in U.S. dictionaries as a generic term for facial tissue. It operates 17 plants on four continents—ten in the United Kingdom, three in India, and one each in the United States (Savannah, Georgia), Brazil, China, and Germany—and sells its equipment in more than 150 countries around the world. Approximately one-quarter of JCB's sales are generated at home, about 40 percent in continental Europe, and one-fifth in the United States."
+      },
+      {
+        "title": "JCB logically continues its sponsorship contract with Aston Martin",
+        "url": "https://www.motorsinside.com/en/f1/news/32886-jcb-logically-continues-sponsorship-contract-aston-martin",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Lord Anthony Bamford, owner of JCB (J.C. Bamford Excavators), has been an investor in the team since Lawrence Stroll's acquisition. We are delighted to"
+      },
+      {
+        "title": "JCB (heavy equipment manufacturer)",
+        "url": "https://en.wikipedia.org/wiki/JCB_(heavy_equipment_manufacturer)",
+        "intent": "regional_precedent",
+        "text": "# JCB (heavy equipment manufacturer). * Edit&action=edit \"Edit this page [e]\"). **J.C. Bamford Excavators Limited**, commonly known as **JCB**, is a British multinational manufacturer of equipment for construction, agriculture, waste handling, and demolition. It was founded in 1945 and is based in Rocester, Staffordshire, England. The word \"JCB\" is also often used colloquially as a generic description for mechanical diggers and excavators, and the word appears in the *Oxford English Dictionary*, although it is still held as a trademark. [edit&action=edit&section=1 \"Edit section: History\")]. In it, using a welding set which he bought second-hand for £1 from English Electric, he made his first vehicle, a tipping trailer from war-surplus materials. In 1948, six people were working for the company, and it made the first hydraulic tipping trailer in Europe. In 1975, Anthony Bamford, Bamford's son, was made Chairman of the company, at the age of 30. [edit&action=edit&section=3 \"Edit section: JCB Dieselmax\")]."
+      },
+      {
+        "title": "JCB eyes 'booming' Saudi Arabian market",
+        "url": "https://www.tradearabia.com/News/143133/JCB-eyes-'booming'-Saudi-Arabian-market",
+        "intent": "regional_precedent",
+        "text": "JC Bamford Excavators, a UK-based construction machinery firm, sees a \"vast potential\" for growth in the GCC region, especially in Saudi"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "27",
+    "Final Selection": "SELECT",
+    "Name": "Anthony Lord Bamford",
+    "Clean Name": "Anthony Bamford",
+    "Firm": "J.C. Bamford Excavators Ltd (JCB)",
+    "Clean Company": "J.C. Bamford Excavators Ltd",
+    "Role": "Chairman, JCB (J.C. Bamford Excavators Ltd)",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "22",
+    "Selection Score": "46",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-remains-a-labour-of-love ; https://www.superyachtfan.com/yacht/virginian/owner",
+    "Notes": "Car: Lancia-Ferrari D50A. private entrant/owner",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "9,450,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "12,001,500,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "£9.45bn (2025 Sunday Times Rich List); ~$7bn cited elsewhere",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "9450000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "12001500000",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://www.thenewworld.co.uk/rats-in-a-sack-lady-bamfords-lifestyle-brand-re...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

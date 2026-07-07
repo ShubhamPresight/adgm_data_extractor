@@ -1,0 +1,351 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "William Medcalf"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "pre-war Bentley authority",
+        "Goodwood repeat entrant/driver",
+        "heritage motorsport-to-luxury tourism"
+      ],
+      "chairman_hook": "Open on the Barnato Hassan Special and his view that a prepared vintage Bentley can go anywhere; ask whether Abu Dhabi could host a desert-to-Yas heritage drive.",
+      "business_opportunity": "Position Vintage Bentley as a curator for a Yas-linked heritage motorsport activation that convenes collectors, luxury sponsors and family-office conversations around ADGM wealth structuring.",
+      "uae_abu_dhabi_bridge": "No direct Medcalf-UAE link is evidenced. Strongest bridge is Bentley’s regional luxury footprint via Bentley Emirates/Al Habtoor and Bentley Home expansion in Dubai, Riyadh and Jeddah.",
+      "latest_or_historical_signal": "Most useful signal: Goodwood GRR profile quoting his endurance-rally confidence, plus CSV evidence of probable Goodwood FoS 2021, 2023 and 2025 links.",
+      "research_gaps_that_matter": [
+        "Confirm any direct UAE, Yas Marina or ADGM touchpoints before implying a prior Abu Dhabi relationship.",
+        "Verify Vintage Bentley current website, company financials and business scale; no net worth, AUM or revenue metric is verified.",
+        "Confirm Goodwood FoS 2025 attendance and exact role; CSV says probable and identity match is B."
+      ]
+    },
+    "bio_information": {
+      "name": "William Medcalf",
+      "primary_role": "Founder/Owner, Vintage Bentley",
+      "organization": "Vintage Bentley",
+      "nationality": null,
+      "net_worth_label": "GBP 4-12m",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png\" alt=\"William Medcalf headshot\" />",
+      "net_worth_phrase": "estimated wealth range GBP 4-12m",
+      "meeting_reason": "Selected because he is a probable repeat Goodwood FoS entrant/driver",
+      "quick_bio": "Founder/owner of Vintage Bentley, a UK specialist in pre-war Bentley restoration, sales and endurance preparation; profile sources credit him with 32 years in the business and Goodwood links.",
+      "purpose_of_meeting": "Explore whether Vintage Bentley can anchor a heritage-motorsport collector experience linking Goodwood credibility with Yas/Abu Dhabi luxury tourism and ADGM family-office dialogue.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Built Vintage Bentley from a 1994 owner role into a specialist shop; longevity signals credibility with collectors who value trust over scale.",
+        "Goodwood list ties him to the Barnato Hassan Special as entrant+driver; gives Chairman an authentic paddock opener, not a generic car question.",
+        "Goodwood GRR quotes him on Gobi Desert/endurance rally readiness; that supports a Yas-to-desert heritage-drive concept."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link not evidenced in provided searches; confirm before implying prior Yas or ADGM relationship.",
+        "Strongest bridge: Bentley regional luxury presence via Bentley Emirates/Al Habtoor and Bentley Home Dubai/Riyadh/Jeddah, not Medcalf personally.",
+        "UK/Hill Brow location evidenced; nationality is not confirmed, so avoid nationality-led rapport."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: pre-war Bentley endurance/race preparation credibility -> curate a Yas heritage rally/paddock showcase around Abu Dhabi GP.",
+        "Wealth & Family Offices: trusted adviser to owners of valuable historic Bentleys -> convene collectors around ADGM succession, custody and asset-holding conversations.",
+        "Luxury Tourism & Hospitality: Goodwood-style storytelling and Bentley heritage -> premium Abu Dhabi desert-drive itinerary for UHNW visitors and sponsors."
+      ],
+      "icebreakers": "Yas angle: “You say there’s nowhere you wouldn’t take a well-prepared vintage Bentley - would the desert-to-Yas story work?” -> test heritage-drive activation; Paddock angle: “The Barnato Hassan Special is a better opener than a generic supercar.” -> invite him to shape collector programming; Second-act angle: “From a lock-up garage to a specialist authority is the kind of craft story Abu Dhabi can showcase.” -> link artisanship to luxury tourism",
+      "red_flags": "Provided data shows no sanctions/PEP, adverse media, litigation or register findings; treat as unscreened, not clearance.",
+      "footnote_1": "CSV lists Goodwood FoS 2021, 2023, 2025; attendance remains probable.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Web search found Bentley regional activity, not a direct Medcalf-UAE link."
+    },
+    "data_quality_flags": [
+      "CSV identity match is B; confirm this is the meeting attendee before using Goodwood car details.",
+      "No verified personal net worth, AUM or revenue metric; do not present financial scale.",
+      "Direct UAE/Abu Dhabi link not found; use as proposed bridge, not established relationship.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "William Medcalf",
+    "generated_at": "2026-07-06T18:42:55.720064+00:00",
+    "source_fanout": {
+      "query_person_name": "William Medcalf",
+      "query_company_name": "Vintage Bentley",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "32",
+      "final_selection": "SELECT",
+      "name": "William Medcalf",
+      "clean_name": "William Medcalf",
+      "firm": "Vintage Bentley (William Medcalf Limited)",
+      "clean_company": "Vintage Bentley",
+      "role": "Founder/Owner, Vintage Bentley",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "45",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [
+        "https://uk.linkedin.com/in/william-medcalf-14305617"
+      ],
+      "notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "William Medcalf",
+        "companyName": "Vintage Bentley",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "William Medcalf",
+            "companyName": "Vintage Bentley",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "William Medcalf",
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/william-medcalf-14305617",
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/william-medcalf-14305617\",\"linkedinPermalink\":\"william-medcalf-14305617\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "country": "United Kingdom",
+        "city": "Hill Brow",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "founder",
+          "type": "founder",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+          "fullName": "William Medcalf",
+          "roleInCompany": null,
+          "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/william-medcalf-14305617\",\"linkedinPermalink\":\"william-medcalf-14305617\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/william-medcalf-14305617\"}]",
+          "highlights": "[\"Founder and owner of the vintage car company Vintage Bentley.\",\"Successfully operated a specialized vintage car business for over three decades.\",\"Maintained a long-standing reputation in the vintage automotive industry.\"]",
+          "pastExperience": "[{\"role\":\"Owner\",\"name\":\"Vintage Bentley  . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/vintage_bentley____undefined_logo_linkedinapi_png\",\"website_url\":\"https://vintagebentley.com\",\"startDate\":\"01/1994\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"80320011\",\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "Founder and owner of Vintage Bentley, specializing in the restoration and sale of vintage automobiles.",
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "city": "Hill Brow",
+          "addressWithoutCountry": "Hill Brow",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"32 Years\",\"row_number\":32},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":1,\"row_number\":1},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"390 Months\",\"row_number\":390.0780287474333},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Vintage Bentley  . undefined, Owner\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Automotive\",\"list_of_skills\":\"Vintage car restoration, automotive sales, classic vehicle maintenance\"},{\"label\":\"Business Management\",\"list_of_skills\":\"Entrepreneurship, business ownership, operations management\"},{\"label\":\"Sales\",\"list_of_skills\":\"Luxury vehicle sales, client relationship management\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**Vintage Bentley  . undefined, Owner** • (Jan 1994 - Present) • 32 Years 6 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":13333,\"label\":\"$13,300 USD/month\"}",
+          "linkedinConnection": 122,
+          "linkedinFollowers": 155,
+          "yearOfBirth": "1972",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 32,
+          "name": "William",
+          "surname": "Medcalf",
+          "linkedinUrl": "https://www.linkedin.com/in/william-medcalf-14305617",
+          "description": "Founder, Vintage Bentley",
+          "source": "person_research_api",
+          "key": "person_research_api_william_medcalf",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "null"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "William Medcalf",
+      "organization": "Vintage Bentley",
+      "role": "Founder/Owner, Vintage Bentley",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/william-medcalf-14305617",
+      "kruncher_full_name": "William Medcalf",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "founder",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [
+        "https://uk.linkedin.com/in/william-medcalf-14305617"
+      ],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "32",
+      "Final Selection": "SELECT",
+      "Name": "William Medcalf",
+      "Clean Name": "William Medcalf",
+      "Firm": "Vintage Bentley (William Medcalf Limited)",
+      "Clean Company": "Vintage Bentley",
+      "Role": "Founder/Owner, Vintage Bentley",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "45",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://uk.linkedin.com/in/william-medcalf-14305617",
+      "Notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+      "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"William Medcalf\" \"Vintage Bentley\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"William Medcalf\" \"Vintage Bentley\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Vintage Bentley\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"William Medcalf\" \"Vintage Bentley\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "William Medcalf Vintage Bentley - In depth profile",
+        "url": "https://www.youtube.com/watch?v=8avxMODOpnA",
+        "snippet": "William Medcalf Vintage Bentley - In depth profile\nUKMotorTalk\n989 subscribers\n290 likes\n18247 views\n8 Jan 2020\nSince any day now we'll be celebrating 101 years since Bentley Motors was founded by W. O. Bentley in Cricklewood, North London, we had a close look at William Medcalf Vintage Bentley to meet the team keeping many of the oldest of Bentley's cars going strong.\n\nhttps://ukmotortalk.co.uk/2020/01/william-medcalf-vintage-bentley-in-depth-profile/\n\nFounder and master engineer W.O. Bentley realised in 1919 that sales of his new cars would be hugely enhanced by motor sport success, the race cars looking very similar to the luxurious road cars, indeed often they were the same cars! This HALO effect is a highly lucrative link with a golden past as the brand moves onwards into the future, 2019 their best ever year selling over 100,000 luxury cars worldwide.\n\nOne era of Bentley success is frequently most admired by aficionados of motor sport. The Le Mans wins of the 1920s. The glory years of win after win. The Bentley Boys who took on the world as heroic almost mythic characters. If you like, the Spitfire pilots of their day. The death and glory boys who cut their teeth on the fearsome Brooklands banked circuit before going into battle with the might of Europe and America’s car giants. They were The Right Stuff of their day. The roll call of tough, capable, daring, fearless, drivers includes names like Duff, Barnato, Birkin and Benjafield, heroes all.\n\nPerhaps disparagingly referred to as Lorries or Tractors by designers of more svelte European offerings, they were tough, powerful and could last the distance to take the wins. And so they did, just missing the podium at the inaugural 1923 race, winning in 1924 and again in 1927, 1928, 1929 and 1930.\n\nMany of that era’s cars still exist, are worth millions and are usually in the hands of owners whose passion and fortunes allow them to still run the cars, to use them frequently and keep them often in a condition better than the were originally.\n\nKeeping such cars running while respecting their age and preserving their originality requires an equally special breed of mechanics or more accurately engineers, men and women whose passion for these cars is matched by their skill, patience and desire to do everything they can to keep their charges authentic.\n\nOur film’s subject, William Medcalf, is such a man, brought up with Bentleys, sensing their magic as a small child he realised as a young man he could easily devote his career to pre-1930 Bentleys, and, as he says, he progressed from a bag of spanners in a lock up garage and now heads one of the most authoritative teams of engineering geniuses in the world, and has himself become the UK’s leading authority on the cars of this era.\n\nTo walk around his hi-tech workshop is to enter a wonderland of 1920s Bentleys being refurbished, repaired, restored, prepared for long distance rallies and even period racing, the thundering giants of yesteryear proving that those Le Mans wins were not just about the drivers, mighty though they were, but were proof of 1st class automotive design and engineering. As they still are.\n\nFor more info: http://vintagebentley.com/ and subscribe to their YouTube channel https://www.youtube.com/channel/UCrC-aN7cJubGFzFElmHj-Hg\n19 comments\n",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "William Medcalf vintage bentley restoration - The Speed Journal",
+        "url": "https://www.thespeedjournal.com/william-medcalf-vintage-bentley-restoration",
+        "snippet": "William Medcalf Vintage Bentley is celebrating bringing one of the greatest Bentley treasures back to its original glory from the brink of extinction.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "GRR Meets... William Medcalf, Vintage Bentley Specialist",
+        "url": "https://www.goodwood.com/grr/road/news/grr-meets..-william-medcalf-vintage-bentley-specialist",
+        "snippet": "William Medcalf, The Vintage Bentley Specialist. As someone whose life and business revolves around every facet of vintage Bentleys, he thinks “a fast lorry” is a positive advantage when you are in the middle of the Gobi Desert. A well prepared vintage Bentley today is faster, stronger and more reliable than ever – there is nowhere I wouldn’t take one, and the madder the better.”. But the cars’ *piece de resistance* is endurance rallying, and William has the trophies to prove how good they are at it. “I love showing the world what a vintage Bentley can do,” William tells us when GRR calls in. But why are there no Blower Bentleys, the supercharged cars that most people think of when fast Bentleys are mentioned, in William’s world? “You can bring the worst 3-Litre you can find to us and it would roll out of here with 200bhp, weighing 1,450kg and ready to take on the world in endurance rallying.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Through its partnership with Al Habtoor Motors Prestige ... - Instagram",
+        "url": "https://www.instagram.com/reel/DXzF_XBkW4S",
+        "snippet": "Through its partnership with Al Habtoor Motors Prestige Division, Haus of Hendricks continues to support key moments for Bentley Emirates.​",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "Bentley News 2024 : Bentley Home further expands in the Middle East",
+        "url": "https://www.bentleymedia.com/es/newsitem/1662-bentley-home-further-expands-in-the-middle-east",
+        "snippet": "* **Bentley Home continues its expansion in the Middle East launching two new stores, in Riyadh and Jeddah**. * **The expansion signifies Bentley Home’s commitment to luxury interiors in Saudi Arabia**. * **A physical space for Bentley Home to showcase its iconic classics alongside new designs from the 2024 collection**. **(Crewe, 16 December 2024)** Further to the recent opening in Dubai, Bentley Home is announcing further expansion with two new stores opening in Riyadh and Jeddah. The new Saudi stores will offer an exclusive selection of Bentley Home's most celebrated pieces, blending iconic classics with fresh designs from the 2024 collection, recently unveiled at Milan Design Week. Al-Motawakil, COO of Dar Al Arkan, commented on the launch: “The opening of the Bentley Home showrooms marks a significant milestone for Dar Al Arkan Interiors as we continue to lead the luxury furniture market in Saudi Arabia.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "William Medcalf Vintage Bentley - In depth profile",
+        "url": "https://www.youtube.com/watch?v=8avxMODOpnA",
+        "intent": "direct_abu_dhabi_link",
+        "text": "William Medcalf Vintage Bentley - In depth profile\nUKMotorTalk\n989 subscribers\n290 likes\n18247 views\n8 Jan 2020\nSince any day now we'll be celebrating 101 years since Bentley Motors was founded by W. O. Bentley in Cricklewood, North London, we had a close look at William Medcalf Vintage Bentley to meet the team keeping many of the oldest of Bentley's cars going strong.\n\nhttps://ukmotortalk.co.uk/2020/01/william-medcalf-vintage-bentley-in-depth-profile/\n\nFounder and master engineer W.O. Bentley realised in 1919 that sales of his new cars would be hugely enhanced by motor sport success, the race cars looking very similar to the luxurious road cars, indeed often they were the same cars! This HALO effect is a highly lucrative link with a golden past as the brand moves onwards into the future, 2019 their best ever year selling over 100,000 luxury cars worldwide.\n\nOne era of Bentley success is frequently most admired by aficionados of motor sport. The Le Mans wins of the 1920s. The glory years of win after win. The Bentley Boys who took on the world as heroic almost mythic characters. If you like, the Spitfire pilots of their day. The death and glory boys who cut their teeth on the fearsome Brooklands banked circuit before going into battle with the might of Europe and America’s car giants. They were The Right Stuff of their day. The roll call of tough, capable, daring, fearless, drivers includes names like Duff, Barnato, Birkin and Benjafield, heroes all.\n\nPerhaps disparagingly referred to as Lorries or Tractors by designers of more svelte European offerings, they were tough, powerful and could last the distance to take the wins. And so they did, just missing the podium at the inaugural 1923 race, winning in 1924 and again in 1927, 1928, 1929 and 1930.\n\nMany of that era’s cars still exist, are worth millions and are usually in the hands of owners whose passion and fortunes allow them to still run the cars, to use them frequently and keep them often in a condition better than the were originally.\n\nKeeping such cars running while respecting their age and preserving their originality requires an equally special breed of mechanics or more accurately engineers, men and women whose passion for these cars is matched by their skill, patience and desire to do everything they can to keep their charges authentic.\n\nOur film’s subject, William Medcalf, is such a man, brought up with Bentleys, sensing their magic as a small child he realised as a young man he could easily de"
+      },
+      {
+        "title": "William Medcalf vintage bentley restoration - The Speed Journal",
+        "url": "https://www.thespeedjournal.com/william-medcalf-vintage-bentley-restoration",
+        "intent": "direct_abu_dhabi_link",
+        "text": "William Medcalf Vintage Bentley is celebrating bringing one of the greatest Bentley treasures back to its original glory from the brink of extinction."
+      },
+      {
+        "title": "GRR Meets... William Medcalf, Vintage Bentley Specialist",
+        "url": "https://www.goodwood.com/grr/road/news/grr-meets..-william-medcalf-vintage-bentley-specialist",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "William Medcalf, The Vintage Bentley Specialist. As someone whose life and business revolves around every facet of vintage Bentleys, he thinks “a fast lorry” is a positive advantage when you are in the middle of the Gobi Desert. A well prepared vintage Bentley today is faster, stronger and more reliable than ever – there is nowhere I wouldn’t take one, and the madder the better.”. But the cars’ *piece de resistance* is endurance rallying, and William has the trophies to prove how good they are at it. “I love showing the world what a vintage Bentley can do,” William tells us when GRR calls in. But why are there no Blower Bentleys, the supercharged cars that most people think of when fast Bentleys are mentioned, in William’s world? “You can bring the worst 3-Litre you can find to us and it would roll out of here with 200bhp, weighing 1,450kg and ready to take on the world in endurance rallying."
+      },
+      {
+        "title": "Through its partnership with Al Habtoor Motors Prestige ... - Instagram",
+        "url": "https://www.instagram.com/reel/DXzF_XBkW4S",
+        "intent": "regional_precedent",
+        "text": "Through its partnership with Al Habtoor Motors Prestige Division, Haus of Hendricks continues to support key moments for Bentley Emirates.​"
+      },
+      {
+        "title": "Bentley News 2024 : Bentley Home further expands in the Middle East",
+        "url": "https://www.bentleymedia.com/es/newsitem/1662-bentley-home-further-expands-in-the-middle-east",
+        "intent": "regional_precedent",
+        "text": "* **Bentley Home continues its expansion in the Middle East launching two new stores, in Riyadh and Jeddah**. * **The expansion signifies Bentley Home’s commitment to luxury interiors in Saudi Arabia**. * **A physical space for Bentley Home to showcase its iconic classics alongside new designs from the 2024 collection**. **(Crewe, 16 December 2024)** Further to the recent opening in Dubai, Bentley Home is announcing further expansion with two new stores opening in Riyadh and Jeddah. The new Saudi stores will offer an exclusive selection of Bentley Home's most celebrated pieces, blending iconic classics with fresh designs from the 2024 collection, recently unveiled at Milan Design Week. Al-Motawakil, COO of Dar Al Arkan, commented on the launch: “The opening of the Bentley Home showrooms marks a significant milestone for Dar Al Arkan Interiors as we continue to lead the luxury furniture market in Saudi Arabia."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "32",
+    "Final Selection": "SELECT",
+    "Name": "William Medcalf",
+    "Clean Name": "William Medcalf",
+    "Firm": "Vintage Bentley (William Medcalf Limited)",
+    "Clean Company": "Vintage Bentley",
+    "Role": "Founder/Owner, Vintage Bentley",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://uk.linkedin.com/in/william-medcalf-14305617",
+    "Notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

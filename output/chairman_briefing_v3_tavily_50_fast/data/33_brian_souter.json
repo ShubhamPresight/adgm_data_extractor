@@ -1,0 +1,318 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Brian Souter"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "Founder-to-family-office transition: Stagecoach operating background now expressed through private equity deployment",
+        "Patient capital in unquoted companies: Souter Investments focuses on later-stage private companies and aligned founder/management objectives",
+        "Philanthropy-linked capital: Souter Charitable Trust is a stated major beneficiary of Souter Investments activity"
+      ],
+      "chairman_hook": "“You have done the hard part twice: building an operating company, then turning founder capital into an institutional family investment platform.”",
+      "business_opportunity": "Position ADGM as a GCC base for Souter-style co-investment: founder-led private companies, mobility/logistics, healthcare and industrial services with Abu Dhabi partners.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM relationship is evidenced in supplied sources; bridge via ADGM’s family-office/private-markets proposition for a UK family investment office.",
+      "latest_or_historical_signal": "Souter Investments’ site flags a 2025 Investment Review and current deals in healthcare, Premier Hytemp, Premier Modular and Intralink, indicating active deployment themes.",
+      "research_gaps_that_matter": [
+        "Confirm any UAE, Abu Dhabi or ADGM touchpoints before implying regional relationship.",
+        "Verify the workbook’s £800m+/100+ deal metric against primary source; supplied web evidence supports £700m+/90+.",
+        "Clarify whether Souter Investments has any MENA investment mandate or co-investment appetite.",
+        "Confirm attendance context: workbook marks attendance as Tier 4 speculative and identity match B."
+      ]
+    },
+    "bio_information": {
+      "name": "Brian Souter",
+      "primary_role": "Co-founder & Chairman, Souter Investments",
+      "organization": "Souter Investments Limited",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Brian_Souter_on_New_Routemaster_%28cropped%29_%28cropped%29.jpg/250px-Brian_Souter_on_New_Routemaster_%28cropped%29_%28cropped%29.jpg\" alt=\"Brian Souter headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Selected as",
+      "quick_bio": "Stagecoach co-founder and founder of Souter Investments, a UK family investment office backing later-stage unquoted companies with founder and management alignment.",
+      "purpose_of_meeting": "Open a practical ADGM conversation around family-office structuring, co-investment access and Abu Dhabi private-market dealflow.",
+      "source_of_wealth": "Stagecoach founder wealth redeployed through Souter Investments’ private-equity platform; personal net worth not verified.",
+      "career_highlights": [
+        "Stagecoach co-founder: gives him operator empathy, useful if discussing Abu Dhabi mobility, logistics and transport-adjacent growth companies.",
+        "Souter Investments has deployed £700m+ into 90+ unquoted companies: relevant to ADGM’s family-office and co-investment proposition.",
+        "Current Souter pipeline includes healthcare, Premier Hytemp, Premier Modular and Intralink: useful entry points for sector-specific Abu Dhabi deal discussion."
+      ],
+      "personal_life": [
+        "No supplied source evidences a UAE, Abu Dhabi or ADGM relationship; confirm before implying prior regional ties.",
+        "UK-based family office profile; strongest bridge is ADGM as GCC private-markets base, not nationality or residency.",
+        "Charitable beneficiary supports UK and overseas humanitarian projects; confirm any UAE/MENA grant history before using philanthropy angle."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Stagecoach founder-operator background -> use Yas/event mobility as a concrete opening into Abu Dhabi transport and logistics investables.",
+        "Wealth & Family Offices: Souter Investments’ private-equity family office -> pitch ADGM as GCC structuring and co-investment platform for founder-led companies.",
+        "Luxury Tourism & Hospitality: no evidenced luxury platform, but transport/event-flow expertise -> test visitor-mobility packaging around Yas and major Abu Dhabi events."
+      ],
+      "icebreakers": "Yas angle: “Your Stagecoach experience is rare among investors -> connect this to an ADGM next step; Paddock angle: how would you design event mobility at Yas?” -> opens mobility pipeline; Paddock angle: “Founder-led companies behave differently from sponsor-led assets.” -> segue to Souter co-investment style; Second-act angle: “You institutionalised founder capital after Stagecoach.” -> introduce ADGM family-office platform",
+      "red_flags": "Sanctions: workbook notes no match, not definitive clearance; supplied data shows no adverse media/litigation/register findings, but no independent verification.",
+      "footnote_1": "LinkedIn company overview: Souter Investments £700m+ across 90+ unquoted companies.",
+      "footnote_2": "Souter Investments website lists 2025 review and current deal headlines.",
+      "footnote_3": "Workbook/Kruncher only; no independent sanctions, adverse media or litigation clearance."
+    },
+    "data_quality_flags": [
+      "Direct UAE, Abu Dhabi or ADGM link was not evidenced in supplied web results.",
+      "Workbook metric says £800m+ across 100+ private-equity deals since 2006, but verification notes say source-level verification is still needed.",
+      "Supplied web evidence supports £700m+ across 90+ unquoted companies; use this more conservative figure unless verified.",
+      "Kruncher returned 404/person not found; no enriched profile image or external personal profile was available.",
+      "Nationality is not explicitly evidenced in supplied data and is therefore left null.",
+      "Attendance probability is Tier 4 speculative and identity match is B; confirm meeting context before tailoring remarks."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Brian Souter",
+    "generated_at": "2026-07-06T18:42:59.744646+00:00",
+    "source_fanout": {
+      "query_person_name": "Brian Souter",
+      "query_company_name": "Souter Investments Limited",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "33",
+      "final_selection": "SELECT",
+      "name": "Sir Brian Souter",
+      "clean_name": "Brian Souter",
+      "firm": "Souter Investments Limited",
+      "clean_company": "Souter Investments Limited",
+      "role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "45",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Souter Investments has invested £800m+ across 100+ private-equity deals since...",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b..."
+      ],
+      "source_urls": [
+        "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk",
+        "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+        "https://uk.linkedin.com/company/souter-investments-limited",
+        "https://www.souterinvestments.com/"
+      ],
+      "notes": "Stagecoach co-founder; principal of the Souter family office.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Brian Souter",
+        "companyName": "Souter Investments Limited",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Brian Souter",
+            "companyName": "Souter Investments Limited",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Brian Souter",
+            "companyName": "Souter Investments Limited",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Brian Souter",
+      "organization": "Souter Investments Limited",
+      "role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk",
+        "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+        "https://uk.linkedin.com/company/souter-investments-limited",
+        "https://www.souterinvestments.com/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b..."
+      ],
+      "notes": "Stagecoach co-founder; principal of the Souter family office.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "33",
+      "Final Selection": "SELECT",
+      "Name": "Sir Brian Souter",
+      "Clean Name": "Brian Souter",
+      "Firm": "Souter Investments Limited",
+      "Clean Company": "Souter Investments Limited",
+      "Role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "19",
+      "Selection Score": "45",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+      "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+      "Org Type": "family office",
+      "Org Beneficial owner / principals": "Sir Brian Souter",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk | https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+      "Notes": "Stagecoach co-founder; principal of the Souter family office.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "800,000,000",
+      "AUM Currency": "GBP",
+      "AUM USD Approx": "1,016,000,000",
+      "Financial Scale Display": "Souter Investments has invested £800m+ across 100+ private-equity deals since...",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "800000000",
+      "Verified AUM / AUA Currency": "GBP",
+      "Verified AUM / AUA USD Approx": "1016000000",
+      "Verified Metric Source URLs": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Brian Souter\" \"Souter Investments Limited\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Brian Souter\" \"Souter Investments Limited\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Souter Investments Limited\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Brian Souter\" \"Souter Investments Limited\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Souter Investments - Souter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter.",
+        "url": "https://uk.linkedin.com/company/souter-investments-limited",
+        "snippet": "Overview:\nSouter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter. Our team specialises in making private equity investments in later stage, unquoted companies, managing our capital in a supportive way that aligns the interests of investors, founders and management teams behind an agreed set of clear objectives. We have invested upwards of £700m in more than 90 unquoted companies since the firm was founded in 2008. A major beneficiary of our work is the Souter Charitable Trust, which supports projects engaged in the relief of human suffering in the UK and overseas. Further information on our current and realised investments can be found on our website.\n\nWebsite: https://www.souterinvestments.com/\nCrunchbase Url: N/A\nLinkedin Url: N/A\n\nIndustry:\nVenture Capital and Private Equity Principals\n\nCompany size:\n11-50 employees\n12 associated members (LinkedIn members who’ve listed Souter Investments as their current workplace on their profile)\n\nFounded:\nN/A\n\nFunding:\nLast Round Date: N/A\nLast Round Type: N/A\nTotal Rounds: N/A\nLast Round Raised: N/A\n\nInvestors:\nN/A",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Souter Investments",
+        "url": "https://www.souterinvestments.com",
+        "snippet": "Go to Souter Investments homepage Souter Investments. > Souter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter. Our team specialises in making private equity investments in unquoted companies, managing our capital in a supportive way that aligns the interests of investors, founders and management teams behind an agreed set of clear objectives. A major beneficiary of our work is the Souter Charitable Trust, which supports projects engaged in the relief of human suffering in the UK and overseas. Further information on our current and realised investments can be found below. For further details on our current and realised investments see our portfolio. ## Investment Review. The Souter Investments 2025 Investment Review is now available for download. ### H2 Newsletter - December 2025. ### Souter Investments' latest healthcare deal. ### Souter Investments to acquire Premier Hytemp. ### Souter Investments partners with MML Infrastructure to invest in Premier Modular. ### Souter Investments partners with Mobeus Equity Partners to invest in Intralink.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Brian Souter - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Souter",
+        "snippet": "In October 2019, Souter announced the donation of 28% of the total shares in Souter Investments to charitable causes, with an estimated value of £109 million.",
+        "intent": "latest_relevant_news"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Souter Investments - Souter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter.",
+        "url": "https://uk.linkedin.com/company/souter-investments-limited",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Overview:\nSouter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter. Our team specialises in making private equity investments in later stage, unquoted companies, managing our capital in a supportive way that aligns the interests of investors, founders and management teams behind an agreed set of clear objectives. We have invested upwards of £700m in more than 90 unquoted companies since the firm was founded in 2008. A major beneficiary of our work is the Souter Charitable Trust, which supports projects engaged in the relief of human suffering in the UK and overseas. Further information on our current and realised investments can be found on our website.\n\nWebsite: https://www.souterinvestments.com/\nCrunchbase Url: N/A\nLinkedin Url: N/A\n\nIndustry:\nVenture Capital and Private Equity Principals\n\nCompany size:\n11-50 employees\n12 associated members (LinkedIn members who’ve listed Souter Investments as their current workplace on their profile)\n\nFounded:\nN/A\n\nFunding:\nLast Round Date: N/A\nLast Round Type: N/A\nTotal Rounds: N/A\nLast Round Raised: N/A\n\nInvestors:\nN/A"
+      },
+      {
+        "title": "Souter Investments",
+        "url": "https://www.souterinvestments.com",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Go to Souter Investments homepage Souter Investments. > Souter Investments is one of the UK’s leading family investment offices, founded by Sir Brian Souter. Our team specialises in making private equity investments in unquoted companies, managing our capital in a supportive way that aligns the interests of investors, founders and management teams behind an agreed set of clear objectives. A major beneficiary of our work is the Souter Charitable Trust, which supports projects engaged in the relief of human suffering in the UK and overseas. Further information on our current and realised investments can be found below. For further details on our current and realised investments see our portfolio. ## Investment Review. The Souter Investments 2025 Investment Review is now available for download. ### H2 Newsletter - December 2025. ### Souter Investments' latest healthcare deal. ### Souter Investments to acquire Premier Hytemp. ### Souter Investments partners with MML Infrastructure to invest in Premier Modular. ### Souter Investments partners with Mobeus Equity Partners to invest in Intralink."
+      },
+      {
+        "title": "Brian Souter - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Souter",
+        "intent": "latest_relevant_news",
+        "text": "In October 2019, Souter announced the donation of 28% of the total shares in Souter Investments to charitable causes, with an estimated value of £109 million."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "33",
+    "Final Selection": "SELECT",
+    "Name": "Sir Brian Souter",
+    "Clean Name": "Brian Souter",
+    "Firm": "Souter Investments Limited",
+    "Clean Company": "Souter Investments Limited",
+    "Role": "Co-founder & Chairman, Souter Investments (family investment office); Stagecoach co-founder",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "19",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Souter Investments has invested £800m+ across 100+ private-equity deals since 2006",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian",
+    "Associated Org Match": "Souter Investments (Souter Investments Limited)",
+    "Org Type": "family office",
+    "Org Beneficial owner / principals": "Sir Brian Souter",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.bowmanrebecchi.com/news/sunday-times-rich-list-2025-easdales-up-to-111-in-uk | https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-brian | https://uk.linkedin.com/company/souter-investments-limited | https://www.souterinvestments.com/",
+    "Notes": "Stagecoach co-founder; principal of the Souter family office.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "800,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "1,016,000,000",
+    "Financial Scale Display": "Souter Investments has invested £800m+ across 100+ private-equity deals since...",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "800000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "1016000000",
+    "Verified Metric Source URLs": "https://www.thebusiness.scot/the-big-interview-sir-brian-souter-the-life-of-b...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

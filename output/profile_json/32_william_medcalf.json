@@ -1,0 +1,173 @@
+{
+  "generated_for": "William Medcalf",
+  "generated_at": "2026-07-06T18:42:55.720064+00:00",
+  "source_fanout": {
+    "query_person_name": "William Medcalf",
+    "query_company_name": "Vintage Bentley",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "32",
+    "final_selection": "SELECT",
+    "name": "William Medcalf",
+    "clean_name": "William Medcalf",
+    "firm": "Vintage Bentley (William Medcalf Limited)",
+    "clean_company": "Vintage Bentley",
+    "role": "Founder/Owner, Vintage Bentley",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "45",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [
+      "https://uk.linkedin.com/in/william-medcalf-14305617"
+    ],
+    "notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "success",
+    "request": {
+      "fullName": "William Medcalf",
+      "companyName": "Vintage Bentley",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "William Medcalf",
+          "companyName": "Vintage Bentley",
+          "type": "founder"
+        },
+        "warning": null,
+        "success": true
+      }
+    ],
+    "warning": null,
+    "summary": {
+      "fullName": "William Medcalf",
+      "employeeType": "founder",
+      "type": "founder",
+      "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+      "linkedinUrl": "https://www.linkedin.com/in/william-medcalf-14305617",
+      "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/william-medcalf-14305617\",\"linkedinPermalink\":\"william-medcalf-14305617\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+      "country": "United Kingdom",
+      "city": "Hill Brow",
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      }
+    },
+    "raw": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      },
+      "data": {
+        "kruncherEntityPersonId": null,
+        "employeeType": "founder",
+        "type": "founder",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+        "fullName": "William Medcalf",
+        "roleInCompany": null,
+        "tags": "[{\"key\":\"founder_classification\",\"label\":\"Sales Founder\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"crunchbase\",\"logic\":\"Classified as Sales founder based on career background\"},\"description\":\"Indicates the primary domain of the founder — e.g. Product, Sales, or Tech — based on their career background and skills.\"},{\"key\":\"years_working\",\"label\":\"32 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/william-medcalf-14305617\",\"linkedinPermalink\":\"william-medcalf-14305617\"},\"description\":\"Total years of professional work experience across all roles and companies.\"}]",
+        "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/william-medcalf-14305617\"}]",
+        "highlights": "[\"Founder and owner of the vintage car company Vintage Bentley.\",\"Successfully operated a specialized vintage car business for over three decades.\",\"Maintained a long-standing reputation in the vintage automotive industry.\"]",
+        "pastExperience": "[{\"role\":\"Owner\",\"name\":\"Vintage Bentley  . undefined\",\"logo\":\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/vintage_bentley____undefined_logo_linkedinapi_png\",\"website_url\":\"https://vintagebentley.com\",\"startDate\":\"01/1994\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":\"80320011\",\"isCurrent\":false}]",
+        "education": "[]",
+        "shortBio": "Founder and owner of Vintage Bentley, specializing in the restoration and sale of vintage automobiles.",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "city": "Hill Brow",
+        "addressWithoutCountry": "Hill Brow",
+        "emailAddress": null,
+        "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":null,\"row_number\":0,\"row_display\":false},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":null,\"row_number\":null,\"row_display\":false},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":null,\"row_number\":0,\"row_display\":false}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":\"32 Years\",\"row_number\":32},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":1,\"row_number\":1},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"390 Months\",\"row_number\":390.0780287474333},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"Vintage Bentley  . undefined, Owner\",\"row_number\":null}]}]",
+        "skillSummary": "[{\"label\":\"Automotive\",\"list_of_skills\":\"Vintage car restoration, automotive sales, classic vehicle maintenance\"},{\"label\":\"Business Management\",\"list_of_skills\":\"Entrepreneurship, business ownership, operations management\"},{\"label\":\"Sales\",\"list_of_skills\":\"Luxury vehicle sales, client relationship management\"}]",
+        "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+        "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**Vintage Bentley  . undefined, Owner** • (Jan 1994 - Present) • 32 Years 6 Months\"]}",
+        "educationFormatted": "{\"more\":null,\"list\":[]}",
+        "salaryEstimated": "{\"value\":13333,\"label\":\"$13,300 USD/month\"}",
+        "linkedinConnection": 122,
+        "linkedinFollowers": 155,
+        "yearOfBirth": "1972",
+        "startupFullTime": true,
+        "salesExperience": true,
+        "yearSalesExperience": 32,
+        "name": "William",
+        "surname": "Medcalf",
+        "linkedinUrl": "https://www.linkedin.com/in/william-medcalf-14305617",
+        "description": "Founder, Vintage Bentley",
+        "source": "person_research_api",
+        "key": "person_research_api_william_medcalf",
+        "isCurrentEmployee": true,
+        "isPartTime": false,
+        "status": "complete",
+        "alternativeProfiles": "null",
+        "currentCompany": "null"
+      },
+      "pagination": null
+    }
+  },
+  "combined_profile": {
+    "name": "William Medcalf",
+    "organization": "Vintage Bentley",
+    "role": "Founder/Owner, Vintage Bentley",
+    "category": "Founder/Owner/Principal",
+    "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/william-medcalf-14305617_logo_linkedinapi_png",
+    "linkedin_url": "https://www.linkedin.com/in/william-medcalf-14305617",
+    "kruncher_full_name": "William Medcalf",
+    "kruncher_company_name": null,
+    "kruncher_employee_type": "founder",
+    "events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [
+      "https://uk.linkedin.com/in/william-medcalf-14305617"
+    ],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": null
+  },
+  "csv_source_table": {
+    "Overall Rank": "32",
+    "Final Selection": "SELECT",
+    "Name": "William Medcalf",
+    "Clean Name": "William Medcalf",
+    "Firm": "Vintage Bentley (William Medcalf Limited)",
+    "Clean Company": "Vintage Bentley",
+    "Role": "Founder/Owner, Vintage Bentley",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2023, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://uk.linkedin.com/in/william-medcalf-14305617",
+    "Notes": "Car: Bentley 'Barnato Hassan Special'. entrant+driver",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

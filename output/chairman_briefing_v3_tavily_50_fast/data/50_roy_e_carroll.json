@@ -1,0 +1,313 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Roy E. Carroll"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Privately owned real-estate development and management platform",
+        "Luxury multifamily, mixed-use, hotels and industrial property experience",
+        "UHNW mobility and yacht/luxury hospitality signal"
+      ],
+      "chairman_hook": "“You appear to have built a rare single-owner real-estate platform across development, ownership and management; Abu Dhabi is very interested in principals who can move from capital to execution.”",
+      "business_opportunity": "Position ADGM as a holding, SPV and family-office structuring base if he is considering non-US real-estate, hospitality or luxury-asset diversification.",
+      "uae_abu_dhabi_bridge": "No direct UAE/Abu Dhabi/ADGM link is evidenced in the provided searches; strongest bridge is international real-estate structuring plus luxury mobility.",
+      "latest_or_historical_signal": "Input notes say yacht Q cruised the Solent and anchored off Ryde in Nov 2025, giving a concrete luxury-mobility opening if confirmed.",
+      "research_gaps_that_matter": [
+        "Confirm any direct UAE, Abu Dhabi or ADGM touchpoints before implying regional familiarity.",
+        "Confirm current Forbes net-worth value; extracted evidence identifies profile but does not verify an amount.",
+        "Confirm primary source for yacht Q ownership and Nov 2025 Solent sighting before using the yacht line.",
+        "Complete sanctions, adverse media, litigation and register screening; no usable clearance evidence is provided."
+      ]
+    },
+    "bio_information": {
+      "name": "Roy E. Carroll",
+      "primary_role": "Owner, The Carroll Companies",
+      "organization": "The Carroll Companies",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Confirmed/near-certain attendee; private real-estate principal with yacht/luxury signals and no",
+      "quick_bio": "Greensboro-based real-estate owner/founder behind The Carroll Companies, described as a private development and management platform spanning luxury multifamily, mixed-use, retail, industrial, offices and hotels.",
+      "purpose_of_meeting": "Discover whether a self-funded US real-estate principal wants Abu Dhabi as a base for international holding, family-office or hospitality-led expansion.",
+      "source_of_wealth": "Private real-estate development, ownership and management through The Carroll Companies; current personal net worth not verified in extracted evidence.",
+      "career_highlights": [
+        "Built The Carroll Companies from Greensboro roots into a private development/management platform; founding year should be verified because sources vary between 1983 and.",
+        "Company profile cites luxury multifamily, mixed-use lifestyle centers, retail, industrial, offices and hotels - relevant to Abu Dhabi placemaking, logistics and hospitality conversations.",
+        "Carroll International Investments states over $4bn real-estate assets under sole ownership - signals principal-capital decision speed, but current value needs verification."
+      ],
+      "personal_life": [
+        "Direct UAE/Abu Dhabi link is not evidenced; use a capability bridge, not a relationship claim.",
+        "Yacht Q, ex-Ragnar, reportedly cruised the Solent and anchored off Ryde in Nov 2025 - luxury mobility hook.",
+        "Carroll International Switzerland/Investments suggests international structuring exposure; confirm before discussing ADGM family-office fit."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood-adjacent yacht presence and UHNW mobility pattern -> convert Yas/F1 hospitality into a curated Abu Dhabi visit.",
+        "Wealth & Family Offices: sole-owner real-estate platform and international Swiss vehicle -> position ADGM SPVs/family-office structuring for global property holdings.",
+        "Luxury Tourism & Hospitality: hotel, luxury multifamily and mixed-use experience -> test Abu Dhabi branded-residence or hospitality-led placemaking replication."
+      ],
+      "icebreakers": "Yacht angle: “I understand Q has been in the Solent -> connect this to an ADGM next step; Paddock angle: have you brought her to the Gulf?” -> invite Abu Dhabi marina/F1 hospitality; Builder angle: “You kept development, ownership and management under one roof - what made that discipline work?” -> connect to ADGM principal-capital structuring; Abu Dhabi angle: “We found no public UAE footprint -> connect this to an ADGM next step",
+      "red_flags": "No sanctions/PEP result provided; no adverse media, litigation or register checks evidenced here. Treat as un-cleared until standard screening is completed.",
+      "footnote_1": "Carroll International/LinkedIn/LoopNet evidence; founding year varies across sources.",
+      "footnote_2": "Q/Solent sighting comes from input notes; primary article URL not supplied.",
+      "footnote_3": "Forbes profile found, but current net-worth value was not verified in extracted text."
+    },
+    "data_quality_flags": [
+      "Kruncher person research failed due to timeout; no enriched person profile or image available.",
+      "No direct Abu Dhabi, UAE or ADGM link found in provided evidence.",
+      "Financial data is mixed: company asset references exist, but verified current personal net worth is not extracted.",
+      "Founding year differs across sources: 1983 in LoopNet/Instagram snippets, 1985 in LinkedIn company data.",
+      "Sanctions, PEP, adverse media, litigation and register screening are not evidenced in the input."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Roy E. Carroll",
+    "generated_at": "2026-07-06T18:44:10.327111+00:00",
+    "source_fanout": {
+      "query_person_name": "Roy E. Carroll",
+      "query_company_name": "The Carroll Companies",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "50",
+      "final_selection": "SELECT",
+      "name": "Roy E. Carroll",
+      "clean_name": "Roy E. Carroll",
+      "firm": "The Carroll Companies",
+      "clean_company": "The Carroll Companies",
+      "role": "Owner, The Carroll Companies (real estate)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 1 - confirmed / near-certain",
+      "identity_match": "A",
+      "selection_score": "40",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "The Carroll Companies — real-estate development/management portfolio",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "The Carroll Companies — real-estate development/management portfolio",
+      "verified_metric_type": "Net worth / private real estate scale",
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/profile/roy-carroll/",
+        "https://www.thecarrollcompanies.com/"
+      ],
+      "source_urls": [],
+      "notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+      "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Source identified; current value requires direct verification",
+      "verification_notes": "Private real estate wealth proxy, not AUM."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Roy E. Carroll",
+        "companyName": "The Carroll Companies",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Roy E. Carroll",
+            "companyName": "The Carroll Companies",
+            "type": "founder"
+          },
+          "warning": "Kruncher person research failed: ReadTimeout",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Roy E. Carroll",
+            "companyName": "The Carroll Companies",
+            "type": "employee"
+          },
+          "warning": "Kruncher person research failed: ReadTimeout",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher person research failed: ReadTimeout",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Roy E. Carroll",
+      "organization": "The Carroll Companies",
+      "role": "Owner, The Carroll Companies (real estate)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "The Carroll Companies — real-estate development/management portfolio",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Net worth / private real estate scale",
+      "source_urls": [],
+      "verified_metric_source_urls": [
+        "https://www.forbes.com/profile/roy-carroll/",
+        "https://www.thecarrollcompanies.com/"
+      ],
+      "notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+      "research_gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher person research failed: ReadTimeout"
+    },
+    "csv_source_table": {
+      "Overall Rank": "50",
+      "Final Selection": "SELECT",
+      "Name": "Roy E. Carroll",
+      "Clean Name": "Roy E. Carroll",
+      "Firm": "The Carroll Companies",
+      "Clean Company": "The Carroll Companies",
+      "Role": "Owner, The Carroll Companies (real estate)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 1 - confirmed / near-certain",
+      "Identity match": "A",
+      "Base Score": "6",
+      "Selection Score": "40",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "The Carroll Companies — real-estate development/management portfolio",
+      "Financial Basis": "AUM / finance metric from input",
+      "Goodwood Evidence #": "5",
+      "Notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+      "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "The Carroll Companies — real-estate development/management portfolio",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Verification Pass Status": "Source identified; current value requires direct verification",
+      "Verified Metric Type": "Net worth / private real estate scale",
+      "Verified Net Worth Currency": "USD",
+      "Verified Assets / Portfolio / Revenue Detail": "Forbes profile identified in earlier workflow; company is private real-estate platform. Exact current net worth/company assets require direct Forbes/company verification.",
+      "Verified Metric As-of Date": "Needs verification",
+      "Verified Metric Source URLs": "https://www.forbes.com/profile/roy-carroll/ | https://www.thecarrollcompanies.com/",
+      "Verification Notes": "Private real estate wealth proxy, not AUM."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Roy E. Carroll\" \"The Carroll Companies\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Roy E. Carroll\" \"The Carroll Companies\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"The Carroll Companies\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Roy E. Carroll\" \"The Carroll Companies\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Carroll International Investments",
+        "url": "https://www.carrollintervest.com/management-team.html",
+        "snippet": "As the Founder, President, and CEO of The Carroll Companies, Roy E. Carroll, II has successfully led the development and evolvement of an impressive real estate portfolio including commercial, residential, hotels and industrial properties. With over $4 billion in real estate assets under his sole ownership, Mr. Carroll is one of the United States' single largest real estate owners. Mr. Carroll serves on the High Point University Board of Trustees and is a member of the United Way Tocqueville Society. Blum is a board member of Carroll International Switzerland, and owns and manages FISCOM Consulting AG, a Swiss tax and accounting firm. As a CPA with deep experience in a variety of industries including real estate construction and development, manufacturing, and fintech, Brandon Hoffman has guided and advised companies from their start-up stages, through their mature operations, to final monetization or generational transfer of control.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Roy Carroll, II.",
+        "url": "https://www.forbes.com/profile/roy-carroll-ii",
+        "snippet": "[](https://www.forbes.com/search/?q=). *   [Billionaires](https://www.forbes.com/billionaires/). Billionaires[See All](https://www.forbes.com/billionaires/). *   [Forbes 400](https://www.forbes.com/forbes-400/). *   [Innovation](https://www.forbes.com/innovation/). Innovation[See All](https://www.forbes.com/innovation/). *   [AI](https://www.forbes.com/ai/). *   [Gaming](https://www.forbes.com/gaming/). *   [Cloud](https://www.forbes.com/cloud/). *   [Cybersecurity](https://www.forbes.com/cybersecurity/). *   [Healthcare](https://www.forbes.com/healthcare/). *   [Science](https://www.forbes.com/science/). *   [Transportation](https://www.forbes.com/transportation/). *   [Technology](https://www.forbes.com/sites/technology/). *   [Leadership](https://www.forbes.com/leadership/). Leadership[See All](https://www.forbes.com/leadership/). *   [Under 30](https://www.forbes.com/under30/). *   [Careers](https://www.forbes.com/careers/). *   [Education](https://www.forbes.com/education/). *   [ForbesWomen](https://www.forbes.com/forbeswomen/). *   [Money](https://www.forbes.com/money/). Money[See All](https://www.forbes.com/money/). *   [Fintech](https://www.forbes.com/fintech/). *   [Investing](https://www.forbes.com/investing/). *   [Markets](https://www.forbes.com/markets/). *   [Retirement](https://www.forbes.com/retirement/). *   [Taxes](https://www.forbes.com/taxes/). *   [Business](https://www.forbes.com/business/). Business[See All](https://www.forbes.com/business/). *   [Energy](https://www.forbes.com/energy/). *   [Law](https://www.forbes.com/law/). *   [Manufacturing](https://www.forbes.com/manufacturing/). *   [Media](https://www.forbes.com/media/). *   [Policy](https://www.forbes.com/policy/). *   [Retail](https://www.forbes.com/retail/). *   [SportsMoney](https://www.forbes.com/sportsmoney/). *   [Entrepreneurs](https://www.forbes.com/entrepreneurs/). *   [Lifestyle](https://www.forbes.com/lifestyle/). Lifestyle[See All](https://www.forbes.com/lifestyle/). *   [Arts](https://www.forbes.com/arts/). *   [Dining](https://www.forbes.com/dining/). *   [ForbesLife](https://www.forbes.com/forbeslife/). *   [Spirits](https://www.forbes.com/spirits/). *   [Travel](https://www.forbes.com/travel/). *   [Vices](https://www.forbes.com/vices/). *   [Real Estate](https://www.forbes.com/real-estate/). Real Estate[See All](https://www.forbes.com/real-estate/). *   [Forbes Vetted](https://www.forbes.com/vetted/). Forbes Vetted[See All](https://www.forbes.com/vetted/). *   [Home](https://www.forbes.com/vetted/home/). *   [Fashion](https://www.forbes.com/vetted/fashion/). *   [Clothing](https://www.forbes.com/vetted/fashion/clothing/). *   [Gear](https://www.forbes.com/vetted/gear/). *   [Travel](https://www.forbes.com/vetted/travel/). *   [Gifts](https://www.forbes.com/vetted/gifts/). *   [Deals](https://www.forbes.com/vetted/deals/). *   [Home](https://www.forbes.com/vetted/deals/home/). *   [Deals](https://www.forbes.com/vetted/deals/). Deals[See All](https://www.forbes.com/vetted/deals/). *   [30 Under 30](https://www.forbes.com/under30/). *   [50 Over 50](https://www.forbes.com/over-50/). *   [Top Colleges](https://www.forbes.com/top-colleges/). *   [Advisor](https://www.forbes.com/advisor/). Advisor[See All](https://www.forbes.com/advisor/). *   [Education](https://www.forbes.com/advisor/education/). *   [Health](https://www.forbes.com/health/). Health[See All](https://www.forbes.com/health/). *   [Forbes 101](https://www.forbes.com/forbes-101/). *   [Contact Us](https://www.forbes.com/contact/). *   [Tips](https://www.forbes.com/tips/). [#1651 in the world today](https://www.forbes.com/real-time-billionaires/). ### [Billionaires (2026)](https://www.forbes.com/billionaires/).",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "The Carroll Companies (@thecarrollcompanies) · Greensboro, NC",
+        "url": "https://www.instagram.com/thecarrollcompanies?hl=en",
+        "snippet": "The Carroll Companies was founded by Roy Carroll, II in 1983 with a commitment to surpassing industry expectations by providing innovative, cost-effective",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "The Carroll Companies - A family of companies dedicated to real estate development and management in various industry segments.",
+        "url": "https://www.linkedin.com/company/the-carroll-companies",
+        "snippet": "Overview:\nThe Carroll Companies include a collection of successful enterprises that are involved in diverse aspects of land development, construction, ownership, and management. This privately owned, in-house real estate development and management firm is based out of Greensboro, NC and is best known for its luxury multifamily developments and visionary mixed-use lifestyle centers. For over 30 years, the results-driven organization has been committed to surpassing expectations and achieving business success by providing innovative, cost-effective developments and services. The Carroll Companies continue to successfully expand their diversified portfolio, which now consists of retail centers, industrial parks, offices, and hotels. With over three decades of real estate development experience, The Carroll Companies now have over $4 billion in real estate assets that they own or currently have under development without outside equity or partners. OUR VISION At The Carroll Companies, our mission is: - To be the revolutionary force that guides the future of our industries through the convergence of our people, our ideas and a relentless pursuit of excellence. - To shape & lead each industry segment in which we operate. To create value for our customers & a dynamic work environment for our team members. - To achieve this focus on value, we will diligently work toward ensuring the highest level of efficiency throughout the organization in all we do. We will continue to be an innovative, relevant group of companies embracing these ideals to create growth & opportunity for all within the organization.\n\nWebsite: https://www.thecarrollcompanies.com/\nCrunchbase Url: N/A\nLinkedin Url: N/A\n\nIndustry:\nReal Estate\n\nCompany size:\n201-500 employees\n100 associated members (LinkedIn members who’ve listed The Carroll Companies as their current workplace on their profile)\n\nFounded:\n1985\n\nFunding:\nLast Round Date: N/A\nLast Round Type: N/A\nTotal Rounds: N/A\nLast Round Raised: N/A\n\nInvestors:\nN/A",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "The Carroll Companies - Greensboro, NC",
+        "url": "https://www.loopnet.com/company/the-carroll-companies/hk6vbv0l",
+        "snippet": "The Carroll Companies is a privately held real estate development and management firm founded in 1983 by Roy E. Carroll II in Greensboro, North Carolina.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Carroll International Investments",
+        "url": "https://www.carrollintervest.com/management-team.html",
+        "intent": "direct_abu_dhabi_link",
+        "text": "As the Founder, President, and CEO of The Carroll Companies, Roy E. Carroll, II has successfully led the development and evolvement of an impressive real estate portfolio including commercial, residential, hotels and industrial properties. With over $4 billion in real estate assets under his sole ownership, Mr. Carroll is one of the United States' single largest real estate owners. Mr. Carroll serves on the High Point University Board of Trustees and is a member of the United Way Tocqueville Society. Blum is a board member of Carroll International Switzerland, and owns and manages FISCOM Consulting AG, a Swiss tax and accounting firm. As a CPA with deep experience in a variety of industries including real estate construction and development, manufacturing, and fintech, Brandon Hoffman has guided and advised companies from their start-up stages, through their mature operations, to final monetization or generational transfer of control."
+      },
+      {
+        "title": "Roy Carroll, II.",
+        "url": "https://www.forbes.com/profile/roy-carroll-ii",
+        "intent": "direct_abu_dhabi_link",
+        "text": "[](https://www.forbes.com/search/?q=). *   [Billionaires](https://www.forbes.com/billionaires/). Billionaires[See All](https://www.forbes.com/billionaires/). *   [Forbes 400](https://www.forbes.com/forbes-400/). *   [Innovation](https://www.forbes.com/innovation/). Innovation[See All](https://www.forbes.com/innovation/). *   [AI](https://www.forbes.com/ai/). *   [Gaming](https://www.forbes.com/gaming/). *   [Cloud](https://www.forbes.com/cloud/). *   [Cybersecurity](https://www.forbes.com/cybersecurity/). *   [Healthcare](https://www.forbes.com/healthcare/). *   [Science](https://www.forbes.com/science/). *   [Transportation](https://www.forbes.com/transportation/). *   [Technology](https://www.forbes.com/sites/technology/). *   [Leadership](https://www.forbes.com/leadership/). Leadership[See All](https://www.forbes.com/leadership/). *   [Under 30](https://www.forbes.com/under30/). *   [Careers](https://www.forbes.com/careers/). *   [Education](https://www.forbes.com/education/). *   [ForbesWomen](https://www.forbes.com/forbeswomen/). *   [Money](https://www.forbes.com/money/). Money[See All](https://www.forbes.com/money/). *   [Fintech](https://www.forbes.com/fintech/). *   [Investing](https://www.forbes.com/investing/). *   [Markets](https://www.forbes.com/markets/). *   [Retirement](https://www.forbes.com/retirement/). *   [Taxes](https://www.forbes.com/taxes/). *   [Business](https://www.forbes.com/business/). Business[See All](https://www.forbes.com/business/). *   [Energy](https://www.forbes.com/energy/). *   [Law](https://www.forbes.com/law/). *   [Manufacturing](https://www.forbes.com/manufacturing/). *   [Media](https://www.forbes.com/media/). *   [Policy](https://www.forbes.com/policy/). *   [Retail](https://www.forbes.com/retail/). *   [SportsMoney](https://www.forbes.com/sportsmoney/). *   [Entrepreneurs](https://www.forbes.com/entrepreneurs/). *   [Lifestyle](https://www.forbes.com/lifestyle/). Lifestyle[See All](https://www.forbes.com/lifestyle/). *   [Arts](https://www.forbes.com/arts/). *   [Dining](https://www.forbes.com/dining/). *   [ForbesLife](https://www.forbes.com/forbeslife/). *   [Spirits](https://www.forbes.com/spirits/). *   [Travel](https://www.forbes.com/travel/). *   [Vices](https://www.forbes.com/vices/). *   [Real Estate](https://www.forbes.com/real-estate/). Real Estate[See All](https://www.forbes.com/real-estate/). *   [Forbes Vetted](https://www.forbes.com/vetted/). Forbes Vetted[See All](https://www.forbes.com/vetted/). "
+      },
+      {
+        "title": "The Carroll Companies (@thecarrollcompanies) · Greensboro, NC",
+        "url": "https://www.instagram.com/thecarrollcompanies?hl=en",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "The Carroll Companies was founded by Roy Carroll, II in 1983 with a commitment to surpassing industry expectations by providing innovative, cost-effective"
+      },
+      {
+        "title": "The Carroll Companies - A family of companies dedicated to real estate development and management in various industry segments.",
+        "url": "https://www.linkedin.com/company/the-carroll-companies",
+        "intent": "regional_precedent",
+        "text": "Overview:\nThe Carroll Companies include a collection of successful enterprises that are involved in diverse aspects of land development, construction, ownership, and management. This privately owned, in-house real estate development and management firm is based out of Greensboro, NC and is best known for its luxury multifamily developments and visionary mixed-use lifestyle centers. For over 30 years, the results-driven organization has been committed to surpassing expectations and achieving business success by providing innovative, cost-effective developments and services. The Carroll Companies continue to successfully expand their diversified portfolio, which now consists of retail centers, industrial parks, offices, and hotels. With over three decades of real estate development experience, The Carroll Companies now have over $4 billion in real estate assets that they own or currently have under development without outside equity or partners. OUR VISION At The Carroll Companies, our mission is: - To be the revolutionary force that guides the future of our industries through the convergence of our people, our ideas and a relentless pursuit of excellence. - To shape & lead each industry segment in which we operate. To create value for our customers & a dynamic work environment for our team members. - To achieve this focus on value, we will diligently work toward ensuring the highest level of efficiency throughout the organization in all we do. We will continue to be an innovative, relevant group of companies embracing these ideals to create growth & opportunity for all within the organization.\n\nWebsite: https://www.thecarrollcompanies.com/\nCrunchbase Url: N/A\nLinkedin Url: N/A\n\nIndustry:\nReal Estate\n\nCompany size:\n201-500 employees\n100 associated members (LinkedIn members who’ve listed The Carroll Companies as their current workplace on their profile)\n\nFounded:\n1985\n\nFunding:\nLast Round Date: N/A\nLast Round Type: N/A\nTotal Rounds: N/A\nLast Round Raised: N/A\n\nInvestors:\nN/A"
+      },
+      {
+        "title": "The Carroll Companies - Greensboro, NC",
+        "url": "https://www.loopnet.com/company/the-carroll-companies/hk6vbv0l",
+        "intent": "regional_precedent",
+        "text": "The Carroll Companies is a privately held real estate development and management firm founded in 1983 by Roy E. Carroll II in Greensboro, North Carolina."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "50",
+    "Final Selection": "SELECT",
+    "Name": "Roy E. Carroll",
+    "Clean Name": "Roy E. Carroll",
+    "Firm": "The Carroll Companies",
+    "Clean Company": "The Carroll Companies",
+    "Role": "Owner, The Carroll Companies (real estate)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 1 - confirmed / near-certain",
+    "Identity match": "A",
+    "Base Score": "6",
+    "Selection Score": "40",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "The Carroll Companies — real-estate development/management portfolio",
+    "Financial Basis": "AUM / finance metric from input",
+    "Goodwood Evidence #": "5",
+    "Notes": "yacht: Q (ex-Ragnar, 68m/224ft explorer, motor); US real-estate billionaire (The Carroll Companies, ~$2.6bn). CONFIRMED catchment sighting: Q cruised the Solent and anchored overnight off Ryde, Isle of Wight (Isle of Wight County Press, Nov 2025) - the closest thing to an AIS-verified visit in this list. Not UK-resident; vessel physically frequented the catchment.",
+    "Research Gaps": "LinkedIn missing; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "The Carroll Companies — real-estate development/management portfolio",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Verification Pass Status": "Source identified; current value requires direct verification",
+    "Verified Metric Type": "Net worth / private real estate scale",
+    "Verified Net Worth Currency": "USD",
+    "Verified Assets / Portfolio / Revenue Detail": "Forbes profile identified in earlier workflow; company is private real-estate platform. Exact current net worth/company assets require direct Forbes/company verification.",
+    "Verified Metric As-of Date": "Needs verification",
+    "Verified Metric Source URLs": "https://www.forbes.com/profile/roy-carroll/ | https://www.thecarrollcompanies.com/",
+    "Verification Notes": "Private real estate wealth proxy, not AUM."
+  }
+}

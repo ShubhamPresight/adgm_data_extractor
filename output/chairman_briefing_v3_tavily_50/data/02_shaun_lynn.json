@@ -1,0 +1,351 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Shaun Lynn"
+    },
+    "angle_discovery": {
+      "profile_archetype": "founder",
+      "most_relevant_themes": [
+        "Wholesale brokerage and market infrastructure",
+        "Founder-level BGC strategy access",
+        "Motorsport hospitality bridge via Goodwood/Audi R10 note"
+      ],
+      "chairman_hook": "“You have seen wholesale markets evolve from bond desks to brokerage technology; Abu Dhabi is trying to convene that same market-structure conversation with serious capital.”",
+      "business_opportunity": "Use Lynn as a founder-level sounding board on how ADGM can attract wholesale brokerage, fintech and market-infrastructure activity around Abu Dhabi capital-markets convening.",
+      "uae_abu_dhabi_bridge": "No direct UAE/ADGM link evidenced; strongest bridge is Goodwood 2021-2025 probable attendance and Audi R10 TDI entrant/driver note mapped to Yas Marina race-week convening.",
+      "latest_or_historical_signal": "2020 transition from President to Vice Chairman kept him involved in strategy and corporate development, making him more useful for strategic access than operations.",
+      "research_gaps_that_matter": [
+        "Confirm BGC’s current UAE/ADGM/DIFC presence before proposing a regulatory or licensing angle.",
+        "Confirm Shaun Lynn’s current role after the 2020 Vice Chairman transition; evidence provided does not prove current status.",
+        "Confirm Goodwood 2025 attendance and Audi R10 TDI ownership/entry before using the collector-motorsport opener.",
+        "Run fresh sanctions, adverse media, litigation and register checks; supplied data is not definitive clearance."
+      ]
+    },
+    "bio_information": {
+      "name": "Shaun Lynn",
+      "primary_role": "Vice Chairman, BGC Partners; former President",
+      "organization": "BGC Partners",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Tier A select: founder-level BGC executive with probable serial Goodwood",
+      "quick_bio": "Founder-leader of BGC Partners; transitioned from President to Vice Chairman in 2020 while staying on strategy and corporate development. Finance bridge plus Goodwood/Audi R10 note makes him a capital-markets and motorsport-hospitality contact.",
+      "purpose_of_meeting": "Use finance-market infrastructure credibility and motorsport affinity to open an ADGM/Abu Dhabi platform conversation; confirm UAE touchpoints first.",
+      "source_of_wealth": "Career in interdealer brokerage at BGC/Cantor; no verified personal wealth or equity data provided.",
+      "career_highlights": [
+        "2004-2020: President across BGC entities; long-tenure operator in global brokerage/fintech, relevant to ADGM market-infrastructure discussions.",
+        "2020: Appointed Vice Chairman, continuing on strategy and corporate development; access point for firm-level market expansion thinking.",
+        "1983-2004: Bond-broking progression from Purcell Graham/Fundamental Brokers to Cantor/BGC International; credibility with wholesale fixed-income market structure."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE link evidenced in supplied searches; avoid implying regional presence.",
+        "Goodwood 2021-2025 probable attendance plus Audi R10 TDI entrant/driver note creates motorsport bridge to Yas Marina.",
+        "London base appears in RocketReach snippet; nationality not confirmed, so use location-neutral framing."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Convert his Goodwood/Audi R10 interest into a Yas Marina finance-principals convening during Abu Dhabi race week.",
+        "Wealth & Family Offices: Use BGC founder-level network insight to stress-test ADGM’s wholesale brokerage and market-infrastructure proposition.",
+        "Luxury Tourism & Hospitality: Replicate Goodwood-style collector hospitality in Abu Dhabi, pairing race access with capital-markets programming for senior finance guests."
+      ],
+      "icebreakers": "Market structure: From BGC’s bond-broking roots, where do you see wholesale liquidity moving fastest in MENA?; Motorsport convening: Your Goodwood/Audi thread is distinctive - what would make Abu Dhabi race week valuable for finance principals, not just guests?",
+      "red_flags": "No sanctions/PEP data provided; no adverse media/litigation/register findings evidenced; Kruncher 404 is non-verification, not clearance.",
+      "footnote_1": "BGC 2020 release says Lynn became Vice Chairman, continuing strategy/corporate development.",
+      "footnote_2": "Comparably profile describes BGC servicing wholesale financial and real estate markets.",
+      "footnote_3": "Workbook notes Goodwood 2021-2025 and Audi R10 TDI entrant/driver; identity match B."
+    },
+    "data_quality_flags": [
+      "Financial metric describes company scale/AUM-like context, not personal net worth.",
+      "Identity match is B and Goodwood attendance is probable, not confirmed.",
+      "Kruncher returned 404; no validated portrait image available.",
+      "No direct UAE, Abu Dhabi or ADGM link was evidenced in supplied search results."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Shaun Lynn",
+    "generated_at": "2026-07-06T18:41:17.061178+00:00",
+    "source_fanout": {
+      "query_person_name": "Shaun Lynn",
+      "query_company_name": "BGC Partners",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "2",
+      "final_selection": "SELECT",
+      "name": "Shaun Lynn",
+      "clean_name": "Shaun Lynn",
+      "firm": "BGC Partners (BGC Group)",
+      "clean_company": "BGC Partners",
+      "role": "President / Vice Chairman, BGC Partners",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "68",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Senior principal / President of BGC Partners — global interdealer broker (mul...",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role"
+      ],
+      "source_urls": [
+        "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+        "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+        "https://uk.linkedin.com/in/shaun-lynn-36b25a167"
+      ],
+      "notes": "Car: Audi R10 TDI. entrant+driver",
+      "research_gaps": "Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Shaun Lynn",
+        "companyName": "BGC Partners",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Shaun Lynn",
+            "companyName": "BGC Partners",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Shaun Lynn",
+            "companyName": "BGC Partners",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Shaun Lynn",
+      "organization": "BGC Partners",
+      "role": "President / Vice Chairman, BGC Partners",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+        "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+        "https://uk.linkedin.com/in/shaun-lynn-36b25a167"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role"
+      ],
+      "notes": "Car: Audi R10 TDI. entrant+driver",
+      "research_gaps": "Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "2",
+      "Final Selection": "SELECT",
+      "Name": "Shaun Lynn",
+      "Clean Name": "Shaun Lynn",
+      "Firm": "BGC Partners (BGC Group)",
+      "Clean Company": "BGC Partners",
+      "Role": "President / Vice Chairman, BGC Partners",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "28",
+      "Selection Score": "68",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn | https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role | https://uk.linkedin.com/in/shaun-lynn-36b25a167",
+      "Notes": "Car: Audi R10 TDI. entrant+driver",
+      "Research Gaps": "Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "Senior principal / President of BGC Partners — global interdealer broker (mul...",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified Metric Source URLs": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Shaun Lynn\" \"BGC Partners\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Shaun Lynn\" \"BGC Partners\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"BGC Partners\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Shaun Lynn\" \"BGC Partners\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Shaun Lynn\" \"BGC Partners\" history founder ownership investment sponsorship"
+      },
+      {
+        "intent": "chairman_conversation_hook",
+        "query": "\"Shaun Lynn\" \"BGC Partners\" interview philanthropy sports luxury family office"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Shaun Lynn appointed Vice Chairman of BGC Partners and will transition from role as President",
+        "url": "https://www.prnewswire.com/news-releases/shaun-lynn-appointed-vice-chairman-of-bgc-partners-and-will-transition-from-role-as-president-301112455.html",
+        "snippet": "## News Releases Overview. ## Multimedia Gallery Overview. ## Auto & Transportation Overview. ## View All Auto & Transportation. ## Business Technology Overview. ## View All Business Technology. ## View All Entertain­ment & Media. ## Financial Services & Investing Overview. ## View All Financial Services & Investing. ## Business Technology. ## General Business Overview. ## View All General Business. ## Consumer Technology Overview. ## Consumer Technology. ## View All Consumer Technology. ## View All Energy & Natural Resources. ## View All Environ­ment. ## Consumer Products & Retail Overview. ## View All Consumer Products & Retail. ## View All Health. ## View All Sports. (NASDAQ: BGCP) (\"BGC Partners\" or \"BGC\" or the \"Company\"), a leading global brokerage and financial technology company, today announced that Shaun Lynn has been appointed Vice Chairman of the Company, and will transition from his current role of President, effective October 1, 2020. **About BGC Partners, Inc.**BGC Partners is a leading global brokerage and financial technology company.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Shaun Lynn Email & Phone Number - RocketReach",
+        "url": "https://rocketreach.co/shaun-lynn-email_11347748",
+        "snippet": "Shaun Lynn, based in London, GB, is currently a President at BGC Partners. With a robust skill set that includes Microsoft Office, Strategic Planning,",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "BGC Partners Appoints its President Shaun Lynn as Vice Chairman",
+        "url": "https://www.financemagnates.com/executives/moves/bgc-partners-appoints-its-president-shaun-lynn-as-vice-chairman",
+        "snippet": ">  BGC Partners Appoints its President Shaun Lynn as Vice Chairman. * Lynn will transition into his new role on the 1st of October 2020. BGC Partners, Inc. recently announced that its current President, Shaun Lynn, has been appointed as Vice Chairman of the global brokerage and technology company. Despite changing his position next month, Lynn will continue to work for BGC Partners on matters including strategy and corporate development, the company announced in a statement on Friday. ## Shaun Lynn Is a Founder of BGC Partners. Commenting on the change, Howard Lutnick, Chairman of the Board and Chief Executive Officer of BGC said in the statement: \"I want to thank Shaun for his incredible contributions as a founder and leader of BGC Partners. I look forward to continuing to work with him on the strategic vision of the firm and to advance our business objectives in his new capacity as Vice Chairman.\".",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Shaun-Lynn-BGC - The TRADE",
+        "url": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role/shaun-lynn-bgc",
+        "snippet": "Interdealer broker BGC Partners has confirmed that Shaun Lynn will step down as president of the firm and transition to vice chairman role from 1 October.",
+        "intent": "latest_relevant_news"
+      },
+      {
+        "title": "Shaun Lynn — President at BGC Partners - Comparably",
+        "url": "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+        "snippet": "BGC Partners, Inc. is a leading global brokerage company servicing the wholesale financial and real estate markets. Shaun Lynn — President at BGC Partners. ## Executive Bio. Lynn has been the President of BGC Partners, Inc. Mr. Lynn oversees the BGC Partners??? He is responsible with his management team for the BGC Partners??? Mr. Lynn serves as the President of BGC Brokers L.P. Mr. Lynn has been the President at BGC Group, including BGCI, since 2004. He served as President of BGC Partners L.P. since 2004. Mr. Lynn served as Executive Managing Director of BGC International (formerly, Cantor Fitzgerald International International) from 2002 to 2004, where he held management positions of increasing responsibility including leading its Eurobond desk after joining that firm in 1989 as a German Govt Bond broker. Prior to joining Cantor Fitzgerald in 1989, he served as a Desk Head for Fundamental Brokers International in 1989 and was Associate Director in charge of broking at Purcell Graham Inc., from 1983 to 1989.",
+        "intent": "historical_signal"
+      },
+      {
+        "title": "34 Annual Charity Day At Bgc Brokers LP Images and Stock Photos",
+        "url": "https://www.gettyimages.com/photos/annual-charity-day-at-bgc-brokers-l-p",
+        "snippet": "Shaun D. Lynn, president of BGC Partners Inc, speaks during an interview. Lynn, president of BGC Partners Inc, speaks during an interview after attending a",
+        "intent": "chairman_conversation_hook"
+      },
+      {
+        "title": "BGC Partners' & Cantor Fitzgerald's Charity Day Drives Impact ...",
+        "url": "https://www.multivu.com/players/English/8526452-bgc-partners-2019-charity-day",
+        "snippet": "Charity Day enables us to create a lasting impact locally and globally,” said Shaun D. Lynn, President of BGC Partners. “We are grateful to",
+        "intent": "chairman_conversation_hook"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Shaun Lynn appointed Vice Chairman of BGC Partners and will transition from role as President",
+        "url": "https://www.prnewswire.com/news-releases/shaun-lynn-appointed-vice-chairman-of-bgc-partners-and-will-transition-from-role-as-president-301112455.html",
+        "intent": "direct_abu_dhabi_link",
+        "text": "## News Releases Overview. ## Multimedia Gallery Overview. ## Auto & Transportation Overview. ## View All Auto & Transportation. ## Business Technology Overview. ## View All Business Technology. ## View All Entertain­ment & Media. ## Financial Services & Investing Overview. ## View All Financial Services & Investing. ## Business Technology. ## General Business Overview. ## View All General Business. ## Consumer Technology Overview. ## Consumer Technology. ## View All Consumer Technology. ## View All Energy & Natural Resources. ## View All Environ­ment. ## Consumer Products & Retail Overview. ## View All Consumer Products & Retail. ## View All Health. ## View All Sports. (NASDAQ: BGCP) (\"BGC Partners\" or \"BGC\" or the \"Company\"), a leading global brokerage and financial technology company, today announced that Shaun Lynn has been appointed Vice Chairman of the Company, and will transition from his current role of President, effective October 1, 2020. **About BGC Partners, Inc.**BGC Partners is a leading global brokerage and financial technology company."
+      },
+      {
+        "title": "Shaun Lynn Email & Phone Number - RocketReach",
+        "url": "https://rocketreach.co/shaun-lynn-email_11347748",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Shaun Lynn, based in London, GB, is currently a President at BGC Partners. With a robust skill set that includes Microsoft Office, Strategic Planning,"
+      },
+      {
+        "title": "BGC Partners Appoints its President Shaun Lynn as Vice Chairman",
+        "url": "https://www.financemagnates.com/executives/moves/bgc-partners-appoints-its-president-shaun-lynn-as-vice-chairman",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": ">  BGC Partners Appoints its President Shaun Lynn as Vice Chairman. * Lynn will transition into his new role on the 1st of October 2020. BGC Partners, Inc. recently announced that its current President, Shaun Lynn, has been appointed as Vice Chairman of the global brokerage and technology company. Despite changing his position next month, Lynn will continue to work for BGC Partners on matters including strategy and corporate development, the company announced in a statement on Friday. ## Shaun Lynn Is a Founder of BGC Partners. Commenting on the change, Howard Lutnick, Chairman of the Board and Chief Executive Officer of BGC said in the statement: \"I want to thank Shaun for his incredible contributions as a founder and leader of BGC Partners. I look forward to continuing to work with him on the strategic vision of the firm and to advance our business objectives in his new capacity as Vice Chairman.\"."
+      },
+      {
+        "title": "Shaun-Lynn-BGC - The TRADE",
+        "url": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role/shaun-lynn-bgc",
+        "intent": "latest_relevant_news",
+        "text": "Interdealer broker BGC Partners has confirmed that Shaun Lynn will step down as president of the firm and transition to vice chairman role from 1 October."
+      },
+      {
+        "title": "Shaun Lynn — President at BGC Partners - Comparably",
+        "url": "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn",
+        "intent": "historical_signal",
+        "text": "BGC Partners, Inc. is a leading global brokerage company servicing the wholesale financial and real estate markets. Shaun Lynn — President at BGC Partners. ## Executive Bio. Lynn has been the President of BGC Partners, Inc. Mr. Lynn oversees the BGC Partners??? He is responsible with his management team for the BGC Partners??? Mr. Lynn serves as the President of BGC Brokers L.P. Mr. Lynn has been the President at BGC Group, including BGCI, since 2004. He served as President of BGC Partners L.P. since 2004. Mr. Lynn served as Executive Managing Director of BGC International (formerly, Cantor Fitzgerald International International) from 2002 to 2004, where he held management positions of increasing responsibility including leading its Eurobond desk after joining that firm in 1989 as a German Govt Bond broker. Prior to joining Cantor Fitzgerald in 1989, he served as a Desk Head for Fundamental Brokers International in 1989 and was Associate Director in charge of broking at Purcell Graham Inc., from 1983 to 1989."
+      },
+      {
+        "title": "34 Annual Charity Day At Bgc Brokers LP Images and Stock Photos",
+        "url": "https://www.gettyimages.com/photos/annual-charity-day-at-bgc-brokers-l-p",
+        "intent": "chairman_conversation_hook",
+        "text": "Shaun D. Lynn, president of BGC Partners Inc, speaks during an interview. Lynn, president of BGC Partners Inc, speaks during an interview after attending a"
+      },
+      {
+        "title": "BGC Partners' & Cantor Fitzgerald's Charity Day Drives Impact ...",
+        "url": "https://www.multivu.com/players/English/8526452-bgc-partners-2019-charity-day",
+        "intent": "chairman_conversation_hook",
+        "text": "Charity Day enables us to create a lasting impact locally and globally,” said Shaun D. Lynn, President of BGC Partners. “We are grateful to"
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "2",
+    "Final Selection": "SELECT",
+    "Name": "Shaun Lynn",
+    "Clean Name": "Shaun Lynn",
+    "Firm": "BGC Partners (BGC Group)",
+    "Clean Company": "BGC Partners",
+    "Role": "President / Vice Chairman, BGC Partners",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2021, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "28",
+    "Selection Score": "68",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Senior principal / President of BGC Partners — global interdealer broker (multi-billion-revenue brokerage)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.comparably.com/companies/bgc-partners/shaun-d-lynn | https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role | https://uk.linkedin.com/in/shaun-lynn-36b25a167",
+    "Notes": "Car: Audi R10 TDI. entrant+driver",
+    "Research Gaps": "Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Senior principal / President of BGC Partners — global interdealer broker (mul...",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified Metric Source URLs": "https://www.thetradenews.com/bgc-veteran-and-president-to-step-down-from-role",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

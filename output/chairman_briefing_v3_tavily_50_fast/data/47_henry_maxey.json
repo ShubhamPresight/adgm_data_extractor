@@ -1,0 +1,333 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Henry Maxey"
+    },
+    "angle_discovery": {
+      "profile_archetype": "private capital principal",
+      "most_relevant_themes": [
+        "long-tenured investment leadership at Ruffer",
+        "succession to Chairman & Co-CIO role from 2026",
+        "defensive asset-management perspective for Gulf allocators"
+      ],
+      "chairman_hook": "Congratulate him on the 2026 Chairman & Co-CIO transition and ask how Ruffer’s defensive, long-cycle investment approach reads the Gulf capital cycle.",
+      "business_opportunity": "Position ADGM as a regulated Abu Dhabi convening and access platform for Ruffer-style global asset managers engaging sovereign, institutional and private-wealth allocators.",
+      "uae_abu_dhabi_bridge": "No direct Henry Maxey/Ruffer Abu Dhabi or UAE activity is evidenced in the provided sources; bridge via GCC allocator demand and ADGM’s asset-management ecosystem.",
+      "latest_or_historical_signal": "Useful signal: LSE notice in July 2024 reported a Henry Maxey share purchase as Ruffer CIO, showing alignment with the investment vehicle he helps manage.",
+      "research_gaps_that_matter": [
+        "Confirm any existing Ruffer clients, mandates or regulatory activity in ADGM/UAE before suggesting a concrete expansion ask.",
+        "Verify current 2026 title and responsibilities directly from Ruffer before framing him as Chairman in-room.",
+        "LinkedIn/Kruncher did not validate a profile; confirm identity and attendance because the source workbook marks attendance as speculative."
+      ]
+    },
+    "bio_information": {
+      "name": "Henry Maxey",
+      "primary_role": "Chairman & Co-CIO",
+      "organization": "Ruffer LLP",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed (public scale: Ruffer Group AUM exceeded £18.8bn (30 Sep)",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Ruffer’s scale and Maxey’s 2026 leadership transition make him relevant",
+      "quick_bio": "Long-serving Ruffer investment leader: joined in 1998, Executive Committee from 2006, CIO from 2010, CEO 2012 - 2017, and Chairman & Co-CIO from 2026.",
+      "purpose_of_meeting": "Build a relationship with a defensive global asset manager and test appetite for Abu Dhabi allocator engagement through ADGM.",
+      "source_of_wealth": "Professional investment management compensation and partnership economics at Ruffer; personal wealth not publicly disclosed.",
+      "career_highlights": [
+        "Joined Ruffer in 1998 and reached Executive Committee in 2006 -> useful as a long-memory voice on institutional investor cycles.",
+        "Became CIO in 2010 and CEO in 2012 - 2017 -> can discuss both portfolio conviction and firm-building decisions.",
+        "Reported July 2024 Ruffer Investment Company share purchase as CIO -> alignment signal the Chairman can use to discuss conviction and client trust."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi/UAE link not evidenced in provided sources; avoid implying prior regional relationship.",
+        "Strongest bridge is institutional: Ruffer’s £18.8bn AUM scale fits ADGM’s global asset-manager and allocator ecosystem.",
+        "Nationality not confirmed in evidence; use London/Ruffer affiliation rather than personal origin."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: no motorsport asset evidenced; Ruffer’s public-markets lens -> invite views on investable mobility themes around Abu Dhabi’s events economy.",
+        "Wealth & Family Offices: £18.8bn Ruffer Group AUM evidenced -> ADGM can position Abu Dhabi as a GCC allocator and private-wealth access point.",
+        "Luxury Tourism & Hospitality: no personal hospitality holdings evidenced -> use Abu Dhabi convening around premium events to deepen institutional relationships, not as an investment claim."
+      ],
+      "icebreakers": "ADGM angle: “How should Abu Dhabi make itself more useful to long-horizon managers like Ruffer?” -> test expansion criteria; CIO angle: “Your 2024 share purchase signalled conviction - what builds allocator trust now?” -> discuss alignment; Second-act angle: “As you move into Chairman & Co-CIO, what partnerships matter most?” -> identify actionable follow-up",
+      "red_flags": "Workbook says sanctions/PEP no match; no adverse media/litigation/register evidence provided; treat as screening gap, not clearance.",
+      "footnote_1": "Ruffer profile: joined 1998; Executive Committee 2006; CIO 2010; CEO from 2012.",
+      "footnote_2": "Workbook cites Ruffer Group AUM above £18.8bn at 30 Sep 2025; verify source-level.",
+      "footnote_3": "LSE July 2024 notice cites Henry Maxey, CIO, share purchase in Ruffer Investment Company."
+    },
+    "data_quality_flags": [
+      "No verified personal net worth estimate provided; AUM is not personal wealth.",
+      "No portrait URL tied to Henry Maxey provided.",
+      "Kruncher returned no person match; LinkedIn missing.",
+      "Attendance probability is Tier 4 - speculative.",
+      "Direct UAE/Abu Dhabi/ADGM link not evidenced in provided sources.",
+      "Sanctions/PEP no match is not definitive clearance."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Henry Maxey",
+    "generated_at": "2026-07-06T18:43:39.046644+00:00",
+    "source_fanout": {
+      "query_person_name": "Henry Maxey",
+      "query_company_name": "Ruffer LLP",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "47",
+      "final_selection": "SELECT",
+      "name": "Henry Maxey",
+      "clean_name": "Henry Maxey",
+      "firm": "Ruffer LLP",
+      "clean_company": "Ruffer LLP",
+      "role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "B",
+      "selection_score": "41",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.ruffer.co.uk/en/about/whos-who",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+      "verified_metric_type": "AUM",
+      "verified_metric_source_urls": [
+        "https://www.ruffer.co.uk/en/about/whos-who"
+      ],
+      "source_urls": [
+        "https://www.ruffer.co.uk/en/about/whos-who",
+        "https://www.advratings.com/company/ruffer",
+        "https://www.linkedin.com/company/ruffer-llp",
+        "https://www.ruffer.co.uk"
+      ],
+      "notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Henry Maxey",
+        "companyName": "Ruffer LLP",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Henry Maxey",
+            "companyName": "Ruffer LLP",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Henry Maxey",
+            "companyName": "Ruffer LLP",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Henry Maxey",
+      "organization": "Ruffer LLP",
+      "role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "AUM",
+      "source_urls": [
+        "https://www.ruffer.co.uk/en/about/whos-who",
+        "https://www.advratings.com/company/ruffer",
+        "https://www.linkedin.com/company/ruffer-llp",
+        "https://www.ruffer.co.uk"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.ruffer.co.uk/en/about/whos-who"
+      ],
+      "notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "no match",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "47",
+      "Final Selection": "SELECT",
+      "Name": "Henry Maxey",
+      "Clean Name": "Henry Maxey",
+      "Firm": "Ruffer LLP",
+      "Clean Company": "Ruffer LLP",
+      "Role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "41",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.ruffer.co.uk/en/about/whos-who",
+      "Associated Org Match": "Ruffer LLP",
+      "Org Type": "fund",
+      "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+      "Sanctions/PEP": "no match",
+      "Goodwood Evidence #": "11",
+      "Source URLs": "https://www.ruffer.co.uk/en/about/whos-who | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+      "Notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "AUM Value": "18,800,000,000",
+      "AUM Currency": "GBP",
+      "AUM USD Approx": "23,876,000,000",
+      "Financial As-of / Date": "2025",
+      "Financial Scale Display": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+      "Financial Metric Notes": "Original source field from provided workbook.",
+      "Financial Source URL": "https://www.ruffer.co.uk/en/about/whos-who",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "AUM",
+      "Verified AUM / AUA Value": "18800000000",
+      "Verified AUM / AUA Currency": "GBP",
+      "Verified AUM / AUA USD Approx": "23876000000",
+      "Verified Metric As-of Date": "2025",
+      "Verified Metric Source URLs": "https://www.ruffer.co.uk/en/about/whos-who",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Henry Maxey\" \"Ruffer LLP\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Ruffer LLP\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Henry Maxey\" \"Ruffer LLP\" latest news investment partnership"
+      },
+      {
+        "intent": "historical_signal",
+        "query": "\"Henry Maxey\" \"Ruffer LLP\" history founder ownership investment sponsorship"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ruffer Chief Investment Officer Share Purchase - 07:00:06 31 Jul 2024",
+        "url": "https://www.londonstockexchange.com/news-article/RICA/ruffer-chief-investment-officer-share-purchase/16596640",
+        "snippet": "... Henry Maxey, Chief Investment Officer at Ruffer LLP, the Investment Manager of the company. Number of Shares. Price Per share. Date of",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Henry Maxey - Ruffer",
+        "url": "https://www.ruffer.co.uk/en/about/whos-who/henry-maxey",
+        "snippet": "Henry joined the Executive Committee in 2006 and became Chief Investment Officer in 2010. In 2012, he additionally became Chief Executive, a role he",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Abu Dhabi and Singapore Strengthen Alliance via SWFs (GlobalSWF)",
+        "url": "https://www.linkedin.com/posts/globalswf_abu-dhabi-and-singapore-strengthen-alliance-activity-7260049690191179776-yjBT",
+        "snippet": "Egypt and Saudi Arabia have officially entered into a modern Bilateral Investment Treaty (BIT), reinforcing legal protections and encouraging",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "M&A in the Middle East: AI, Financial Services and Energy ...",
+        "url": "https://www.jdsupra.com/legalnews/m-a-in-the-middle-east-ai-financial-6281761",
+        "snippet": "# M&A in the Middle East: AI, Financial Services and Energy Transition Lead the New Wave. In the first half of 2025, the Middle East’s M&A deal volumes grew by 19% — a significant growth relative to global M&A — according to analysis by professional services provider PwC. Driving this growth are the region’s sovereign wealth funds (SWFs) and state-owned enterprises (SOEs), which are putting into practice the policy of economic diversification adopted by the six member states of the Gulf Cooperation Council (GCC): Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE). In pursuit of this goal, the GCC has entered into partnerships for the development and financing of renewable energy projects in the region, with the Middle East on track to receive over $75.6 billion in renewable energy projects by 2030, according to a September 2024 report by the trade association Energy Industries Council.",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Ruffer Chief Investment Officer Share Purchase - 07:00:06 31 Jul 2024",
+        "url": "https://www.londonstockexchange.com/news-article/RICA/ruffer-chief-investment-officer-share-purchase/16596640",
+        "intent": "direct_abu_dhabi_link",
+        "text": "... Henry Maxey, Chief Investment Officer at Ruffer LLP, the Investment Manager of the company. Number of Shares. Price Per share. Date of"
+      },
+      {
+        "title": "Henry Maxey - Ruffer",
+        "url": "https://www.ruffer.co.uk/en/about/whos-who/henry-maxey",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Henry joined the Executive Committee in 2006 and became Chief Investment Officer in 2010. In 2012, he additionally became Chief Executive, a role he"
+      },
+      {
+        "title": "Abu Dhabi and Singapore Strengthen Alliance via SWFs (GlobalSWF)",
+        "url": "https://www.linkedin.com/posts/globalswf_abu-dhabi-and-singapore-strengthen-alliance-activity-7260049690191179776-yjBT",
+        "intent": "regional_precedent",
+        "text": "Egypt and Saudi Arabia have officially entered into a modern Bilateral Investment Treaty (BIT), reinforcing legal protections and encouraging"
+      },
+      {
+        "title": "M&A in the Middle East: AI, Financial Services and Energy ...",
+        "url": "https://www.jdsupra.com/legalnews/m-a-in-the-middle-east-ai-financial-6281761",
+        "intent": "regional_precedent",
+        "text": "# M&A in the Middle East: AI, Financial Services and Energy Transition Lead the New Wave. In the first half of 2025, the Middle East’s M&A deal volumes grew by 19% — a significant growth relative to global M&A — according to analysis by professional services provider PwC. Driving this growth are the region’s sovereign wealth funds (SWFs) and state-owned enterprises (SOEs), which are putting into practice the policy of economic diversification adopted by the six member states of the Gulf Cooperation Council (GCC): Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE). In pursuit of this goal, the GCC has entered into partnerships for the development and financing of renewable energy projects in the region, with the Middle East on track to receive over $75.6 billion in renewable energy projects by 2030, according to a September 2024 report by the trade association Energy Industries Council."
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "47",
+    "Final Selection": "SELECT",
+    "Name": "Henry Maxey",
+    "Clean Name": "Henry Maxey",
+    "Firm": "Ruffer LLP",
+    "Clean Company": "Ruffer LLP",
+    "Role": "Chairman & Co-CIO, Ruffer LLP (from 2026; joined 1998, CIO from 2010, CEO 2012–2017)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "41",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Associated Org Match": "Ruffer LLP",
+    "Org Type": "fund",
+    "Org Beneficial owner / principals": "LLP; Jonathan Ruffer (founder) principal",
+    "Sanctions/PEP": "no match",
+    "Goodwood Evidence #": "11",
+    "Source URLs": "https://www.ruffer.co.uk/en/about/whos-who | https://www.advratings.com/company/ruffer | https://www.linkedin.com/company/ruffer-llp | https://www.ruffer.co.uk",
+    "Notes": "CEO/CIO since 2012; becomes chairman from Jan 2026.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "AUM Value": "18,800,000,000",
+    "AUM Currency": "GBP",
+    "AUM USD Approx": "23,876,000,000",
+    "Financial As-of / Date": "2025",
+    "Financial Scale Display": "Ruffer Group AUM exceeded £18.8bn (30 Sep 2025); ~$24.9bn (May 2026)",
+    "Financial Metric Notes": "Original source field from provided workbook.",
+    "Financial Source URL": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "AUM",
+    "Verified AUM / AUA Value": "18800000000",
+    "Verified AUM / AUA Currency": "GBP",
+    "Verified AUM / AUA USD Approx": "23876000000",
+    "Verified Metric As-of Date": "2025",
+    "Verified Metric Source URLs": "https://www.ruffer.co.uk/en/about/whos-who",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Anthony Bamford"
+    },
+    "angle_discovery": {
+      "profile_archetype": "family office",
+      "most_relevant_themes": [
+        "family-controlled industrial enterprise",
+        "family-office capital and governance",
+        "Goodwood and historic Ferrari collector network",
+        "construction-equipment relevance to infrastructure"
+      ],
+      "chairman_hook": "Use the Goodwood/Ferrari heritage angle: “Goodwood shows how engineering heritage becomes an economic platform; Abu Dhabi can do that at Yas with global collectors.”",
+      "business_opportunity": "Position ADGM as a regional governance and co-investment base for Bamford family capital, while testing JCB-linked infrastructure and mobility opportunities in Abu Dhabi.",
+      "uae_abu_dhabi_bridge": "No direct Abu Dhabi/UAE/ADGM link is evidenced in supplied sources; strongest bridge is Goodwood-style motorsport/luxury convening plus JCB’s construction-equipment relevance.",
+      "latest_or_historical_signal": "Most useful signal is not news recency: probable Goodwood FoS 2022/2023 attendance and rare Ferrari collecting give the Chairman a credible luxury-motorsport opening.",
+      "research_gaps_that_matter": [
+        "Confirm any direct JCB, Bamford Family Office, or Anthony Bamford UAE/Abu Dhabi activity before implying existing local ties.",
+        "Confirm Goodwood attendance identity because source table marks Tier 2 probable and identity match B.",
+        "Verify the £9.45bn wealth-proxy source at original-source level before using any wealth figure.",
+        "Confirm who controls Bamford Family Office regional allocation decisions before pitching ADGM structuring."
+      ]
+    },
+    "bio_information": {
+      "name": "Anthony Bamford",
+      "primary_role": "Chairman, J.C. Bamford Excavators",
+      "organization": "J.C. Bamford Excavators Ltd",
+      "nationality": "British",
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Industrial-family principal",
+      "quick_bio": "JCB chairman and Baron Bamford; succeeded his father as chairman/managing director in 1975. Family-office and Goodwood/Ferrari collector signals make him relevant for ADGM capital and Abu Dhabi experience-economy discussions.",
+      "purpose_of_meeting": "Open a relationship around family-office structuring, infrastructure relevance, and translating Goodwood-style collector convening into Abu Dhabi.",
+      "source_of_wealth": "Bamford family interest in JCB; input notes assets managed via Bamford Family Office.",
+      "career_highlights": [
+        "Took over JCB from his father in 1975 at age 30 -> succession story opens family-enterprise governance discussion.",
+        "JCB is a heavy-equipment manufacturer -> practical angle for Abu Dhabi infrastructure and industrial-services ecosystem.",
+        "Known collector of early vintage Ferraris; supplied extract says uniquely associated with two 250 GTOs -> credible luxury/motorsport icebreaker."
+      ],
+      "personal_life": [
+        "No direct Abu Dhabi/UAE touchpoint evidenced in supplied sources; confirm before using a regional relationship angle.",
+        "Goodwood FoS 2022/2023 probable attendance offers a Yas event-economy bridge, not proof of local activity.",
+        "Rare historic Ferrari collecting profile can bridge to Abu Dhabi’s motorsport and luxury audience if interest is current."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Goodwood attendance signal plus Ferrari heritage collecting -> curate Yas-linked collector concours/paddock content for high-net-worth visitors.",
+        "Wealth & Family Offices: Bamford Family Office noted in source data -> position ADGM as regional governance and co-investment platform if mandate is confirmed.",
+        "Luxury Tourism & Hospitality: rare-car collecting profile -> build invitation-only heritage-automotive weekends around Abu Dhabi hotels, circuit access and collector travel."
+      ],
+      "icebreakers": "Yas angle: “Goodwood turns engineering heritage into a premium economic event -> connect this to an ADGM next step; Paddock angle: what would make Yas credible for your collector circle?” -> test a curated heritage-car weekend; Paddock angle: “Your Ferrari 250 GTO reputation travels ahead of you.” -> move from biography to collector-led convening; Second-act angle: “You took stewardship of JCB at 30 -> connect this to an ADGM next step",
+      "red_flags": "OpenSanctions possible PEP match; no supplied adverse-media, litigation or register-status evidence beyond that. Screen before formal ADGM/family-office discussion.",
+      "footnote_1": "Supplied Wikipedia extract: JCB chair; succeeded father in 1975.",
+      "footnote_2": "Source table: probable Goodwood FoS attendance 2022/2023; identity match B.",
+      "footnote_3": "Source table/OpenSanctions note: possible UK PEP match; not wrongdoing."
+    },
+    "data_quality_flags": [
+      "No direct Abu Dhabi, UAE, or ADGM link found in supplied evidence.",
+      "Kruncher returned 404/person not found; no external enriched profile available.",
+      "Goodwood attendance is Tier 2 probable with identity match B; confirm before making it central.",
+      "Workbook includes £9.45bn wealth proxy, but source-level verification is flagged as needed; not used as personal net worth.",
+      "LinkedIn missing in supplied profile."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Anthony Bamford",
+    "generated_at": "2026-07-06T18:41:41.287581+00:00",
+    "source_fanout": {
+      "query_person_name": "Anthony Bamford",
+      "query_company_name": "J.C. Bamford Excavators Ltd",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "6",
+      "final_selection": "SELECT",
+      "name": "Anthony Bamford",
+      "clean_name": "Anthony Bamford",
+      "firm": "J.C. Bamford Excavators Ltd (JCB) — Bamford family principal",
+      "clean_company": "J.C. Bamford Excavators Ltd",
+      "role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "57",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "£9.45 billion",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "£9.45 billion",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w..."
+      ],
+      "source_urls": [
+        "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+        "https://www.opensanctions.org/search/?q=Anthony%20Bamford",
+        "https://www.linkedin.com/company/wates/",
+        "https://www.wates.co.uk/"
+      ],
+      "notes": "JCB family; assets managed via the Bamford Family Office.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Anthony Bamford",
+        "companyName": "J.C. Bamford Excavators Ltd",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Anthony Bamford",
+            "companyName": "J.C. Bamford Excavators Ltd",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Anthony Bamford",
+            "companyName": "J.C. Bamford Excavators Ltd",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Anthony Bamford",
+      "organization": "J.C. Bamford Excavators Ltd",
+      "role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+      "financial_metric": "£9.45 billion",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+        "https://www.opensanctions.org/search/?q=Anthony%20Bamford",
+        "https://www.linkedin.com/company/wates/",
+        "https://www.wates.co.uk/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w..."
+      ],
+      "notes": "JCB family; assets managed via the Bamford Family Office.",
+      "research_gaps": "LinkedIn missing",
+      "sanctions_pep": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "6",
+      "Final Selection": "SELECT",
+      "Name": "Anthony Bamford",
+      "Clean Name": "Anthony Bamford",
+      "Firm": "J.C. Bamford Excavators Ltd (JCB) — Bamford family principal",
+      "Clean Company": "J.C. Bamford Excavators Ltd",
+      "Role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "26",
+      "Selection Score": "57",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "£9.45 billion",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+      "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+      "Org Type": "holding",
+      "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+      "Sanctions/PEP": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+      "Goodwood Evidence #": "20",
+      "Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed | https://www.opensanctions.org/search/?q=Anthony%20Bamford | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+      "Notes": "JCB family; assets managed via the Bamford Family Office.",
+      "Research Gaps": "LinkedIn missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "9,450,000,000",
+      "Net Worth Currency": "GBP",
+      "Net Worth USD Approx": "12,001,500,000",
+      "Financial Scale Display": "£9.45 billion",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "9450000000",
+      "Verified Net Worth Currency": "GBP",
+      "Verified Net Worth USD Approx": "12001500000",
+      "Verified Metric Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Anthony Bamford\" \"J.C. Bamford Excavators Ltd\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "capital_adgm_bridge",
+        "query": "\"Anthony Bamford\" \"J.C. Bamford Excavators Ltd\" ADGM Abu Dhabi fund family office investment"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"J.C. Bamford Excavators Ltd\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Anthony Bamford - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Bamford",
+        "snippet": "| Member of the House of Lords | |. **Anthony Paul Bamford, Baron Bamford** (born 23 October 1945), is a British billionaire businessman who is the chairman of J.C. Bamford Excavators Limited \"JCB (heavy equipment manufacturer)\") (JCB). He succeeded his father, Joseph Cyril Bamford, as chairman and managing director of the company in 1975, at the age of 30. Bamford was born on 23 October 1945 to Joseph Bamford and Marjorie Bamford (née Griffin). Outside of business, Bamford is a well-known collector of early vintage Ferraris, and is the only individual to own two Ferrari 250 GTOs. He was once the owner of a 1954 Mercedes-Benz W196 Grand Prix car raced by the five-time world champion Juan Manuel Fangio of Argentina, and in August 2006, he expressed an interest in purchasing Jaguar Cars but backed out when he was told the sale would also involve Land Rover, which he did not wish to buy.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Anthony Bamford - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Bamford",
+        "intent": "direct_abu_dhabi_link",
+        "text": "| Member of the House of Lords | |. **Anthony Paul Bamford, Baron Bamford** (born 23 October 1945), is a British billionaire businessman who is the chairman of J.C. Bamford Excavators Limited \"JCB (heavy equipment manufacturer)\") (JCB). He succeeded his father, Joseph Cyril Bamford, as chairman and managing director of the company in 1975, at the age of 30. Bamford was born on 23 October 1945 to Joseph Bamford and Marjorie Bamford (née Griffin). Outside of business, Bamford is a well-known collector of early vintage Ferraris, and is the only individual to own two Ferrari 250 GTOs. He was once the owner of a 1954 Mercedes-Benz W196 Grand Prix car raced by the five-time world champion Juan Manuel Fangio of Argentina, and in August 2006, he expressed an interest in purchasing Jaguar Cars but backed out when he was told the sale would also involve Land Rover, which he did not wish to buy."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "6",
+    "Final Selection": "SELECT",
+    "Name": "Anthony Bamford",
+    "Clean Name": "Anthony Bamford",
+    "Firm": "J.C. Bamford Excavators Ltd (JCB) — Bamford family principal",
+    "Clean Company": "J.C. Bamford Excavators Ltd",
+    "Role": "Chairman, J.C. Bamford Excavators (JCB); Baron Bamford",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood Festival of Speed 2022, Goodwood FoS 2022, Goodwood FoS 2023, Goodwood event (year unknown)",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "26",
+    "Selection Score": "57",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "£9.45 billion",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed",
+    "Associated Org Match": "Wates Group / Wates family (Wates Family Enterprise Trust)",
+    "Org Type": "holding",
+    "Org Beneficial owner / principals": "Wates family (fourth-generation)",
+    "Sanctions/PEP": "possible match: OpenSanctions lists an Anthony Bamford entry classified as Person/PEP (United Kingdom), consistent with his formal status as a member of the House of Lords (a political/public position), not any wrongdoing.",
+    "Goodwood Evidence #": "20",
+    "Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-west-midlands-revealed | https://www.opensanctions.org/search/?q=Anthony%20Bamford | https://www.linkedin.com/company/wates/ | https://www.wates.co.uk/",
+    "Notes": "JCB family; assets managed via the Bamford Family Office.",
+    "Research Gaps": "LinkedIn missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "9,450,000,000",
+    "Net Worth Currency": "GBP",
+    "Net Worth USD Approx": "12,001,500,000",
+    "Financial Scale Display": "£9.45 billion",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "9450000000",
+    "Verified Net Worth Currency": "GBP",
+    "Verified Net Worth USD Approx": "12001500000",
+    "Verified Metric Source URLs": "https://www.stourbridgenews.co.uk/news/25167358.sunday-times-rich-list-2025-w...",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Stefan Johansson"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "Former F1 credibility and driver-management network",
+        "Goodwood Festival of Speed / Porsche 930 TAG Turbo heritage-performance hook",
+        "Abu Dhabi GP soft-power and collector-experience bridge"
+      ],
+      "chairman_hook": "“I saw your Abu Dhabi season-finale post, and the Goodwood Porsche 930 TAG Turbo note stood out; how would you translate that heritage-performance energy to Yas?”",
+      "business_opportunity": "Position him as a curator/connector for a Goodwood-style heritage motorsport salon around Abu Dhabi GP, with ADGM hosting collectors, sponsors and mobility investors as a business-network layer.",
+      "uae_abu_dhabi_bridge": "Direct Abu Dhabi signal is limited to a Dec. 2025 Instagram snippet referencing the season finish in Abu Dhabi; no H3 Products UAE/ADGM business link is evidenced.",
+      "latest_or_historical_signal": "The strongest signal is not financial: a 33-year H3 Products owner profile, former F1 driver identity, and repeated Goodwood FoS 2023–2025 evidence create a credible collector-motorsport access angle.",
+      "research_gaps_that_matter": [
+        "Confirm whether H3 Products is active, what it sells, and whether it has UAE clients; this affects whether to pitch business setup or only an event/ambassador role.",
+        "Confirm the Goodwood FoS 2023–2025 participation records and the Porsche 930 TAG Turbo role before using it as the opening hook.",
+        "Confirm sanctions, adverse media, litigation and register status; provided input contains no reliable screening result.",
+        "Confirm whether the Dec. 2025 Abu Dhabi Instagram snippet is from his verified account before relying on it as a direct UAE bridge."
+      ]
+    },
+    "bio_information": {
+      "name": "Stefan Johansson",
+      "primary_role": "Owner",
+      "organization": "H3 Products, Inc",
+      "nationality": null,
+      "net_worth_label": "USD 5-15m",
+      "portrait_src": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png"
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png\" alt=\"Stefan Johansson headshot\" />",
+      "net_worth_phrase": "estimated wealth range USD 5-15m",
+      "meeting_reason": "Goodwood-connected motorsport insider",
+      "quick_bio": "Los Angeles-based owner of H3 Products since 1993; LinkedIn/Kruncher profile describes him as artist, designer/driver manager and former F1 driver with marketing, luxury goods and racing skills.",
+      "purpose_of_meeting": "Test a Goodwood-to-Yas classic-motorsport concept and whether his network can draw collectors, sponsors and ex-driver credibility.",
+      "source_of_wealth": "Override basis: estimated personal wealth range",
+      "career_highlights": [
+        "Owner of H3 Products since Jan. 1993 - three decades in one platform gives him continuity in brand, luxury goods and racing relationships.",
+        "Former professional Formula 1 racing driver per Kruncher - opens paddock credibility the Chairman can use beyond sponsor sales talk.",
+        "CSV notes him as Goodwood FoS named driver in a Porsche 930 TAG Turbo - natural bridge to heritage-performance activations."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi signal: Dec. 2025 Instagram snippet comments on the season finish in Abu Dhabi.",
+        "No evidenced ADGM/UAE business relationship for H3 Products; confirm before proposing regulatory or capital-markets angles.",
+        "Comparable bridge: repeated Goodwood presence suggests a Yas heritage-motorsport/collector format, not a finance pitch."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: former F1 driver plus Goodwood/Porsche 930 TAG Turbo hook -> curate Yas heritage-performance salon around Abu Dhabi GP.",
+        "Wealth & Family Offices: collector-motorsport access, not verified AUM -> use ADGM-hosted private dinner for collectors/sponsors, not investment qualification.",
+        "Luxury Tourism & Hospitality: luxury goods/brand-development skills from LinkedIn/Kruncher -> package Goodwood-style experiences into Yas/Saadiyat high-end visitor programming."
+      ],
+      "icebreakers": "Yas angle: “I saw your Abu Dhabi season-finale post - what makes Yas feel different from Goodwood?” -> shape a credible local activation; Paddock angle: “The Porsche 930 TAG Turbo is a serious Goodwood calling card.” -> discuss heritage-car curation; Second-act angle: “You’ve turned racing into art, design and management.” -> explore ambassador role beyond one event",
+      "red_flags": "No sanctions/PEP, adverse media, litigation or register checks evidenced in input; absence of a sanctions match is not clearance - confirm before formal engagement.",
+      "footnote_1": "LinkedIn/Kruncher: owner, Los Angeles, 33 years in role, skills and former F1 driver.",
+      "footnote_2": "Override: estimated personal wealth range; verify before external use",
+      "footnote_3": "Web extractor: Dec. 2025 Instagram snippet references Abu Dhabi season finish; no H3 UAE link found."
+    },
+    "data_quality_flags": [
+      "Identity match is B, not definitive; confirm this Stefan Johansson aligns with H3 Products and the Goodwood driver record.",
+      "Web evidence returned irrelevant H3 Secure and H3 Dynamics results; do not treat them as H3 Products regional precedent.",
+      "Net worth/AUM not found; do not infer wealth from follower count, salary estimate, directorship, ownership or company role.",
+      "Nationality is not explicitly evidenced in the provided input; use Los Angeles/United States location only.",
+      "Sanctions, adverse media, litigation and register checks are not evidenced in the provided input.",
+      "Wealth override supplied from output/profile_overrides.json; verify before external use."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Stefan Johansson",
+    "generated_at": "2026-07-06T18:42:54.740264+00:00",
+    "source_fanout": {
+      "query_person_name": "Stefan Johansson",
+      "query_company_name": "H3 Products, Inc",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "31",
+      "final_selection": "SELECT",
+      "name": "Stefan Johansson",
+      "clean_name": "Stefan Johansson",
+      "firm": "H3 Products, Inc",
+      "clean_company": "H3 Products, Inc",
+      "role": "Motorsport executive / founder, H3 Products",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+      "identity_match": "B",
+      "selection_score": "45",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "",
+      "financial_basis": "Not publicly disclosed in uploaded base list",
+      "financial_source": "",
+      "financial_metric_type": "Unknown / Other",
+      "financial_scale_display": "",
+      "verified_metric_type": "",
+      "verified_metric_source_urls": [],
+      "source_urls": [
+        "https://www.linkedin.com/in/sjohanssonf1"
+      ],
+      "notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+      "verification_notes": "No metric located in first pass."
+    },
+    "kruncher": {
+      "status": "success",
+      "request": {
+        "fullName": "Stefan Johansson",
+        "companyName": "H3 Products, Inc",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Stefan Johansson",
+            "companyName": "H3 Products, Inc",
+            "type": "founder"
+          },
+          "warning": null,
+          "success": true
+        }
+      ],
+      "warning": null,
+      "summary": {
+        "fullName": "Stefan Johansson",
+        "roleInCompany": "Owner",
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+        "linkedinUrl": "https://www.linkedin.com/in/sjohanssonf1",
+        "tags": "[{\"key\":\"years_same_industry\",\"label\":\"33 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"33 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"8K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "country": "United States",
+        "city": "Los Angeles",
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        }
+      },
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": null,
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+          "fullName": "Stefan Johansson",
+          "roleInCompany": "Owner",
+          "tags": "[{\"key\":\"years_same_industry\",\"label\":\"33 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"33 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"8K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/sjohanssonf1\"}]",
+          "highlights": "[\"Owner of H3 Products with expertise in brand development.\",\"Successfully managed brand development and marketing for H3 Products.\",\"Former professional Formula 1 racing driver.\"]",
+          "pastExperience": "[{\"role\":\"Owner\",\"name\":\"H3 Products, Inc\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":true},{\"role\":\"Owner\",\"name\":\"H3 Products, Inc . undefined\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false}]",
+          "education": "[]",
+          "shortBio": "Owner of H3 Products, former F1 driver, with expertise in marketing, brand development, and luxury goods.",
+          "country": "United States",
+          "countryCode": "US",
+          "city": "Los Angeles",
+          "addressWithoutCountry": "Los Angeles",
+          "emailAddress": null,
+          "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"33 Years\",\"row_number\":33,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"33 Years 6 Months\",\"row_number\":402,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"33 Years\",\"row_number\":33,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":2,\"row_number\":2},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"201 Months\",\"row_number\":201.03490759753595},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"H3 Products, Inc, Owner\",\"row_number\":null}]}]",
+          "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Marketing strategy, brand management, online advertising, marketing communications\"},{\"label\":\"Business\",\"list_of_skills\":\"Entrepreneurship, luxury goods, retail, e-commerce, merchandising\"},{\"label\":\"Sports\",\"list_of_skills\":\"Racing, sports management\"}]",
+          "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+          "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**H3 Products, Inc . undefined, Owner** • (Jan 1993 - Present) • 33 Years 6 Months\"]}",
+          "educationFormatted": "{\"more\":null,\"list\":[]}",
+          "salaryEstimated": "{\"value\":15416,\"label\":\"$15,400 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 8258,
+          "yearOfBirth": "1963",
+          "startupFullTime": true,
+          "salesExperience": null,
+          "yearSalesExperience": null,
+          "name": "Stefan",
+          "surname": "Johansson",
+          "linkedinUrl": "https://www.linkedin.com/in/sjohanssonf1",
+          "description": "Artist, Designer/Driver Manager and Former F1 Driver.",
+          "source": "person_research_api",
+          "key": "person_research_api_stefan_johansson",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": "null",
+          "currentCompany": "{\"role\":\"Owner\",\"name\":\"H3 Products, Inc\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":null}"
+        },
+        "pagination": null
+      }
+    },
+    "combined_profile": {
+      "name": "Stefan Johansson",
+      "organization": "H3 Products, Inc",
+      "role": "Owner",
+      "category": "Founder/Owner/Principal",
+      "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+      "linkedin_url": "https://www.linkedin.com/in/sjohanssonf1",
+      "kruncher_full_name": "Stefan Johansson",
+      "kruncher_company_name": null,
+      "kruncher_employee_type": "executive",
+      "events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "",
+      "financial_metric_type": "Unknown / Other",
+      "verified_metric_type": "",
+      "source_urls": [
+        "https://www.linkedin.com/in/sjohanssonf1"
+      ],
+      "verified_metric_source_urls": [],
+      "notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+      "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "sanctions_pep": "",
+      "kruncher_warning": null
+    },
+    "csv_source_table": {
+      "Overall Rank": "31",
+      "Final Selection": "SELECT",
+      "Name": "Stefan Johansson",
+      "Clean Name": "Stefan Johansson",
+      "Firm": "H3 Products, Inc",
+      "Clean Company": "H3 Products, Inc",
+      "Role": "Motorsport executive / founder, H3 Products",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+      "Identity match": "B",
+      "Base Score": "21",
+      "Selection Score": "45",
+      "Priority Tier": "Select - Tier A",
+      "Financial Basis": "Not publicly disclosed in uploaded base list",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.linkedin.com/in/sjohanssonf1",
+      "Notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+      "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Unknown / Other",
+      "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+      "Verification Notes": "No metric located in first pass."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Stefan Johansson\" \"H3 Products, Inc\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Stefan Johansson\" \"H3 Products, Inc\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"H3 Products, Inc\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Stefan Johansson\" \"H3 Products, Inc\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Industrial Revaluation 4.0 Transformation of Job market",
+        "url": "https://www.academia.edu/63315195/Industrial_Revaluation_4_0_Transformation_of_Job_market",
+        "snippet": "# Industrial Revaluation 4.0 Transformation of Job market. “The Future of Jobs: Employment, Skills and Workforce Strategy for the Fourth Industrial Revolution, a host of developments have moved the world of work into the ‘4th Industrial Revolution’ which will fundamentally alter the way we live, work, and relate to one another” [January 2016 report from the World Economic Forum (WEF)]. IR 4.0 is the subsystem of the fourth industrial revolution which started in Germany. It refers to the innovation changes toward automation and data exchange in manufacturing technologies, processes such as cyber-physical systems (CPS), Internet of Things (IoT), cloud computing, cognitive computing, and artificial Intelligence. The smart industrial revolution required machine learning and data analytical ability, which is part of Artificial Intelligence. The Fourth Industrial Revolution (Industry 4.0)-in a broad sense, characterizes the current trend in the enterprise business development through automation and data exchange, which includes cyber-physical systems, the Internet of Things and cloud computing.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "What a finish to the season in Abu Dhabi. Congrats ...",
+        "url": "https://www.instagram.com/p/DSAyjFmkiJ4",
+        "snippet": "837 likes, 7 comments - stefanjohanssonofficial on December 8, 2025: \"What a finish to the season in Abu Dhabi. Congrats to @lando and the",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Formula 4 UAE Championship 2024 calendar announced ...",
+        "url": "https://www.facebook.com/R2Race/posts/formula-4-uae-championship-2024-calendar-announcedalongside-abu-dhabi-grand-prix/855772505887403",
+        "snippet": "Formula 4 UAE Championship 2024 calendar announced alongside Abu Dhabi Grand Prix Trophy Race November showcase Five-round, 15-race calendar",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "H3 Secure - Company Profile & Contact Details",
+        "url": "https://www.gulfleads.ae/company/h3-secure-c2b74b",
+        "snippet": "H3 Secure is an Information Technology Security Solutions company based in Dubai's DMCC free zone, focusing on the MENA region. The company specializes in",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "Singapore HES teams up with French tech startups to form a ...",
+        "url": "https://www.h3dynamics.com/news/press-release/singapore-hes-teams-up-with-french-tech-startups-to-form-a-complete-hydrogen-flight-value-chain",
+        "snippet": "After operating for some time locally in France, H3 Dynamics decided to combine its “Made in Singapore” aerospace-grade hydrogen fuel cell",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Industrial Revaluation 4.0 Transformation of Job market",
+        "url": "https://www.academia.edu/63315195/Industrial_Revaluation_4_0_Transformation_of_Job_market",
+        "intent": "direct_abu_dhabi_link",
+        "text": "# Industrial Revaluation 4.0 Transformation of Job market. “The Future of Jobs: Employment, Skills and Workforce Strategy for the Fourth Industrial Revolution, a host of developments have moved the world of work into the ‘4th Industrial Revolution’ which will fundamentally alter the way we live, work, and relate to one another” [January 2016 report from the World Economic Forum (WEF)]. IR 4.0 is the subsystem of the fourth industrial revolution which started in Germany. It refers to the innovation changes toward automation and data exchange in manufacturing technologies, processes such as cyber-physical systems (CPS), Internet of Things (IoT), cloud computing, cognitive computing, and artificial Intelligence. The smart industrial revolution required machine learning and data analytical ability, which is part of Artificial Intelligence. The Fourth Industrial Revolution (Industry 4.0)-in a broad sense, characterizes the current trend in the enterprise business development through automation and data exchange, which includes cyber-physical systems, the Internet of Things and cloud computing."
+      },
+      {
+        "title": "What a finish to the season in Abu Dhabi. Congrats ...",
+        "url": "https://www.instagram.com/p/DSAyjFmkiJ4",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "837 likes, 7 comments - stefanjohanssonofficial on December 8, 2025: \"What a finish to the season in Abu Dhabi. Congrats to @lando and the"
+      },
+      {
+        "title": "Formula 4 UAE Championship 2024 calendar announced ...",
+        "url": "https://www.facebook.com/R2Race/posts/formula-4-uae-championship-2024-calendar-announcedalongside-abu-dhabi-grand-prix/855772505887403",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Formula 4 UAE Championship 2024 calendar announced alongside Abu Dhabi Grand Prix Trophy Race November showcase Five-round, 15-race calendar"
+      },
+      {
+        "title": "H3 Secure - Company Profile & Contact Details",
+        "url": "https://www.gulfleads.ae/company/h3-secure-c2b74b",
+        "intent": "regional_precedent",
+        "text": "H3 Secure is an Information Technology Security Solutions company based in Dubai's DMCC free zone, focusing on the MENA region. The company specializes in"
+      },
+      {
+        "title": "Singapore HES teams up with French tech startups to form a ...",
+        "url": "https://www.h3dynamics.com/news/press-release/singapore-hes-teams-up-with-french-tech-startups-to-form-a-complete-hydrogen-flight-value-chain",
+        "intent": "regional_precedent",
+        "text": "After operating for some time locally in France, H3 Dynamics decided to combine its “Made in Singapore” aerospace-grade hydrogen fuel cell"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "31",
+    "Final Selection": "SELECT",
+    "Name": "Stefan Johansson",
+    "Clean Name": "Stefan Johansson",
+    "Firm": "H3 Products, Inc",
+    "Clean Company": "H3 Products, Inc",
+    "Role": "Motorsport executive / founder, H3 Products",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.linkedin.com/in/sjohanssonf1",
+    "Notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "David Coulthard"
+    },
+    "angle_discovery": {
+      "profile_archetype": "motorsport executive",
+      "most_relevant_themes": [
+        "motorsport credibility converted into media/IP entrepreneurship",
+        "Goodwood-style premium automotive audiences",
+        "reported Whisper Group sale interest from RedBird IMI"
+      ],
+      "chairman_hook": "You have made the second act from cockpit to content owner; Abu Dhabi is interested in how motorsport storytelling becomes investable media IP.",
+      "business_opportunity": "If Whisper sale discussions and any Abu Dhabi-linked capital angle are confirmed, position ADGM for media-IP holding, co-investment and rights monetisation around Abu Dhabi motorsport content.",
+      "uae_abu_dhabi_bridge": "No direct personal Abu Dhabi/UAE activity is evidenced. Strongest bridge is the reported RedBird IMI offer for Whisper; confirm UAE/Abu Dhabi relevance before using it.",
+      "latest_or_historical_signal": "Sky News reports RedBird IMI tabled an offer for Whisper Group after a sale exploration; this is the most useful transaction hook for the Chairman.",
+      "research_gaps_that_matter": [
+        "Confirm whether RedBird IMI interest is Abu Dhabi-linked and current; it determines whether to use the ADGM capital angle.",
+        "Verify David Coulthard's current Whisper ownership and role; affects whether he can influence any platform decision.",
+        "Confirm Goodwood FoS 2025 attendance and meeting context; avoids assuming a live event-based opening.",
+        "Run sanctions, adverse media, litigation and register checks; none are evidenced in the supplied data."
+      ]
+    },
+    "bio_information": {
+      "name": "David Coulthard",
+      "primary_role": "Ex-F1 driver; co-founder, Whisper Group",
+      "organization": "Whisper Group",
+      "nationality": null,
+      "net_worth_label": "Not publicly disclosed",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<div class=\"photo-placeholder\">PHOTO<br>head &amp; shoulders</div>",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Goodwood Tier A prospect; motorsport media operator with possible RedBird",
+      "quick_bio": "Ex-F1 driver and Whisper Group co-founder; meeting value is access to motorsport storytelling, Goodwood-style experiential audiences and a media asset reportedly attracting RedBird IMI interest.",
+      "purpose_of_meeting": "Test an Abu Dhabi content-and-events bridge around motorsport, mobility and premium audience capture.",
+      "source_of_wealth": "Racing career, broadcasting/profile and founder stake in Whisper Group; personal net worth not verified from supplied evidence.",
+      "career_highlights": [
+        "Named Goodwood FoS 2024/2025 prospect, with Panoz G Force-Toyota GF09 note -> practical opening around heritage motorsport audiences.",
+        "Co-founded Whisper Group/Whisper Films -> gives operator credibility beyond driver fame; useful for ADGM media-capital conversations.",
+        "Sky News reports RedBird IMI tabled an offer for Whisper -> timely reason to discuss capital, control and Abu Dhabi relevance if confirmed."
+      ],
+      "personal_life": [
+        "Direct Abu Dhabi personal activity is not evidenced; do not open with Yas history unless confirmed.",
+        "Strongest bridge: Whisper reportedly received RedBird IMI offer; confirm Abu Dhabi nexus before ownership angle.",
+        "Goodwood FoS 2024/2025 prospect creates comparable premium-motorsport event bridge, not UAE proof."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: ex-F1 credibility plus Goodwood FoS signal -> package Yas/Goodwood-style heritage runs and mobility storytelling for Abu Dhabi audiences.",
+        "Wealth & Family Offices: Whisper sale exploration and reported RedBird IMI bid -> ADGM can position as media-IP capital home if Abu Dhabi nexus is confirmed.",
+        "Luxury Tourism & Hospitality: premium motorsport/media audience access -> replicate Goodwood-style content-led hospitality around Yas and Abu Dhabi luxury itineraries."
+      ],
+      "icebreakers": "Yas angle: \"I do not want to assume your Abu Dhabi touchpoints -> connect this to an ADGM next step; Paddock angle: where do you see Yas underused as a storytelling platform?\" -> qualify UAE bridge; Paddock angle: \"Goodwood turns heritage into audience value -> connect this to an ADGM next step; Collector angle: what would the Abu Dhabi version need?\" -> event-IP lead",
+      "red_flags": "No sanctions, adverse-media, litigation or register checks supplied; blank sanctions field and Kruncher 404 are not clearance. Verify before transaction talk.",
+      "footnote_1": "1 CSV: Tier A selection; Goodwood FoS 2024/2025 and Panoz GF09 note.",
+      "footnote_2": "2 Sky News: RedBird IMI reportedly tabled an offer for Whisper Group.",
+      "footnote_3": "3 Celebrity net-worth estimate supplied; workbook says not independently verified."
+    },
+    "data_quality_flags": [
+      "Kruncher returned 404; no external person profile or photo was validated.",
+      "Net worth estimate is celebrity-sourced and not independently verified; treated as undisclosed.",
+      "Direct UAE/Abu Dhabi personal link is not evidenced in supplied sources.",
+      "LinkedIn and website were listed as missing research gaps."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "David Coulthard",
+    "generated_at": "2026-07-06T18:42:25.707299+00:00",
+    "source_fanout": {
+      "query_person_name": "David Coulthard",
+      "query_company_name": "Whisper Group",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "19",
+      "final_selection": "SELECT",
+      "name": "David Coulthard",
+      "clean_name": "David Coulthard",
+      "firm": "Whisper Group (Whisper Films)",
+      "clean_company": "Whisper Group",
+      "role": "Ex-F1 driver; co-founder, Whisper Group",
+      "category": "Founder/Owner/Principal",
+      "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "attendance_probability": "Tier 3 - plausible / propensity",
+      "identity_match": "B",
+      "selection_score": "48",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "~$77m (celebrity estimate)",
+      "financial_basis": "Net worth / wealth proxy from input",
+      "financial_source": "https://www.alux.com/richest-tv-pundits/10",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "financial_scale_display": "~$77m (celebrity estimate)",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_source_urls": [
+        "https://www.alux.com/richest-tv-pundits/10"
+      ],
+      "source_urls": [
+        "https://www.alux.com/richest-tv-pundits/10"
+      ],
+      "notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Existing workbook metric retained; not independently verified in this pass",
+      "verification_notes": "Needs source-level verification from web/PitchBook before final report."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "David Coulthard",
+        "companyName": "Whisper Group",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "David Coulthard",
+            "companyName": "Whisper Group",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "David Coulthard",
+            "companyName": "Whisper Group",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "David Coulthard",
+      "organization": "Whisper Group",
+      "role": "Ex-F1 driver; co-founder, Whisper Group",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "financial_metric": "~$77m (celebrity estimate)",
+      "financial_metric_type": "Net Worth / Wealth Proxy",
+      "verified_metric_type": "Net Worth / Wealth Proxy",
+      "source_urls": [
+        "https://www.alux.com/richest-tv-pundits/10"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.alux.com/richest-tv-pundits/10"
+      ],
+      "notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "19",
+      "Final Selection": "SELECT",
+      "Name": "David Coulthard",
+      "Clean Name": "David Coulthard",
+      "Firm": "Whisper Group (Whisper Films)",
+      "Clean Company": "Whisper Group",
+      "Role": "Ex-F1 driver; co-founder, Whisper Group",
+      "Category": "Founder/Owner/Principal",
+      "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+      "Attendance probability": "Tier 3 - plausible / propensity",
+      "Identity match": "B",
+      "Base Score": "23",
+      "Selection Score": "48",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "~$77m (celebrity estimate)",
+      "Financial Basis": "Net worth / wealth proxy from input",
+      "Financial Source": "https://www.alux.com/richest-tv-pundits/10",
+      "Goodwood Evidence #": "7",
+      "Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+      "Notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "Net Worth / Wealth Proxy",
+      "Net Worth Value": "77,000,000",
+      "Net Worth Currency": "USD",
+      "Net Worth USD Approx": "77,000,000",
+      "Financial Scale Display": "~$77m (celebrity estimate)",
+      "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+      "Financial Source URL": "https://www.alux.com/richest-tv-pundits/10",
+      "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+      "Verified Metric Type": "Net Worth / Wealth Proxy",
+      "Verified Net Worth Value": "77000000",
+      "Verified Net Worth Currency": "USD",
+      "Verified Net Worth USD Approx": "77000000",
+      "Verified Metric Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+      "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"David Coulthard\" \"Whisper Group\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"David Coulthard\" \"Whisper Group\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Whisper Group\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "All3Media owner RedBird IMI among suitors for Coulthard-owned ...",
+        "url": "https://news.sky.com/story/all3media-owner-redbird-imi-among-suitors-for-coulthard-owned-tv-firm-13395115",
+        "snippet": "Sky News has learnt that RedBird IMI has tabled an offer for Whisper Group, which has been exploring a sale for several months.",
+        "intent": "direct_abu_dhabi_link"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "All3Media owner RedBird IMI among suitors for Coulthard-owned ...",
+        "url": "https://news.sky.com/story/all3media-owner-redbird-imi-among-suitors-for-coulthard-owned-tv-firm-13395115",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Sky News has learnt that RedBird IMI has tabled an offer for Whisper Group, which has been exploring a sale for several months."
+      }
+    ]
+  },
+  "csv_source_table": {
+    "Overall Rank": "19",
+    "Final Selection": "SELECT",
+    "Name": "David Coulthard",
+    "Clean Name": "David Coulthard",
+    "Firm": "Whisper Group (Whisper Films)",
+    "Clean Company": "Whisper Group",
+    "Role": "Ex-F1 driver; co-founder, Whisper Group",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 3 - plausible / propensity",
+    "Identity match": "B",
+    "Base Score": "23",
+    "Selection Score": "48",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "~$77m (celebrity estimate)",
+    "Financial Basis": "Net worth / wealth proxy from input",
+    "Financial Source": "https://www.alux.com/richest-tv-pundits/10",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+    "Notes": "Car: Panoz G Force-Toyota GF09. named driver at FoS",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Net Worth / Wealth Proxy",
+    "Net Worth Value": "77,000,000",
+    "Net Worth Currency": "USD",
+    "Net Worth USD Approx": "77,000,000",
+    "Financial Scale Display": "~$77m (celebrity estimate)",
+    "Financial Metric Notes": "Original source field from provided workbook. Net worth/wealth proxy is not equivalent to company AUM.",
+    "Financial Source URL": "https://www.alux.com/richest-tv-pundits/10",
+    "Verification Pass Status": "Existing workbook metric retained; not independently verified in this pass",
+    "Verified Metric Type": "Net Worth / Wealth Proxy",
+    "Verified Net Worth Value": "77000000",
+    "Verified Net Worth Currency": "USD",
+    "Verified Net Worth USD Approx": "77000000",
+    "Verified Metric Source URLs": "https://www.alux.com/richest-tv-pundits/10",
+    "Verification Notes": "Needs source-level verification from web/PitchBook before final report."
+  }
+}

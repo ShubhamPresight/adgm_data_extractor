@@ -1,0 +1,270 @@
+{
+  "id": "3b65b6cf3f81423292df590e7065ac91",
+  "entity": {
+    "name": "Isabel Ridad",
+    "input_name": "Isabel Ridad",
+    "type": "person",
+    "summary": "Isabel Ridad is reported as President of Tookitaki in Singapore, with prior senior fintech and financial-services roles including Acting CEO/former CEO at PayMongo, Chairman of the Board for Wise Pilipinas Inc., and founder of Monetize.",
+    "known_roles": [
+      "President",
+      "Chief Financial Officer",
+      "Advisory Board Member",
+      "Chairman of the Board, Wise Pilipinas Inc.",
+      "Member Board of Directors",
+      "Founder"
+    ],
+    "affiliated_companies": [
+      "Tookitaki",
+      "Wise Pilipinas Inc.",
+      "PayMongo",
+      "Monetize",
+      "Standard Chartered Bank",
+      "MUFG"
+    ],
+    "geography": [
+      "city: Singapore",
+      "country: Singapore",
+      "country_code: SG",
+      "address_without_country: Singapore"
+    ],
+    "kruncher": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful"
+      },
+      "data": {
+        "kruncherEntityPersonId": "50ae8271-2649-498f-8be6-67c8ebaafa36",
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/isabelridad_logo_coresignal_png",
+        "fullName": "Isabel Ridad",
+        "roleInCompany": "President",
+        "tags": "[{\"key\": \"serial-entrepreneur\", \"label\": \"Serial Entrepreneur\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Previously founded Monetize . undefined\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Whether the founder has previously started or co-founded other companies before the current venture.\"}, {\"key\": \"money_raised\", \"label\": \"Raised 118M\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"crunchbase\", \"logic\": \"Total from: early_stage_venture 31,000,000 USD @ PayMongo, m_and_a 43,500,000 USD @ Standard Chartered Bank . undefined, m_and_a 43,500,000 USD @ Standard Chartered Bank\"}, \"description\": \"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"}, {\"key\": \"years_same_industry\", \"label\": \"16 Years in Same Industry\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Based on 20 roles classified as same industry\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Number of years the founder has worked in the same industry as the current company.\"}, {\"key\": \"years_working\", \"label\": \"16 Years Working\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Computed from LinkedIn employment history\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Total years of professional work experience across all roles and companies.\"}, {\"key\": \"linkedin_followers\", \"label\": \"3K Followers\", \"colour\": \"grey\", \"image\": \"linkedin\", \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"LinkedIn follower count as of 2026-06-30\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "links": "[{\"logo\": \"linkedin\", \"name\": \"linkedin\", \"link\": \"https://www.linkedin.com/in/isabelridad\"}]",
+        "highlights": "[\"President at Tookitaki, specializing in strategic financial management.\", \"Raised 118M.\", \"Scaled PayMongo as Acting CEO and led major portfolio revenue growth at Standard Chartered.\", \"Served as Chairman of the Board for Wise Pilipinas Inc.\"]",
+        "pastExperience": "[{\"role\": \"President\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2026\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": true}, {\"role\": \"Chairman of the Board, Wise Pilipinas Inc.\", \"name\": \"Wise . undefined\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/wise___undefined_logo_linkedinapi_png\", \"website_url\": \"https://wise.com\", \"startDate\": \"12/2023\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"1769571\", \"isCurrent\": false}, {\"role\": \"Chief Financial Officer\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"12/2024\", \"endDate\": \"03/2026\", \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": false}, {\"role\": \"Advisory Board Member\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2024\", \"endDate\": \"12/2024\", \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": false}]",
+        "education": "[{\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/ateneodemanilauniversity_logo_linkedinapi_png\", \"universityName\": \"Ateneo de Manila University\", \"degree\": \"Master of Mathematics, null\", \"person_degree_level\": \"master\", \"startDate\": null, \"completionDate\": null, \"date\": \"\", \"schoolDomain\": null}, {\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/universityofcambridge_logo_linkedinapi_png\", \"universityName\": \"University of Cambridge\", \"degree\": \"Master of Finance, null\", \"person_degree_level\": \"master\", \"startDate\": \"09/2013\", \"completionDate\": \"07/2014\", \"date\": \"07/2014\", \"schoolDomain\": \"https://cam.ac.uk\"}, {\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/universityofyork_logo_linkedinapi_png\", \"universityName\": \"University of York\", \"degree\": \"AB (Hons) Economics and Economic History, null\", \"person_degree_level\": null, \"startDate\": \"10/2004\", \"completionDate\": \"06/2007\", \"date\": \"06/2007\", \"schoolDomain\": \"https://york.ac.uk\"}]",
+        "shortBio": "President at Tookitaki, former CEO of PayMongo, with deep expertise in financial management, corporate governance, and fintech scaling.",
+        "country": "Singapore",
+        "countryCode": "SG",
+        "city": "Singapore",
+        "addressWithoutCountry": "Singapore",
+        "emailAddress": "isabel.ridad@tookitaki.com",
+        "statistics": "[{\"container_name\": \"Current:\", \"container_key\": \"current\", \"container_display\": true, \"container_data\": [{\"row_key\": \"time_in_role\", \"row_label\": \"Years in role\", \"row_value\": null, \"row_number\": 0, \"row_display\": false}, {\"row_key\": \"time_in_company\", \"row_label\": \"Time in company\", \"row_value\": \"5 Months\", \"row_number\": 5, \"row_display\": true}, {\"row_key\": \"time_in_industry\", \"row_label\": \"Time in industry\", \"row_value\": \"16 Years\", \"row_number\": 16, \"row_display\": true}]}, {\"container_name\": \"Past:\", \"container_key\": \"past\", \"container_display\": true, \"container_data\": [{\"row_key\": \"year_in_startup\", \"row_label\": \"Years in startup\", \"row_value\": null, \"row_number\": 0}, {\"row_key\": \"year_in_midsize\", \"row_label\": \"Years in midsize\", \"row_value\": null, \"row_number\": 0}, {\"row_key\": \"year_in_corporate\", \"row_label\": \"Years in corporate\", \"row_value\": \"6 Years\", \"row_number\": 6}, {\"row_key\": \"year_of_sales_experience\", \"row_label\": \"Years of sales experience\", \"row_value\": \"8 Years\", \"row_number\": 8}, {\"row_key\": \"number_different_employers\", \"row_label\": \"Number of different employers\", \"row_value\": 16, \"row_number\": 16}, {\"row_key\": \"avg_months_per_employer\", \"row_label\": \"Average months per employer\", \"row_value\": \"12 Months\", \"row_number\": 12.121149897330595}, {\"row_key\": \"longest_employer_time\", \"row_label\": \"Longest employer time\", \"row_value\": \"MUFG . undefined, Assistant Vice President, 3 Years 5 Months\", \"row_number\": null}]}]",
+        "skillSummary": "[{\"label\": \"Finance\", \"list_of_skills\": \"Financial modeling, corporate finance, valuation, P&L management, economic research\"}, {\"label\": \"Strategy\", \"list_of_skills\": \"Business strategy, go-to-market strategy, corporate governance, due diligence\"}, {\"label\": \"Leadership\", \"list_of_skills\": \"Board of directors, executive leadership, team management\"}]",
+        "foundingSummary": "{\"container_name\": \"Founding and Startup Experience:\", \"container_key\": \"founding_summary\", \"container_display\": true, \"container_data\": [{\"row_key\": \"early_stage\", \"row_label\": \"Early Stage Startups Worked:\", \"row_value\": \"Monetize (0.8383561643835616)\", \"row_number\": 0, \"row_display\": true}, {\"row_key\": \"funding_rounds\", \"row_label\": \"Funding Rounds Raised:\", \"row_value\": \"31,000,000USD (PayMongo), 43,500,000USD (Standard Chartered Bank . undefined), 43,500,000USD (Standard Chartered Bank)\", \"row_number\": 0, \"row_display\": true}]}",
+        "pastExperienceFormatted": "{\"more\": \"16 more\", \"list\": [\"**Wise . undefined, Chairman of the Board, Wise Pilipinas Inc.** \\u2022 (Dec 2023 - Present) \\u2022 2 Years 6 Months\", \"**Tookitaki, Chief Financial Officer** \\u2022 (Dec 2024 - Mar 2026) \\u2022 1 Year 3 Months\", \"**Tookitaki, Advisory Board Member** \\u2022 (Jan 2024 - Dec 2024) \\u2022 11 Months\", \"**PayMongo, Member Board of Directors** \\u2022 (Aug 2021 - Dec 2024) \\u2022 3 Years 4 Months\", \"**Monetize . undefined, Founder** \\u2022 (Mar 2023 - Jan 2024) \\u2022 10 Months\"]}",
+        "educationFormatted": "{\"more\": null, \"list\": [\"**Ateneo de Manila University, Master of Mathematics, null**\", \"**University of Cambridge, Master of Finance, null** \\u2022 2014\", \"**University of York, AB (Hons) Economics and Economic History, null** \\u2022 2007\"]}",
+        "salaryEstimated": "{\"value\": 18750, \"label\": \"$18,800 USD/month\"}",
+        "linkedinConnection": 500,
+        "linkedinFollowers": 3479,
+        "yearOfBirth": "1986",
+        "startupFullTime": true,
+        "salesExperience": true,
+        "yearSalesExperience": 8,
+        "name": "Isabel",
+        "surname": "Ridad",
+        "linkedinUrl": "https://www.linkedin.com/in/isabelridad",
+        "description": "President @ Tookitaki | Ex-CEO Paymongo | Wise Philippines Chairman of the Board | Scaling Fintech in APAC ",
+        "key": "companycoresignal_isabel_ridad",
+        "isCurrentEmployee": true,
+        "isPartTime": false,
+        "status": "complete",
+        "currentCompany": "{\"role\": \"President\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2026\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\"}"
+      }
+    },
+    "overall_confidence": 0.52
+  },
+  "profile": {
+    "name": "Isabel Ridad",
+    "type": "person",
+    "headline": "Isabel Ridad is reported as President of Tookitaki in Singapore, with prior senior fintech and financial-services roles including Acting CEO/former CEO at PayMongo, Chairman of the Board for Wise Pilipinas Inc., and founder of Monetize.",
+    "profile_background": "{\"summary\": \"Kruncher describes Isabel Ridad as President at Tookitaki and a former CEO of PayMongo, with expertise in financial management, corporate governance, and fintech scaling.\", \"experience_highlights\": [\"President at Tookitaki, specialising in strategic financial management.\", \"Scaled PayMongo as Acting CEO and led major portfolio revenue growth at Standard Chartered.\", \"Served as Chairman of the Board for Wise Pilipinas Inc.\", \"Tagged as a serial entrepreneur based on having founded Monetize.\"], \"skills\": [\"Financial modelling\", \"Corporate finance\", \"Valuation\", \"P&L management\", \"Economic research\", \"Business strategy\", \"Go-to-market strategy\", \"Corporate governance\", \"Due diligence\", \"Board leadership\", \"Executive leadership\", \"Team management\"], \"education\": [{\"institution\": \"Ateneo de Manila University\", \"degree\": \"Master of Mathematics\", \"completion_date\": null}, {\"institution\": \"University of Cambridge\", \"degree\": \"Master of Finance\", \"completion_date\": \"07/2014\"}, {\"institution\": \"University of York\", \"degree\": \"AB (Hons) Economics and Economic History\", \"completion_date\": \"06/2007\"}], \"linkedin\": \"https://www.linkedin.com/in/isabelridad\", \"linkedin_followers\": 3479, \"year_of_birth\": \"1986\"}",
+    "company_profile": "{\"current_company\": \"Tookitaki\", \"current_role\": \"President\", \"current_role_start_date\": \"01/2026\", \"company_linkedin_id\": \"3160404\", \"company_website\": null, \"company_description\": null}",
+    "known_roles": [
+      "President",
+      "Chief Financial Officer",
+      "Advisory Board Member",
+      "Chairman of the Board, Wise Pilipinas Inc.",
+      "Member Board of Directors",
+      "Founder"
+    ],
+    "aum": null,
+    "investments": [],
+    "key_entities": [
+      "Tookitaki",
+      "Wise Pilipinas Inc.",
+      "PayMongo",
+      "Monetize",
+      "Standard Chartered Bank",
+      "MUFG"
+    ],
+    "geography": [
+      "city: Singapore",
+      "country: Singapore",
+      "country_code: SG",
+      "address_without_country: Singapore"
+    ],
+    "kyc_checks": [
+      "notes: No KYC, sanctions, PEP, adverse media, Companies House, or Wikidata findings were supplied in the evidence."
+    ],
+    "meeting_angles": [
+      "Discuss Tookitaki’s strategic priorities under her presidency, especially in fintech, financial crime, compliance, and APAC scaling if relevant to the meeting context.",
+      "Explore her transition from advisory/CFO responsibilities at Tookitaki into the President role.",
+      "Ask about lessons from PayMongo scaling and board experience that may inform Tookitaki’s growth plans.",
+      "Discuss regional fintech partnerships, governance, and go-to-market strategy across Singapore and the Philippines."
+    ],
+    "openers": [
+      "Congratulations on taking on the President role at Tookitaki.",
+      "Your background spans operating, finance, board, and founder roles across fintech; I’d be interested to hear how that shapes your priorities at Tookitaki.",
+      "I noticed your experience with PayMongo, Wise Pilipinas, and Monetize. Which of those experiences is most relevant to what you are building at Tookitaki now?"
+    ],
+    "risks_or_gaps": [
+      "Role dates in the evidence show Tookitaki President starting 01/2026 and CFO ending 03/2026, implying an overlap that may need clarification.",
+      "Wise Pilipinas role is listed with no end date but marked as not current in one data field, creating a current-status inconsistency.",
+      "Company profile details for Tookitaki beyond Isabel Ridad’s role were not supplied.",
+      "No independent KYC, sanctions, PEP, adverse media, Companies House, or Wikidata results were supplied.",
+      "Funding figure of 118M is attributed by Kruncher to companies where she held C-level positions at the time of the raise, not necessarily funds personally raised by her."
+    ],
+    "companies_house": [],
+    "companies_house_officers": [],
+    "wikidata": [],
+    "kruncher": {
+      "full_name": "Isabel Ridad",
+      "company_name": "Tookitaki",
+      "person_type": "employee",
+      "raw": {
+        "metadata": {
+          "code": "1000",
+          "title": "Successful",
+          "description": ""
+        },
+        "data": {
+          "kruncherEntityPersonId": "50ae8271-2649-498f-8be6-67c8ebaafa36",
+          "employeeType": "executive",
+          "type": "employee",
+          "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/isabelridad_logo_coresignal_png",
+          "fullName": "Isabel Ridad",
+          "roleInCompany": "President",
+          "tags": "[{\"key\": \"serial-entrepreneur\", \"label\": \"Serial Entrepreneur\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Previously founded Monetize . undefined\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Whether the founder has previously started or co-founded other companies before the current venture.\"}, {\"key\": \"money_raised\", \"label\": \"Raised 118M\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"crunchbase\", \"logic\": \"Total from: early_stage_venture 31,000,000 USD @ PayMongo, m_and_a 43,500,000 USD @ Standard Chartered Bank . undefined, m_and_a 43,500,000 USD @ Standard Chartered Bank\"}, \"description\": \"Total funding raised by companies where this person held a C-level position at the time of the raise. This includes rounds they were present for as an executive, not necessarily as the lead fundraiser.\"}, {\"key\": \"years_same_industry\", \"label\": \"16 Years in Same Industry\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Based on 20 roles classified as same industry\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Number of years the founder has worked in the same industry as the current company.\"}, {\"key\": \"years_working\", \"label\": \"16 Years Working\", \"colour\": \"grey\", \"image\": null, \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"Computed from LinkedIn employment history\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Total years of professional work experience across all roles and companies.\"}, {\"key\": \"linkedin_followers\", \"label\": \"3K Followers\", \"colour\": \"grey\", \"image\": \"linkedin\", \"tag_color\": null, \"reference\": {\"source\": \"linkedin\", \"logic\": \"LinkedIn follower count as of 2026-06-30\", \"linkedinUrl\": \"https://www.linkedin.com/in/isabelridad\", \"linkedinPermalink\": \"isabelridad\"}, \"description\": \"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+          "links": "[{\"logo\": \"linkedin\", \"name\": \"linkedin\", \"link\": \"https://www.linkedin.com/in/isabelridad\"}]",
+          "highlights": "[\"President at Tookitaki, specializing in strategic financial management.\", \"Raised 118M.\", \"Scaled PayMongo as Acting CEO and led major portfolio revenue growth at Standard Chartered.\", \"Served as Chairman of the Board for Wise Pilipinas Inc.\"]",
+          "pastExperience": "[{\"role\": \"President\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2026\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": true}, {\"role\": \"Chairman of the Board, Wise Pilipinas Inc.\", \"name\": \"Wise . undefined\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/wise___undefined_logo_linkedinapi_png\", \"website_url\": \"https://wise.com\", \"startDate\": \"12/2023\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"1769571\", \"isCurrent\": false}, {\"role\": \"Chief Financial Officer\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"12/2024\", \"endDate\": \"03/2026\", \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": false}, {\"role\": \"Advisory Board Member\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2024\", \"endDate\": \"12/2024\", \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\", \"isCurrent\": false}]",
+          "education": "[{\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/ateneodemanilauniversity_logo_linkedinapi_png\", \"universityName\": \"Ateneo de Manila University\", \"degree\": \"Master of Mathematics, null\", \"person_degree_level\": \"master\", \"startDate\": null, \"completionDate\": null, \"date\": \"\", \"schoolDomain\": null}, {\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/universityofcambridge_logo_linkedinapi_png\", \"universityName\": \"University of Cambridge\", \"degree\": \"Master of Finance, null\", \"person_degree_level\": \"master\", \"startDate\": \"09/2013\", \"completionDate\": \"07/2014\", \"date\": \"07/2014\", \"schoolDomain\": \"https://cam.ac.uk\"}, {\"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/universityofyork_logo_linkedinapi_png\", \"universityName\": \"University of York\", \"degree\": \"AB (Hons) Economics and Economic History, null\", \"person_degree_level\": null, \"startDate\": \"10/2004\", \"completionDate\": \"06/2007\", \"date\": \"06/2007\", \"schoolDomain\": \"https://york.ac.uk\"}]",
+          "shortBio": "President at Tookitaki, former CEO of PayMongo, with deep expertise in financial management, corporate governance, and fintech scaling.",
+          "country": "Singapore",
+          "countryCode": "SG",
+          "city": "Singapore",
+          "addressWithoutCountry": "Singapore",
+          "emailAddress": "isabel.ridad@tookitaki.com",
+          "statistics": "[{\"container_name\": \"Current:\", \"container_key\": \"current\", \"container_display\": true, \"container_data\": [{\"row_key\": \"time_in_role\", \"row_label\": \"Years in role\", \"row_value\": null, \"row_number\": 0, \"row_display\": false}, {\"row_key\": \"time_in_company\", \"row_label\": \"Time in company\", \"row_value\": \"5 Months\", \"row_number\": 5, \"row_display\": true}, {\"row_key\": \"time_in_industry\", \"row_label\": \"Time in industry\", \"row_value\": \"16 Years\", \"row_number\": 16, \"row_display\": true}]}, {\"container_name\": \"Past:\", \"container_key\": \"past\", \"container_display\": true, \"container_data\": [{\"row_key\": \"year_in_startup\", \"row_label\": \"Years in startup\", \"row_value\": null, \"row_number\": 0}, {\"row_key\": \"year_in_midsize\", \"row_label\": \"Years in midsize\", \"row_value\": null, \"row_number\": 0}, {\"row_key\": \"year_in_corporate\", \"row_label\": \"Years in corporate\", \"row_value\": \"6 Years\", \"row_number\": 6}, {\"row_key\": \"year_of_sales_experience\", \"row_label\": \"Years of sales experience\", \"row_value\": \"8 Years\", \"row_number\": 8}, {\"row_key\": \"number_different_employers\", \"row_label\": \"Number of different employers\", \"row_value\": 16, \"row_number\": 16}, {\"row_key\": \"avg_months_per_employer\", \"row_label\": \"Average months per employer\", \"row_value\": \"12 Months\", \"row_number\": 12.121149897330595}, {\"row_key\": \"longest_employer_time\", \"row_label\": \"Longest employer time\", \"row_value\": \"MUFG . undefined, Assistant Vice President, 3 Years 5 Months\", \"row_number\": null}]}]",
+          "skillSummary": "[{\"label\": \"Finance\", \"list_of_skills\": \"Financial modeling, corporate finance, valuation, P&L management, economic research\"}, {\"label\": \"Strategy\", \"list_of_skills\": \"Business strategy, go-to-market strategy, corporate governance, due diligence\"}, {\"label\": \"Leadership\", \"list_of_skills\": \"Board of directors, executive leadership, team management\"}]",
+          "foundingSummary": "{\"container_name\": \"Founding and Startup Experience:\", \"container_key\": \"founding_summary\", \"container_display\": true, \"container_data\": [{\"row_key\": \"early_stage\", \"row_label\": \"Early Stage Startups Worked:\", \"row_value\": \"Monetize (0.8383561643835616)\", \"row_number\": 0, \"row_display\": true}, {\"row_key\": \"funding_rounds\", \"row_label\": \"Funding Rounds Raised:\", \"row_value\": \"31,000,000USD (PayMongo), 43,500,000USD (Standard Chartered Bank . undefined), 43,500,000USD (Standard Chartered Bank)\", \"row_number\": 0, \"row_display\": true}]}",
+          "pastExperienceFormatted": "{\"more\": \"16 more\", \"list\": [\"**Wise . undefined, Chairman of the Board, Wise Pilipinas Inc.** \\u2022 (Dec 2023 - Present) \\u2022 2 Years 6 Months\", \"**Tookitaki, Chief Financial Officer** \\u2022 (Dec 2024 - Mar 2026) \\u2022 1 Year 3 Months\", \"**Tookitaki, Advisory Board Member** \\u2022 (Jan 2024 - Dec 2024) \\u2022 11 Months\", \"**PayMongo, Member Board of Directors** \\u2022 (Aug 2021 - Dec 2024) \\u2022 3 Years 4 Months\", \"**Monetize . undefined, Founder** \\u2022 (Mar 2023 - Jan 2024) \\u2022 10 Months\"]}",
+          "educationFormatted": "{\"more\": null, \"list\": [\"**Ateneo de Manila University, Master of Mathematics, null**\", \"**University of Cambridge, Master of Finance, null** \\u2022 2014\", \"**University of York, AB (Hons) Economics and Economic History, null** \\u2022 2007\"]}",
+          "salaryEstimated": "{\"value\": 18750, \"label\": \"$18,800 USD/month\"}",
+          "linkedinConnection": 500,
+          "linkedinFollowers": 3479,
+          "yearOfBirth": "1986",
+          "startupFullTime": true,
+          "salesExperience": true,
+          "yearSalesExperience": 8,
+          "name": "Isabel",
+          "surname": "Ridad",
+          "linkedinUrl": "https://www.linkedin.com/in/isabelridad",
+          "description": "President @ Tookitaki | Ex-CEO Paymongo | Wise Philippines Chairman of the Board | Scaling Fintech in APAC ",
+          "source": "companycoresignal",
+          "key": "companycoresignal_isabel_ridad",
+          "isCurrentEmployee": true,
+          "isPartTime": false,
+          "status": "complete",
+          "alternativeProfiles": null,
+          "currentCompany": "{\"role\": \"President\", \"name\": \"Tookitaki\", \"logo\": \"https://kruncherpubliclogo.blob.core.windows.net/companylogos/tookitaki_logo_linkedinapi_png\", \"website_url\": null, \"startDate\": \"01/2026\", \"endDate\": null, \"isTopCompany\": null, \"company_linkedin_id\": \"3160404\"}"
+        },
+        "pagination": null
+      }
+    },
+    "kruncher_projects": null
+  },
+  "confidence": {
+    "name": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "type": {
+      "score": 1.0,
+      "reason": "Provided by request."
+    },
+    "headline": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "profile_background": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "company_profile": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "known_roles": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "aum": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "investments": {
+      "score": 0.0,
+      "reason": "Not found in available evidence."
+    },
+    "key_entities": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "geography": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "kyc_checks": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "meeting_angles": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "openers": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "risks_or_gaps": {
+      "score": 0.7,
+      "reason": "Derived from person-specific enrichment evidence and optional LLM synthesis; analyst review recommended."
+    },
+    "companies_house": {
+      "score": 0.0,
+      "reason": "Not searched for person subjects."
+    },
+    "companies_house_officers": {
+      "score": 0.0,
+      "reason": "No Companies House officer match available."
+    },
+    "wikidata": {
+      "score": 0.0,
+      "reason": "No Wikidata entity match available."
+    },
+    "kruncher": {
+      "score": 0.86,
+      "reason": "Kruncher person research result."
+    },
+    "kruncher_projects": {
+      "score": 0.0,
+      "reason": "No Kruncher project search result available."
+    }
+  },
+  "overall_confidence": 0.52,
+  "sources": [],
+  "warnings": []
+}

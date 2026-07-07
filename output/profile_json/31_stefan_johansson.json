@@ -1,0 +1,174 @@
+{
+  "generated_for": "Stefan Johansson",
+  "generated_at": "2026-07-06T18:42:54.740264+00:00",
+  "source_fanout": {
+    "query_person_name": "Stefan Johansson",
+    "query_company_name": "H3 Products, Inc",
+    "query_person_type": "founder"
+  },
+  "csv_profile": {
+    "overall_rank": "31",
+    "final_selection": "SELECT",
+    "name": "Stefan Johansson",
+    "clean_name": "Stefan Johansson",
+    "firm": "H3 Products, Inc",
+    "clean_company": "H3 Products, Inc",
+    "role": "Motorsport executive / founder, H3 Products",
+    "category": "Founder/Owner/Principal",
+    "events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "attendance_probability": "Tier 2 - probable (serial / corroborated)",
+    "identity_match": "B",
+    "selection_score": "45",
+    "priority_tier": "Select - Tier A",
+    "financial_metric": "",
+    "financial_basis": "Not publicly disclosed in uploaded base list",
+    "financial_source": "",
+    "financial_metric_type": "Unknown / Other",
+    "financial_scale_display": "",
+    "verified_metric_type": "",
+    "verified_metric_source_urls": [],
+    "source_urls": [
+      "https://www.linkedin.com/in/sjohanssonf1"
+    ],
+    "notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "recommended_use": "Include in report",
+    "verification_status": "Metric not found in workbook; pending web/PitchBook verification",
+    "verification_notes": "No metric located in first pass."
+  },
+  "kruncher": {
+    "status": "success",
+    "request": {
+      "fullName": "Stefan Johansson",
+      "companyName": "H3 Products, Inc",
+      "type": "founder"
+    },
+    "attempts": [
+      {
+        "request": {
+          "fullName": "Stefan Johansson",
+          "companyName": "H3 Products, Inc",
+          "type": "founder"
+        },
+        "warning": null,
+        "success": true
+      }
+    ],
+    "warning": null,
+    "summary": {
+      "fullName": "Stefan Johansson",
+      "roleInCompany": "Owner",
+      "employeeType": "executive",
+      "type": "employee",
+      "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+      "linkedinUrl": "https://www.linkedin.com/in/sjohanssonf1",
+      "tags": "[{\"key\":\"years_same_industry\",\"label\":\"33 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"33 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"8K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+      "country": "United States",
+      "city": "Los Angeles",
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      }
+    },
+    "raw": {
+      "metadata": {
+        "code": "1000",
+        "title": "Successful",
+        "description": ""
+      },
+      "data": {
+        "kruncherEntityPersonId": null,
+        "employeeType": "executive",
+        "type": "employee",
+        "profileImage": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+        "fullName": "Stefan Johansson",
+        "roleInCompany": "Owner",
+        "tags": "[{\"key\":\"years_same_industry\",\"label\":\"33 Years in Same Industry\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Based on 2 roles classified as same industry\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Number of years the founder has worked in the same industry as the current company.\"},{\"key\":\"years_working\",\"label\":\"33 Years Working\",\"colour\":\"grey\",\"image\":null,\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"Computed from LinkedIn employment history\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Total years of professional work experience across all roles and companies.\"},{\"key\":\"linkedin_followers\",\"label\":\"8K Followers\",\"colour\":\"grey\",\"image\":\"linkedin\",\"tag_color\":null,\"reference\":{\"source\":\"linkedin\",\"logic\":\"LinkedIn follower count as of 2026-07-05\",\"linkedinUrl\":\"https://www.linkedin.com/in/sjohanssonf1\",\"linkedinPermalink\":\"sjohanssonf1\"},\"description\":\"Approximate number of LinkedIn followers, indicating the founder's public professional reach.\"}]",
+        "links": "[{\"logo\":\"linkedin\",\"name\":\"linkedin\",\"link\":\"https://www.linkedin.com/in/sjohanssonf1\"}]",
+        "highlights": "[\"Owner of H3 Products with expertise in brand development.\",\"Successfully managed brand development and marketing for H3 Products.\",\"Former professional Formula 1 racing driver.\"]",
+        "pastExperience": "[{\"role\":\"Owner\",\"name\":\"H3 Products, Inc\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":true},{\"role\":\"Owner\",\"name\":\"H3 Products, Inc . undefined\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":null,\"company_linkedin_id\":null,\"isCurrent\":false}]",
+        "education": "[]",
+        "shortBio": "Owner of H3 Products, former F1 driver, with expertise in marketing, brand development, and luxury goods.",
+        "country": "United States",
+        "countryCode": "US",
+        "city": "Los Angeles",
+        "addressWithoutCountry": "Los Angeles",
+        "emailAddress": null,
+        "statistics": "[{\"container_name\":\"Current:\",\"container_key\":\"current\",\"container_display\":true,\"container_data\":[{\"row_key\":\"time_in_role\",\"row_label\":\"Years in role\",\"row_value\":\"33 Years\",\"row_number\":33,\"row_display\":true},{\"row_key\":\"time_in_company\",\"row_label\":\"Time in company\",\"row_value\":\"33 Years 6 Months\",\"row_number\":402,\"row_display\":true},{\"row_key\":\"time_in_industry\",\"row_label\":\"Time in industry\",\"row_value\":\"33 Years\",\"row_number\":33,\"row_display\":true}]},{\"container_name\":\"Past:\",\"container_key\":\"past\",\"container_display\":true,\"container_data\":[{\"row_key\":\"year_in_startup\",\"row_label\":\"Years in startup\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_midsize\",\"row_label\":\"Years in midsize\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_in_corporate\",\"row_label\":\"Years in corporate\",\"row_value\":null,\"row_number\":0},{\"row_key\":\"year_of_sales_experience\",\"row_label\":\"Years of sales experience\",\"row_value\":null,\"row_number\":null},{\"row_key\":\"number_different_employers\",\"row_label\":\"Number of different employers\",\"row_value\":2,\"row_number\":2},{\"row_key\":\"avg_months_per_employer\",\"row_label\":\"Average months per employer\",\"row_value\":\"201 Months\",\"row_number\":201.03490759753595},{\"row_key\":\"longest_employer_time\",\"row_label\":\"Longest employer time\",\"row_value\":\"H3 Products, Inc, Owner\",\"row_number\":null}]}]",
+        "skillSummary": "[{\"label\":\"Marketing\",\"list_of_skills\":\"Marketing strategy, brand management, online advertising, marketing communications\"},{\"label\":\"Business\",\"list_of_skills\":\"Entrepreneurship, luxury goods, retail, e-commerce, merchandising\"},{\"label\":\"Sports\",\"list_of_skills\":\"Racing, sports management\"}]",
+        "foundingSummary": "{\"container_name\":\"Founding and Startup Experience:\",\"container_key\":\"founding_summary\",\"container_display\":false,\"container_data\":[]}",
+        "pastExperienceFormatted": "{\"more\":null,\"list\":[\"**H3 Products, Inc . undefined, Owner** • (Jan 1993 - Present) • 33 Years 6 Months\"]}",
+        "educationFormatted": "{\"more\":null,\"list\":[]}",
+        "salaryEstimated": "{\"value\":15416,\"label\":\"$15,400 USD/month\"}",
+        "linkedinConnection": 500,
+        "linkedinFollowers": 8258,
+        "yearOfBirth": "1963",
+        "startupFullTime": true,
+        "salesExperience": null,
+        "yearSalesExperience": null,
+        "name": "Stefan",
+        "surname": "Johansson",
+        "linkedinUrl": "https://www.linkedin.com/in/sjohanssonf1",
+        "description": "Artist, Designer/Driver Manager and Former F1 Driver.",
+        "source": "person_research_api",
+        "key": "person_research_api_stefan_johansson",
+        "isCurrentEmployee": true,
+        "isPartTime": false,
+        "status": "complete",
+        "alternativeProfiles": "null",
+        "currentCompany": "{\"role\":\"Owner\",\"name\":\"H3 Products, Inc\",\"logo\":null,\"website_url\":null,\"startDate\":\"01/1993\",\"endDate\":null,\"isTopCompany\":false,\"company_linkedin_id\":null}"
+      },
+      "pagination": null
+    }
+  },
+  "combined_profile": {
+    "name": "Stefan Johansson",
+    "organization": "H3 Products, Inc",
+    "role": "Owner",
+    "category": "Founder/Owner/Principal",
+    "profile_image": "https://kruncherpubliclogo.blob.core.windows.net/companylogos/sjohanssonf1_logo_linkedinapi_png",
+    "linkedin_url": "https://www.linkedin.com/in/sjohanssonf1",
+    "kruncher_full_name": "Stefan Johansson",
+    "kruncher_company_name": null,
+    "kruncher_employee_type": "executive",
+    "events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "financial_metric": "",
+    "financial_metric_type": "Unknown / Other",
+    "verified_metric_type": "",
+    "source_urls": [
+      "https://www.linkedin.com/in/sjohanssonf1"
+    ],
+    "verified_metric_source_urls": [],
+    "notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+    "research_gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "sanctions_pep": "",
+    "kruncher_warning": null
+  },
+  "csv_source_table": {
+    "Overall Rank": "31",
+    "Final Selection": "SELECT",
+    "Name": "Stefan Johansson",
+    "Clean Name": "Stefan Johansson",
+    "Firm": "H3 Products, Inc",
+    "Clean Company": "H3 Products, Inc",
+    "Role": "Motorsport executive / founder, H3 Products",
+    "Category": "Founder/Owner/Principal",
+    "Events": "Goodwood FoS 2023, Goodwood FoS 2024, Goodwood FoS 2025",
+    "Attendance probability": "Tier 2 - probable (serial / corroborated)",
+    "Identity match": "B",
+    "Base Score": "21",
+    "Selection Score": "45",
+    "Priority Tier": "Select - Tier A",
+    "Financial Basis": "Not publicly disclosed in uploaded base list",
+    "Goodwood Evidence #": "7",
+    "Source URLs": "https://www.linkedin.com/in/sjohanssonf1",
+    "Notes": "Car: Porsche 930 TAG Turbo. named driver at FoS",
+    "Research Gaps": "AUM/net worth not found; Website missing; Primary financial source missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "Unknown / Other",
+    "Verification Pass Status": "Metric not found in workbook; pending web/PitchBook verification",
+    "Verification Notes": "No metric located in first pass."
+  }
+}

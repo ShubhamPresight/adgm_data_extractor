@@ -1,0 +1,298 @@
+{
+  "normalized_profile": {
+    "source_fanout": {
+      "query_person_name": "Lawrence Stroll"
+    },
+    "bio_information": {
+      "name": "Lawrence Stroll",
+      "primary_role": "Executive Chairman, Aston Martin Lagonda",
+      "organization": "Aston Martin Lagonda",
+      "nationality": null,
+      "net_worth_label": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda",
+      "portrait_src": null
+    },
+    "biography_slide": {
+      "photo_block": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lawrence_Stroll_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7965%29.jpg/250px-Lawrence_Stroll_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7965%29.jpg\" alt=\"Lawrence Stroll headshot\" />",
+      "net_worth_phrase": "net worth not publicly disclosed",
+      "meeting_reason": "Chairman opportunity brief",
+      "quick_bio": "Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium) at Aston Martin Lagonda; use this brief to identify the strongest ADGM-relevant hook, not a generic biography.",
+      "purpose_of_meeting": "Identify one specific connection point and one ADGM opportunity worth testing in conversation.",
+      "source_of_wealth": "Personal/family basis: Aston Martin stake and funding metrics; not AUM.",
+      "career_highlights": [
+        "Known for Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium) at Aston Martin Lagonda; use decision authority and operating style as the first Chairman connection, before pitching structures.",
+        "Goodwood and track-side signal: private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its F1 team. Guardian reports his aircraft (incl. two.",
+        "Scale marker: Net worth / listed company stake; treat this as institutional scope, not personal wealth, when framing any ADGM proposition."
+      ],
+      "personal_life": [
+        "Direct UAE or Abu Dhabi link not yet evidenced; use this as a confirmation point.",
+        "private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its."
+      ],
+      "falcon_relevance": [
+        "Motorsport & Mobility: Test whether Goodwood activity can anchor Abu Dhabi introductions -> Falcon relevance to be confirmed.",
+        "Wealth & Family Offices: Separate personal wealth from entity scale before pitching ADGM -> Falcon relevance to be confirmed.",
+        "Luxury Tourism & Hospitality: Use collector or event interests to open a differentiated conversation -> Falcon relevance to be confirmed."
+      ],
+      "icebreakers": "Connection: Which Goodwood or capital angle would make Abu Dhabi most relevant now? -> connect this to an ADGM next step; Opportunity: Which activity elsewhere could be adapted through ADGM? -> connect this to an ADGM next step; Second-act angle: question -> connect this to an ADGM next step",
+      "red_flags": "No sanctions match returned; adverse media, litigation, and register review still required.",
+      "footnote_1": "Meeting purpose derived from CSV role, firm, and ADGM context.",
+      "footnote_2": "Net worth shown only when the workbook gives a personal estimate.",
+      "footnote_3": "Screening language is preliminary and requires analyst review."
+    },
+    "data_quality_flags": [
+      "Normalizer timed out after 80 seconds."
+    ]
+  },
+  "api_payload": null,
+  "enriched_profile_payload": {
+    "generated_for": "Lawrence Stroll",
+    "generated_at": "2026-07-06T18:43:22.864038+00:00",
+    "source_fanout": {
+      "query_person_name": "Lawrence Stroll",
+      "query_company_name": "Aston Martin Lagonda",
+      "query_person_type": "founder"
+    },
+    "csv_profile": {
+      "overall_rank": "40",
+      "final_selection": "SELECT",
+      "name": "Lawrence Stroll",
+      "clean_name": "Lawrence Stroll",
+      "firm": "Aston Martin Lagonda / Yew Tree Consortium",
+      "clean_company": "Aston Martin Lagonda",
+      "role": "Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium)",
+      "category": "Founder/Owner/Principal",
+      "events": "",
+      "attendance_probability": "Tier 4 - speculative",
+      "identity_match": "A",
+      "selection_score": "43",
+      "priority_tier": "Select - Tier A",
+      "financial_metric": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+      "financial_basis": "AUM / finance metric from input",
+      "financial_source": "https://www.forbes.com/profile/lawrence-stroll/",
+      "financial_metric_type": "AUM",
+      "financial_scale_display": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+      "verified_metric_type": "Net worth / listed company stake",
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/business/aston-martins-first-quarter-loss-narrows-signs-68-million-funding-with-2026-04-29/"
+      ],
+      "source_urls": [
+        "https://www.forbes.com/profile/lawrence-stroll/"
+      ],
+      "notes": "private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its F1 team. Guardian reports his aircraft (incl. two helicopters) logged ~1,512 flights since 2022 and made many <15-min hops. Aston Martin is a flagship FoS presence (honoured marque 2019; Valhalla dynamic debut at FoS 2025, goodwood.com). Grade C; jet ownership documented, direct FoS arrival-by-jet inferred from the Aston Martin/FoS link.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "recommended_use": "Include in report",
+      "verification_status": "Company stake/current corporate metric verified; net worth needs Forbes direct value",
+      "verification_notes": "Aston Martin stake and funding metrics; not AUM."
+    },
+    "kruncher": {
+      "status": "warning",
+      "request": {
+        "fullName": "Lawrence Stroll",
+        "companyName": "Aston Martin Lagonda",
+        "type": "founder"
+      },
+      "attempts": [
+        {
+          "request": {
+            "fullName": "Lawrence Stroll",
+            "companyName": "Aston Martin Lagonda",
+            "type": "founder"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        },
+        {
+          "request": {
+            "fullName": "Lawrence Stroll",
+            "companyName": "Aston Martin Lagonda",
+            "type": "employee"
+          },
+          "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+          "success": false
+        }
+      ],
+      "warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}",
+      "summary": {},
+      "raw": null
+    },
+    "combined_profile": {
+      "name": "Lawrence Stroll",
+      "organization": "Aston Martin Lagonda",
+      "role": "Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium)",
+      "category": "Founder/Owner/Principal",
+      "profile_image": null,
+      "linkedin_url": null,
+      "kruncher_full_name": null,
+      "kruncher_company_name": null,
+      "kruncher_employee_type": null,
+      "events": "",
+      "financial_metric": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+      "financial_metric_type": "AUM",
+      "verified_metric_type": "Net worth / listed company stake",
+      "source_urls": [
+        "https://www.forbes.com/profile/lawrence-stroll/"
+      ],
+      "verified_metric_source_urls": [
+        "https://www.reuters.com/business/aston-martins-first-quarter-loss-narrows-signs-68-million-funding-with-2026-04-29/"
+      ],
+      "notes": "private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its F1 team. Guardian reports his aircraft (incl. two helicopters) logged ~1,512 flights since 2022 and made many <15-min hops. Aston Martin is a flagship FoS presence (honoured marque 2019; Valhalla dynamic debut at FoS 2025, goodwood.com). Grade C; jet ownership documented, direct FoS arrival-by-jet inferred from the Aston Martin/FoS link.",
+      "research_gaps": "LinkedIn missing; Website missing",
+      "sanctions_pep": "",
+      "kruncher_warning": "Kruncher returned HTTP 404: {\"metadata\":{\"code\":\"Error100\",\"title\":\"Error\",\"description\":\"Value Not Found\"},\"data\":\"Person not found in external data sources\"}"
+    },
+    "csv_source_table": {
+      "Overall Rank": "40",
+      "Final Selection": "SELECT",
+      "Name": "Lawrence Stroll",
+      "Clean Name": "Lawrence Stroll",
+      "Firm": "Aston Martin Lagonda / Yew Tree Consortium",
+      "Clean Company": "Aston Martin Lagonda",
+      "Role": "Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium)",
+      "Category": "Founder/Owner/Principal",
+      "Attendance probability": "Tier 4 - speculative",
+      "Identity match": "A",
+      "Base Score": "18",
+      "Selection Score": "43",
+      "Priority Tier": "Select - Tier A",
+      "Financial Metric": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+      "Financial Basis": "AUM / finance metric from input",
+      "Financial Source": "https://www.forbes.com/profile/lawrence-stroll/",
+      "Goodwood Evidence #": "13",
+      "Source URLs": "https://www.forbes.com/profile/lawrence-stroll/",
+      "Notes": "private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its F1 team. Guardian reports his aircraft (incl. two helicopters) logged ~1,512 flights since 2022 and made many <15-min hops. Aston Martin is a flagship FoS presence (honoured marque 2019; Valhalla dynamic debut at FoS 2025, goodwood.com). Grade C; jet ownership documented, direct FoS arrival-by-jet inferred from the Aston Martin/FoS link.",
+      "Research Gaps": "LinkedIn missing; Website missing",
+      "Recommended Use": "Include in report",
+      "Financial Metric Type": "AUM",
+      "Financial Scale Display": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+      "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+      "Financial Source URL": "https://www.forbes.com/profile/lawrence-stroll/",
+      "Verification Pass Status": "Company stake/current corporate metric verified; net worth needs Forbes direct value",
+      "Verified Metric Type": "Net worth / listed company stake",
+      "Verified Net Worth Currency": "USD",
+      "Verified Assets / Portfolio / Revenue Detail": "Reuters 2026: Stroll-led group provided £50m funding; Stroll has invested about £600m in Aston Martin since 2020 and owns c.33% stake.",
+      "Verified Metric As-of Date": "2026",
+      "Verified Metric Source URLs": "https://www.reuters.com/business/aston-martins-first-quarter-loss-narrows-signs-68-million-funding-with-2026-04-29/",
+      "Verification Notes": "Aston Martin stake and funding metrics; not AUM."
+    }
+  },
+  "web_payload": {
+    "provider": "tavily",
+    "queries": [
+      {
+        "intent": "direct_abu_dhabi_link",
+        "query": "\"Lawrence Stroll\" \"Aston Martin Lagonda\" Abu Dhabi UAE ADGM"
+      },
+      {
+        "intent": "motorsport_abu_dhabi_bridge",
+        "query": "\"Lawrence Stroll\" \"Aston Martin Lagonda\" Yas Marina Abu Dhabi Grand Prix partnership"
+      },
+      {
+        "intent": "regional_precedent",
+        "query": "\"Aston Martin Lagonda\" Saudi Arabia Singapore Qatar Dubai Abu Dhabi partnership"
+      },
+      {
+        "intent": "latest_relevant_news",
+        "query": "\"Lawrence Stroll\" \"Aston Martin Lagonda\" latest news investment partnership"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lawrence Stroll - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lawrence_Stroll",
+        "snippet": "**Lawrence Sheldon Strulović** (born 11 July 1959), commonly known as **Lawrence Stroll**, is a Canadian businessman who is part-owner and executive chairman of Aston Martin, as well as the owner of their Formula One team. Lawrence Sheldon Strulovitch was born on 11 July 1959 in Montreal, Quebec to a Jewish family as the son of the fashion importer Leo Strulović, who later anglicised the family name. In 2014, Stroll took ownership of the Prema Racing team in the light of his son Lance racing for the outfit in Formula 4 and the FIA Formula 3 European Championship. Stroll vetoed multiple driver moves in connection with Prema; he prevented George Russell \"George Russell (racing driver)\") from racing for the team in the 2014 Formula Renault 2.0 Alps Series and vetoed the move of Lando Norris to the team ahead of the 2018 Formula 2 season. In August 2018, Stroll led a consortium of investors in buying the assets of the defunct Force India Formula One team.",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Lawrence Stroll - Executive Chairman, Aston Martin Lagonda",
+        "url": "https://www.astonmartin.com/en-us/our-world/news/2020/4/24/lawrence-stroll---executive-chairman-aston-martin-lagonda",
+        "snippet": "Lawrence Stroll became Executive Chairman of Aston Martin Lagonda in April 2020 after leading a strong investment consortium to take a",
+        "intent": "direct_abu_dhabi_link"
+      },
+      {
+        "title": "Lance Stroll approves of 'cool' new Abu Dhabi layout. - F1",
+        "url": "https://www.formula1.com/en/video/lance-stroll-approves-of-cool-new-abu-dhabi-layout.1718770957024148829",
+        "snippet": "Aston Martin's Lance Stroll is pleased to put some \"good laps in ... Formula 1 Abu Dhabi Grand Prix at the modified Yas Marina Circuit.",
+        "intent": "motorsport_abu_dhabi_bridge"
+      },
+      {
+        "title": "Aston Martin announces partnership with Yas Marina Circuit in Abu ...",
+        "url": "https://media.astonmartin.com/aston-martin-announces-partnership-with-yas-marina-circuit-in-abu-dhabi",
+        "snippet": "Aston Martin Lagonda has announced a partnership with Yas Marina Circuit that will see the venue become the official 'home' of the British",
+        "intent": "regional_precedent"
+      },
+      {
+        "title": "All roads lead to success in the Middle East for Aston Martin - Sport360",
+        "url": "https://sport360.com/article/other/business-of-sport/25747/all-roads-lead-success-middle-east-aston-martin",
+        "snippet": "They have also announced that the Aston Martin Lagonda has been revived, exclusively for the Middle East, with the first limited edition super-",
+        "intent": "regional_precedent"
+      }
+    ],
+    "fetched_evidence": [
+      {
+        "title": "Lawrence Stroll - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lawrence_Stroll",
+        "intent": "direct_abu_dhabi_link",
+        "text": "**Lawrence Sheldon Strulović** (born 11 July 1959), commonly known as **Lawrence Stroll**, is a Canadian businessman who is part-owner and executive chairman of Aston Martin, as well as the owner of their Formula One team. Lawrence Sheldon Strulovitch was born on 11 July 1959 in Montreal, Quebec to a Jewish family as the son of the fashion importer Leo Strulović, who later anglicised the family name. In 2014, Stroll took ownership of the Prema Racing team in the light of his son Lance racing for the outfit in Formula 4 and the FIA Formula 3 European Championship. Stroll vetoed multiple driver moves in connection with Prema; he prevented George Russell \"George Russell (racing driver)\") from racing for the team in the 2014 Formula Renault 2.0 Alps Series and vetoed the move of Lando Norris to the team ahead of the 2018 Formula 2 season. In August 2018, Stroll led a consortium of investors in buying the assets of the defunct Force India Formula One team."
+      },
+      {
+        "title": "Lawrence Stroll - Executive Chairman, Aston Martin Lagonda",
+        "url": "https://www.astonmartin.com/en-us/our-world/news/2020/4/24/lawrence-stroll---executive-chairman-aston-martin-lagonda",
+        "intent": "direct_abu_dhabi_link",
+        "text": "Lawrence Stroll became Executive Chairman of Aston Martin Lagonda in April 2020 after leading a strong investment consortium to take a"
+      },
+      {
+        "title": "Lance Stroll approves of 'cool' new Abu Dhabi layout. - F1",
+        "url": "https://www.formula1.com/en/video/lance-stroll-approves-of-cool-new-abu-dhabi-layout.1718770957024148829",
+        "intent": "motorsport_abu_dhabi_bridge",
+        "text": "Aston Martin's Lance Stroll is pleased to put some \"good laps in ... Formula 1 Abu Dhabi Grand Prix at the modified Yas Marina Circuit."
+      },
+      {
+        "title": "Aston Martin announces partnership with Yas Marina Circuit in Abu ...",
+        "url": "https://media.astonmartin.com/aston-martin-announces-partnership-with-yas-marina-circuit-in-abu-dhabi",
+        "intent": "regional_precedent",
+        "text": "Aston Martin Lagonda has announced a partnership with Yas Marina Circuit that will see the venue become the official 'home' of the British"
+      },
+      {
+        "title": "All roads lead to success in the Middle East for Aston Martin - Sport360",
+        "url": "https://sport360.com/article/other/business-of-sport/25747/all-roads-lead-success-middle-east-aston-martin",
+        "intent": "regional_precedent",
+        "text": "They have also announced that the Aston Martin Lagonda has been revived, exclusively for the Middle East, with the first limited edition super-"
+      }
+    ],
+    "reused_from_existing_output": true
+  },
+  "csv_source_table": {
+    "Overall Rank": "40",
+    "Final Selection": "SELECT",
+    "Name": "Lawrence Stroll",
+    "Clean Name": "Lawrence Stroll",
+    "Firm": "Aston Martin Lagonda / Yew Tree Consortium",
+    "Clean Company": "Aston Martin Lagonda",
+    "Role": "Executive Chairman, Aston Martin Lagonda (Yew Tree Consortium)",
+    "Category": "Founder/Owner/Principal",
+    "Attendance probability": "Tier 4 - speculative",
+    "Identity match": "A",
+    "Base Score": "18",
+    "Selection Score": "43",
+    "Priority Tier": "Select - Tier A",
+    "Financial Metric": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+    "Financial Basis": "AUM / finance metric from input",
+    "Financial Source": "https://www.forbes.com/profile/lawrence-stroll/",
+    "Goodwood Evidence #": "13",
+    "Source URLs": "https://www.forbes.com/profile/lawrence-stroll/",
+    "Notes": "private-jet: Private jet + two helicopters (fleet; specific tail not cited); Canadian billionaire (Forbes ~US$3.9B), executive chairman/part-owner of Aston Martin and its F1 team. Guardian reports his aircraft (incl. two helicopters) logged ~1,512 flights since 2022 and made many <15-min hops. Aston Martin is a flagship FoS presence (honoured marque 2019; Valhalla dynamic debut at FoS 2025, goodwood.com). Grade C; jet ownership documented, direct FoS arrival-by-jet inferred from the Aston Martin/FoS link.",
+    "Research Gaps": "LinkedIn missing; Website missing",
+    "Recommended Use": "Include in report",
+    "Financial Metric Type": "AUM",
+    "Financial Scale Display": "Lead investor via Yew Tree Consortium; controls Aston Martin Lagonda stake",
+    "Financial Metric Notes": "Original source field from provided workbook. No machine-readable monetary value extracted from text.",
+    "Financial Source URL": "https://www.forbes.com/profile/lawrence-stroll/",
+    "Verification Pass Status": "Company stake/current corporate metric verified; net worth needs Forbes direct value",
+    "Verified Metric Type": "Net worth / listed company stake",
+    "Verified Net Worth Currency": "USD",
+    "Verified Assets / Portfolio / Revenue Detail": "Reuters 2026: Stroll-led group provided £50m funding; Stroll has invested about £600m in Aston Martin since 2020 and owns c.33% stake.",
+    "Verified Metric As-of Date": "2026",
+    "Verified Metric Source URLs": "https://www.reuters.com/business/aston-martins-first-quarter-loss-narrows-signs-68-million-funding-with-2026-04-29/",
+    "Verification Notes": "Aston Martin stake and funding metrics; not AUM."
+  }
+}
